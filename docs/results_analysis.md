@@ -63,3 +63,4 @@ Real issues from development, all in the verification code. No RTL defect was fo
 | Every assertion failure was named `AP_NAME` | A macro turned the literal text, not its argument, into a string. Passing runs looked normal; the mutation logs exposed it | Correct token pasting, and the runner now rejects unknown assertion names |
 | A reset cover target was reached at step 2 | The solver started from an arbitrary state before reset, so the target was met without real operation | Require two clock edges first |
 | Two waveform captions marked wraps one edge late | Written from memory, not from the picture | Checked against the VCD |
+| `--waves` failed to compile | Verilator's FST writer needs lz4 headers that the tool bundle does not include | Write VCD instead; CI now runs one waveform replay |

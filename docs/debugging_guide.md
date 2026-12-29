@@ -31,7 +31,7 @@ A failing regression prints the exact command. For example:
 
 ```bash
 python scripts/run_regression.py --config 8x5 --suite test_fifo_random --seed 3 --test rnd_04_burst --waves
-gtkwave build/runs/test_fifo_random_w8_d5_s3/dump.fst
+gtkwave build/runs/test_fifo_random_w8_d5_s3/dump.vcd
 ```
 
 The same seed and test name always give the same stimulus.

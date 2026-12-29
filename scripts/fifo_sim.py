@@ -93,7 +93,7 @@ def build(width, depth, out: Path, rtl: Path = RTL, coverage=False, waves=False)
         args += ["--coverage-line", "--coverage-toggle", "--coverage-expr", "--coverage-user",
                  "--coverage-max-width", "4096"]   # default 256 would silently skip large memories
     if waves:
-        args += ["--trace-fst", "--trace-structs"]
+        args += ["--trace-vcd", "--trace-structs"]   # FST would need the lz4 headers
     args += ["-MAKEFLAGS", FAST_BUILD]
     log = out / "build.log"
     runner = get_runner("verilator")

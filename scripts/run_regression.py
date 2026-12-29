@@ -4,7 +4,7 @@
   python scripts/run_regression.py                       full regression
   python scripts/run_regression.py --smoke               short version used by CI pushes
   python scripts/run_regression.py --suite test_fifo --config 8x5 --test tc_032 --waves
-                                                         reproduce one test, keep an FST
+                                                         reproduce one test, keep a VCD
 
 Exit status: 0 = every executed test passed, 1 = a test failed, 2 = setup problem.
 A filtered run (any of --suite/--config/--seed/--test) writes to build/ only, so
@@ -120,7 +120,7 @@ def main():
     ap.add_argument("--seed", type=int, action="append")
     ap.add_argument("--test", help="regular expression, cocotb suites only")
     ap.add_argument("--cycles", type=int, help="cycles per random test")
-    ap.add_argument("--waves", action="store_true", help="write dump.fst in each run directory")
+    ap.add_argument("--waves", action="store_true", help="write dump.vcd in each run directory")
     ap.add_argument("--jobs", type=int, default=os.cpu_count())
     a = ap.parse_args()
     for tool in ("verilator", "iverilog"):

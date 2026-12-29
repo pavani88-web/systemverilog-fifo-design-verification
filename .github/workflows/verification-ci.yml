@@ -47,6 +47,10 @@ jobs:
         run: make unit PY=python
       - name: Regression (directed, random, SystemVerilog benches)
         run: make smoke PY=python
+      - name: Waveform replay
+        run: |
+          python scripts/run_regression.py --config 8x5 --suite test_fifo_random --seed 3 --test rnd_04_burst --waves
+          test -s build/runs/test_fifo_random_w8_d5_s3/dump.vcd
       - name: Mutation spot check
         run: python scripts/run_mutations.py --only 'M08|M10|M22'
       - name: Formal proofs

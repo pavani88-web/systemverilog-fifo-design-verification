@@ -1,6 +1,6 @@
 # SystemVerilog FIFO: RTL Design and Functional Verification
 
-![SystemVerilog](https://img.shields.io/badge/RTL-SystemVerilog-14294a) ![Verilator](https://img.shields.io/badge/simulator-Verilator%20%7C%20Icarus-14294a) ![cocotb](https://img.shields.io/badge/testbench-cocotb-14294a) ![Formal](https://img.shields.io/badge/formal-SymbiYosys-14294a)
+[![verification](https://github.com/pavani88-web/systemverilog-fifo-design-verification/actions/workflows/verification-ci.yml/badge.svg)](https://github.com/pavani88-web/systemverilog-fifo-design-verification/actions/workflows/verification-ci.yml) ![SystemVerilog](https://img.shields.io/badge/RTL-SystemVerilog-14294a) ![Verilator](https://img.shields.io/badge/simulator-Verilator%20%7C%20Icarus-14294a) ![cocotb](https://img.shields.io/badge/testbench-cocotb-14294a) ![Formal](https://img.shields.io/badge/formal-SymbiYosys-14294a)
 
 A parameterized synchronous FIFO, about 100 lines of synthesizable SystemVerilog, and the verification environment that checks it: directed and random tests, concurrent assertions, functional and code coverage, fault injection, and a formal proof of data ordering. All tools are open source.
 
