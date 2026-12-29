@@ -2,7 +2,7 @@ M11_no_underflow_protect: reads are accepted when empty
 Root cause: !empty qualifier missing from rd_accept; occupancy wraps below zero.
 
 == w8_d16: 164 logged failure lines, first 12:
-[SVA-FAIL] AP_NAME time=3673013
+[SVA-FAIL] AP_OCC_RANGE time=3673013
 assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
 AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
 18836.02ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=28 check=rd_data expected=0 actual=1 seed=1
@@ -11,13 +11,13 @@ AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
 18836.02ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=28 check=occupancy expected=0 actual=31 seed=1
 18836.02ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=28 check=unauthorized_read expected=no read data actual=1 seed=1
 18836.02ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=28 check=conservation expected=0 actual=31 seed=1 accepted writes - accepted reads != occupancy
-[SVA-FAIL] AP_NAME time=18841021
-[SVA-FAIL] AP_NAME time=18841021
-[SVA-FAIL] AP_NAME time=18841021
+[SVA-FAIL] AP_OCC_RANGE time=18841021
+[SVA-FAIL] AP_RPTR_HOLD time=18841021
+[SVA-FAIL] AP_RD_NO_VALID time=18841021
 
 == w8_d5: 168 logged failure lines, first 12:
-[SVA-FAIL] AP_NAME time=1583013
-[SVA-FAIL] AP_NAME time=1583013
+[SVA-FAIL] AP_OCC_RANGE time=1583013
+[SVA-FAIL] AP_PTR_OCC time=1583013
 assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
 AssertionError: 2 SVA failures (see [SVA-FAIL] lines)
 4956.02ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=11 check=rd_data expected=0 actual=1 seed=1
@@ -26,8 +26,8 @@ AssertionError: 2 SVA failures (see [SVA-FAIL] lines)
 4956.02ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=11 check=occupancy expected=0 actual=7 seed=1
 4956.02ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=11 check=unauthorized_read expected=no read data actual=1 seed=1
 4956.02ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=11 check=conservation expected=0 actual=7 seed=1 accepted writes - accepted reads != occupancy
-[SVA-FAIL] AP_NAME time=4961021
-[SVA-FAIL] AP_NAME time=4961021
+[SVA-FAIL] AP_OCC_RANGE time=4961021
+[SVA-FAIL] AP_PTR_OCC time=4961021
 
 == w8_d1: 133 logged failure lines, first 12:
 2166.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=rd_valid expected=0 actual=1 seed=1
@@ -36,7 +36,7 @@ AssertionError: 2 SVA failures (see [SVA-FAIL] lines)
 2166.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=occupancy expected=0 actual=1 seed=1
 2166.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=unauthorized_read expected=no read data actual=11 seed=1
 2166.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=conservation expected=0 actual=1 seed=1 accepted writes - accepted reads != occupancy
-[SVA-FAIL] AP_NAME time=2171026
+[SVA-FAIL] AP_RD_NO_VALID time=2171026
 2176.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=6 check=rd_valid expected=0 actual=1 seed=1
 2176.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=6 check=full expected=1 actual=0 seed=1
 2176.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=6 check=empty expected=0 actual=1 seed=1

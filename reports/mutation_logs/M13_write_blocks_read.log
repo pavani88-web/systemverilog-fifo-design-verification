@@ -6,9 +6,9 @@ Root cause: Write given priority instead of both being accepted.
 20738.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=rd_valid expected=1 actual=0 seed=1
 20738.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=occupancy expected=1 actual=2 seed=1
 20738.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=missing_read expected=rd_valid=1 actual=0 seed=1
-[SVA-FAIL] AP_NAME time=20743028
-[SVA-FAIL] AP_NAME time=20743028
-[SVA-FAIL] AP_NAME time=20743028
+[SVA-FAIL] AP_OCC_HOLD_RW time=20743028
+[SVA-FAIL] AP_RPTR_ADV time=20743028
+[SVA-FAIL] AP_RD_LATENCY time=20743028
 20748.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=rd_data expected=110 actual=11 seed=1
 20748.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=empty expected=1 actual=0 seed=1
 20748.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=occupancy expected=0 actual=1 seed=1
@@ -20,9 +20,9 @@ Root cause: Write given priority instead of both being accepted.
 5918.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=rd_valid expected=1 actual=0 seed=1
 5918.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=occupancy expected=1 actual=2 seed=1
 5918.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=missing_read expected=rd_valid=1 actual=0 seed=1
-[SVA-FAIL] AP_NAME time=5923028
-[SVA-FAIL] AP_NAME time=5923028
-[SVA-FAIL] AP_NAME time=5923028
+[SVA-FAIL] AP_OCC_HOLD_RW time=5923028
+[SVA-FAIL] AP_RPTR_ADV time=5923028
+[SVA-FAIL] AP_RD_LATENCY time=5923028
 5928.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=rd_data expected=110 actual=11 seed=1
 5928.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=empty expected=1 actual=0 seed=1
 5928.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=occupancy expected=0 actual=1 seed=1
@@ -36,8 +36,8 @@ Root cause: Write given priority instead of both being accepted.
 2236.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=empty expected=1 actual=0 seed=1
 2236.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=occupancy expected=0 actual=1 seed=1
 2236.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=missing_read expected=rd_valid=1 actual=0 seed=1
-[SVA-FAIL] AP_NAME time=2241026
-[SVA-FAIL] AP_NAME time=2241026
+[SVA-FAIL] AP_OCC_DEC time=2241026
+[SVA-FAIL] AP_RD_LATENCY time=2241026
 2246.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=rd_valid expected=0 actual=1 seed=1
 2246.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=underflow expected=1 actual=0 seed=1
 200.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=20 check=rd_data expected=70 actual=72 seed=1

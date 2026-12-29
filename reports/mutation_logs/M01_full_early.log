@@ -3,42 +3,42 @@ Root cause: Compare against DEPTH-1 instead of DEPTH; one slot is never usable.
 
 == w8_d16: 331 logged failure lines, first 12:
 404.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=17 check=full expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=409004
-[SVA-FAIL] AP_NAME time=415005
+[SVA-FAIL] AP_FULL_DEF time=409004
+[SVA-FAIL] AP_FULL_DEF time=415005
 580.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=17 check=full expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=585005
+[SVA-FAIL] AP_FULL_DEF time=585005
 590.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=18 check=occupancy expected=16 actual=15 seed=1
 590.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=18 check=overflow expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=595005
-[SVA-FAIL] AP_NAME time=595005
-[SVA-FAIL] AP_NAME time=595005
-[SVA-FAIL] AP_NAME time=595005
-[SVA-FAIL] AP_NAME time=595005
+[SVA-FAIL] AP_FULL_DEF time=595005
+[SVA-FAIL] AP_OCC_INC time=595005
+[SVA-FAIL] AP_WPTR_WRAP time=595005
+[SVA-FAIL] AP_MEM_WRITE time=595005
+[SVA-FAIL] AP_OVF_CLR time=595005
 
 == w8_d5: 284 logged failure lines, first 12:
 294.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=6 check=full expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=299004
-[SVA-FAIL] AP_NAME time=305005
+[SVA-FAIL] AP_FULL_DEF time=299004
+[SVA-FAIL] AP_FULL_DEF time=305005
 360.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=6 check=full expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=365005
+[SVA-FAIL] AP_FULL_DEF time=365005
 370.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=7 check=occupancy expected=5 actual=4 seed=1
 370.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=7 check=overflow expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=375005
-[SVA-FAIL] AP_NAME time=375005
-[SVA-FAIL] AP_NAME time=375005
-[SVA-FAIL] AP_NAME time=375005
-[SVA-FAIL] AP_NAME time=375005
+[SVA-FAIL] AP_FULL_DEF time=375005
+[SVA-FAIL] AP_OCC_INC time=375005
+[SVA-FAIL] AP_WPTR_WRAP time=375005
+[SVA-FAIL] AP_MEM_WRITE time=375005
+[SVA-FAIL] AP_OVF_CLR time=375005
 
 == w8_d1: 316 logged failure lines, first 12:
-[SVA-FAIL] AP_NAME time=11001
-[SVA-FAIL] AP_NAME time=11001
+[SVA-FAIL] AP_FULL_DEF time=11001
+[SVA-FAIL] AP_NOT_BOTH time=11001
 [SVA-FAIL] AP_RESET time=11001
-[SVA-FAIL] AP_NAME time=17002
-[SVA-FAIL] AP_NAME time=17002
+[SVA-FAIL] AP_FULL_DEF time=17002
+[SVA-FAIL] AP_NOT_BOTH time=17002
 [SVA-FAIL] AP_RESET time=17002
 22.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=1 check=full expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=27002
-[SVA-FAIL] AP_NAME time=27002
+[SVA-FAIL] AP_FULL_DEF time=27002
+[SVA-FAIL] AP_NOT_BOTH time=27002
 [SVA-FAIL] AP_RESET time=27002
 32.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=2 check=full expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=37002
+[SVA-FAIL] AP_FULL_DEF time=37002

@@ -5,8 +5,8 @@ Root cause: A different (plausible) policy than the specified one.
 22838.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=165 check=full expected=0 actual=1 seed=1
 22838.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=165 check=occupancy expected=15 actual=16 seed=1
 22838.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=165 check=conservation expected=15 actual=16 seed=1 accepted writes - accepted reads != occupancy
-[SVA-FAIL] AP_NAME time=22843028
-[SVA-FAIL] AP_NAME time=22843028
+[SVA-FAIL] AP_OCC_DEC time=22843028
+[SVA-FAIL] AP_WPTR_HOLD time=22843028
 22848.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=166 check=occupancy expected=14 actual=15 seed=1
 22848.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=166 check=conservation expected=14 actual=15 seed=1 accepted writes - accepted reads != occupancy
 22858.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=167 check=full expected=0 actual=1 seed=1
@@ -19,8 +19,8 @@ Root cause: A different (plausible) policy than the specified one.
 6988.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=95 check=full expected=0 actual=1 seed=1
 6988.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=95 check=occupancy expected=4 actual=5 seed=1
 6988.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=95 check=conservation expected=4 actual=5 seed=1 accepted writes - accepted reads != occupancy
-[SVA-FAIL] AP_NAME time=6993028
-[SVA-FAIL] AP_NAME time=6993028
+[SVA-FAIL] AP_OCC_DEC time=6993028
+[SVA-FAIL] AP_WPTR_HOLD time=6993028
 6998.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=96 check=overflow expected=0 actual=1 seed=1
 6998.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=96 check=conservation expected=4 actual=5 seed=1 accepted writes - accepted reads != occupancy
 7008.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=97 check=conservation expected=4 actual=5 seed=1 accepted writes - accepted reads != occupancy
@@ -34,7 +34,7 @@ Root cause: A different (plausible) policy than the specified one.
 2236.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=empty expected=1 actual=0 seed=1
 2236.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=occupancy expected=0 actual=1 seed=1
 2236.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=conservation expected=0 actual=1 seed=1 accepted writes - accepted reads != occupancy
-[SVA-FAIL] AP_NAME time=2241026
+[SVA-FAIL] AP_OCC_DEC time=2241026
 2246.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=rd_data expected=11 actual=110 seed=1
 2246.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=rd_valid expected=0 actual=1 seed=1
 2246.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=underflow expected=1 actual=0 seed=1

@@ -4,29 +4,29 @@ Root cause: Explicit wrap removed. Harmless when DEPTH is a power of two, wrong 
 == w8_d16: 0 logged failure lines, first 12:
 
 == w8_d5: 223 logged failure lines, first 12:
-[SVA-FAIL] AP_NAME time=445005
-[SVA-FAIL] AP_NAME time=445005
-[SVA-FAIL] AP_NAME time=455005
+[SVA-FAIL] AP_RPTR_RANGE time=445005
+[SVA-FAIL] AP_RPTR_WRAP time=445005
+[SVA-FAIL] AP_RPTR_RANGE time=455005
 assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
 AssertionError: 3 SVA failures (see [SVA-FAIL] lines)
-[SVA-FAIL] AP_NAME time=461006
-[SVA-FAIL] AP_NAME time=581006
-[SVA-FAIL] AP_NAME time=581006
-[SVA-FAIL] AP_NAME time=591006
-[SVA-FAIL] AP_NAME time=601006
-[SVA-FAIL] AP_NAME time=611006
-[SVA-FAIL] AP_NAME time=621006
+[SVA-FAIL] AP_RPTR_RANGE time=461006
+[SVA-FAIL] AP_RPTR_RANGE time=581006
+[SVA-FAIL] AP_RPTR_WRAP time=581006
+[SVA-FAIL] AP_RPTR_RANGE time=591006
+[SVA-FAIL] AP_RPTR_RANGE time=601006
+[SVA-FAIL] AP_RPTR_RANGE time=611006
+[SVA-FAIL] AP_RPTR_RANGE time=621006
 
 == w8_d1: 189 logged failure lines, first 12:
-[SVA-FAIL] AP_NAME time=223003
-[SVA-FAIL] AP_NAME time=223003
-[SVA-FAIL] AP_NAME time=233003
+[SVA-FAIL] AP_RPTR_RANGE time=223003
+[SVA-FAIL] AP_RPTR_WRAP time=223003
+[SVA-FAIL] AP_RPTR_RANGE time=233003
 assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
 AssertionError: 3 SVA failures (see [SVA-FAIL] lines)
-[SVA-FAIL] AP_NAME time=239004
+[SVA-FAIL] AP_RPTR_RANGE time=239004
 assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
 AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
-[SVA-FAIL] AP_NAME time=325005
-[SVA-FAIL] AP_NAME time=325005
-[SVA-FAIL] AP_NAME time=335005
+[SVA-FAIL] AP_RPTR_RANGE time=325005
+[SVA-FAIL] AP_RPTR_WRAP time=325005
+[SVA-FAIL] AP_RPTR_RANGE time=335005
 assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"

@@ -191,8 +191,8 @@
     "missed": []
    },
    "toggle": {
-    "hit": 182,
-    "total": 182,
+    "hit": 2230,
+    "total": 2230,
     "percent": 100.0,
     "missed": []
    }
@@ -541,8 +541,8 @@
     "missed": []
    },
    "toggle": {
-    "hit": 296,
-    "total": 296,
+    "hit": 1192,
+    "total": 1192,
     "percent": 100.0,
     "missed": []
    }

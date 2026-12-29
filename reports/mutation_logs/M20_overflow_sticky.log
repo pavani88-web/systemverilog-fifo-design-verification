@@ -3,42 +3,42 @@ Root cause: Pulse implemented as a sticky flag.
 
 == w8_d16: 179 logged failure lines, first 12:
 4354.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=20 check=overflow expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=4359014
+[SVA-FAIL] AP_OVF_CLR time=4359014
 4364.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=21 check=overflow expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=4369014
+[SVA-FAIL] AP_OVF_CLR time=4369014
 4374.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=22 check=overflow expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=4379014
+[SVA-FAIL] AP_OVF_CLR time=4379014
 4384.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=23 check=overflow expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=4389014
+[SVA-FAIL] AP_OVF_CLR time=4389014
 4394.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=24 check=overflow expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=4399014
+[SVA-FAIL] AP_OVF_CLR time=4399014
 4404.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=25 check=overflow expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=4409014
+[SVA-FAIL] AP_OVF_CLR time=4409014
 
 == w8_d5: 169 logged failure lines, first 12:
 1874.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=9 check=overflow expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=1879014
+[SVA-FAIL] AP_OVF_CLR time=1879014
 1884.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=10 check=overflow expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=1889014
+[SVA-FAIL] AP_OVF_CLR time=1889014
 1894.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=11 check=overflow expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=1899014
+[SVA-FAIL] AP_OVF_CLR time=1899014
 1904.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=12 check=overflow expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=1909014
+[SVA-FAIL] AP_OVF_CLR time=1909014
 1914.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=13 check=overflow expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=1919014
+[SVA-FAIL] AP_OVF_CLR time=1919014
 assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
 AssertionError: 5 SVA failures (see [SVA-FAIL] lines)
 
 == w8_d1: 189 logged failure lines, first 12:
 908.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=overflow expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=913013
+[SVA-FAIL] AP_OVF_CLR time=913013
 assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
 AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
 2236.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=overflow expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=2241026
+[SVA-FAIL] AP_OVF_CLR time=2241026
 2246.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=6 check=overflow expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=2251026
+[SVA-FAIL] AP_OVF_CLR time=2251026
 2266.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=8 check=overflow expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=2271026
+[SVA-FAIL] AP_OVF_CLR time=2271026
 2276.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=9 check=overflow expected=0 actual=1 seed=1
-[SVA-FAIL] AP_NAME time=2281026
+[SVA-FAIL] AP_OVF_CLR time=2281026

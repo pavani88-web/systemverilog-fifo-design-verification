@@ -2,13 +2,13 @@ M15_async_reset: occupancy resets asynchronously
 Root cause: negedge rst_n in the sensitivity list; state changes between clock edges.
 
 == w8_d16: 100 logged failure lines, first 12:
-[SVA-FAIL] AP_NAME time=183003
+[SVA-FAIL] AP_PTR_OCC time=183003
 assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
 AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
-[SVA-FAIL] AP_NAME time=2875010
+[SVA-FAIL] AP_PTR_OCC time=2875010
 assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
 AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
-[SVA-FAIL] AP_NAME time=4339014
+[SVA-FAIL] AP_PTR_OCC time=4339014
 assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
 AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
 16044.02ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=15 check=empty expected=0 actual=1 seed=1
@@ -16,13 +16,13 @@ AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
 16044.02ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=15 check=conservation expected=1 actual=0 seed=1 accepted writes - accepted reads != occupancy
 
 == w8_d5: 103 logged failure lines, first 12:
-[SVA-FAIL] AP_NAME time=183003
+[SVA-FAIL] AP_PTR_OCC time=183003
 assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
 AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
-[SVA-FAIL] AP_NAME time=1225010
+[SVA-FAIL] AP_PTR_OCC time=1225010
 assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
 AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
-[SVA-FAIL] AP_NAME time=1859014
+[SVA-FAIL] AP_PTR_OCC time=1859014
 assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
 AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
 3544.02ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=15 check=empty expected=0 actual=1 seed=1

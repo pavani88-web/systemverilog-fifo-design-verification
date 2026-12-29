@@ -3,42 +3,42 @@ Root cause: Enable missing on the read register.
 
 == w8_d16: 547 logged failure lines, first 12:
 172.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=rd_data expected=0 actual=90 seed=1
-[SVA-FAIL] AP_NAME time=177002
-[SVA-FAIL] AP_NAME time=177002
+[SVA-FAIL] AP_RD_HOLD time=177002
+[SVA-FAIL] AP_IDLE_STABLE time=177002
 assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
 AssertionError: 2 SVA failures (see [SVA-FAIL] lines)
 208.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=rd_data expected=0 actual=90 seed=1
-[SVA-FAIL] AP_NAME time=213003
+[SVA-FAIL] AP_RD_HOLD time=213003
 228.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=rd_data expected=90 actual=0 seed=1
-[SVA-FAIL] AP_NAME time=233003
-[SVA-FAIL] AP_NAME time=233003
+[SVA-FAIL] AP_RD_HOLD time=233003
+[SVA-FAIL] AP_IDLE_STABLE time=233003
 assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
 AssertionError: 3 SVA failures (see [SVA-FAIL] lines)
 
 == w8_d5: 450 logged failure lines, first 12:
 172.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=rd_data expected=0 actual=90 seed=1
-[SVA-FAIL] AP_NAME time=177002
-[SVA-FAIL] AP_NAME time=177002
+[SVA-FAIL] AP_RD_HOLD time=177002
+[SVA-FAIL] AP_IDLE_STABLE time=177002
 assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
 AssertionError: 2 SVA failures (see [SVA-FAIL] lines)
 208.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=rd_data expected=0 actual=90 seed=1
-[SVA-FAIL] AP_NAME time=213003
+[SVA-FAIL] AP_RD_HOLD time=213003
 228.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=rd_data expected=90 actual=0 seed=1
-[SVA-FAIL] AP_NAME time=233003
-[SVA-FAIL] AP_NAME time=233003
+[SVA-FAIL] AP_RD_HOLD time=233003
+[SVA-FAIL] AP_IDLE_STABLE time=233003
 assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
 AssertionError: 3 SVA failures (see [SVA-FAIL] lines)
 
 == w8_d1: 267 logged failure lines, first 12:
 172.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=rd_data expected=0 actual=90 seed=1
-[SVA-FAIL] AP_NAME time=177002
-[SVA-FAIL] AP_NAME time=177002
+[SVA-FAIL] AP_RD_HOLD time=177002
+[SVA-FAIL] AP_IDLE_STABLE time=177002
 assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
 AssertionError: 2 SVA failures (see [SVA-FAIL] lines)
 208.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=rd_data expected=0 actual=90 seed=1
-[SVA-FAIL] AP_NAME time=213003
+[SVA-FAIL] AP_RD_HOLD time=213003
 assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
 AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
 264.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=rd_data expected=0 actual=90 seed=1
-[SVA-FAIL] AP_NAME time=269004
+[SVA-FAIL] AP_RD_HOLD time=269004
 274.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=rd_data expected=0 actual=1 seed=1
