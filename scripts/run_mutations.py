@@ -95,7 +95,7 @@ def main():
                 "random_failed": [r["test"] for r in failed if r["suite"] == "test_fifo_random"],
                 "first_message": failed[0]["message"] if failed else "",
                 "scoreboard_checks": sorted(set(re.findall(r"\[SCOREBOARD-FAIL\].*?check=(\w+)", text))),
-                "assertions": [k for k, _ in Counter(re.findall(r"\[SVA-FAIL\] (\w+)", text)).most_common()]}
+                "assertions": [k for k, _ in Counter(re.findall(r"\[SVA-FAIL\] (AP_\w+)", text)).most_common()]}
         return configs
 
     results = []

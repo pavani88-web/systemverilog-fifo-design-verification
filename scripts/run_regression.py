@@ -203,11 +203,14 @@ def main():
         for j in jobs:
             log = BUILD / "runs" / j.name / "sim.log"
             if log.exists():
-                fails.update(re.findall(r"\[SVA-FAIL\] (\w+)", log.read_text(errors="replace")))
+                fails.update(re.findall(r"\[SVA-FAIL\] (AP_\w+)", log.read_text(errors="replace")))
         write_json(dest / "code_coverage.json", ccov)
         write_json(dest / "assertions.json", {
             "AP_" + k.removeprefix("CP_"): {"triggered": v, "failures": fails["AP_" + k.removeprefix("CP_")]}
             for k, v in sorted(sva_all.items())})
+        unknown = set(fails) - {"AP_" + k.removeprefix("CP_") for k in sva_all}
+        if unknown:        # a failure that cannot be attributed must not vanish from the report
+            raise SystemExit(f"assertion failures with unknown names: {sorted(unknown)}")
         for cfg, c in fcov.items():
             cc = " ".join(f"{k}={v['percent']}%" for k, v in ccov[cfg]["code"].items())
             print(f"{cfg:9} functional={c['percent']}% ({c['hit']}/{c['total']})  code: {cc}")

@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-29 20:50:56",
+ "generated_utc": "2026-12-29 21:03:11",
  "mode": "full",
  "git": {
-  "commit": "8dcb778e9e296f4d9f6f64c901ad700d6472900c",
-  "sources_modified": true,
+  "commit": "78354d8fc4ecbc58936e12f2d511ee11057ada21",
+  "sources_modified": false,
   "rtl_sha256_16": "84a3bf456762e22c"
  },
  "tools": {
@@ -16,7 +16,7 @@
   "cocotb": "2.1.0",
   "python": "3.13.18"
  },
- "wall_seconds": 158.1,
+ "wall_seconds": 88.8,
  "random_cycles_per_test": 3000,
  "seeds": [
   1,
@@ -69,7 +69,7 @@
    "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
    "test": "tc_001_initial_reset",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -81,7 +81,7 @@
    "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
    "test": "tc_002_reset_held_multiple_cycles",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -117,7 +117,7 @@
    "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
    "test": "tc_005_consecutive_writes",
    "status": "PASS",
-   "seconds": 0.003,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -129,7 +129,7 @@
    "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
    "test": "tc_006_consecutive_reads",
    "status": "PASS",
-   "seconds": 0.005,
+   "seconds": 0.003,
    "message": ""
   },
   {
@@ -140,6 +140,162 @@
    "suite": "test_fifo",
    "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
    "test": "tc_007_fifo_ordering",
+   "status": "PASS",
+   "seconds": 0.01,
+   "message": ""
+  },
+  {
+   "config": "w8_d16",
+   "data_width": 8,
+   "depth": 16,
+   "seed": 1,
+   "suite": "test_fifo",
+   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
+   "test": "tc_008_fill_to_capacity",
+   "status": "PASS",
+   "seconds": 0.002,
+   "message": ""
+  },
+  {
+   "config": "w8_d16",
+   "data_width": 8,
+   "depth": 16,
+   "seed": 1,
+   "suite": "test_fifo",
+   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
+   "test": "tc_009_drain_to_empty",
+   "status": "PASS",
+   "seconds": 0.003,
+   "message": ""
+  },
+  {
+   "config": "w8_d16",
+   "data_width": 8,
+   "depth": 16,
+   "seed": 1,
+   "suite": "test_fifo",
+   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
+   "test": "tc_010_full_flag_exact",
+   "status": "PASS",
+   "seconds": 0.002,
+   "message": ""
+  },
+  {
+   "config": "w8_d16",
+   "data_width": 8,
+   "depth": 16,
+   "seed": 1,
+   "suite": "test_fifo",
+   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
+   "test": "tc_011_empty_flag_exact",
+   "status": "PASS",
+   "seconds": 0.003,
+   "message": ""
+  },
+  {
+   "config": "w8_d16",
+   "data_width": 8,
+   "depth": 16,
+   "seed": 1,
+   "suite": "test_fifo",
+   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
+   "test": "tc_012_overflow_attempt",
+   "status": "PASS",
+   "seconds": 0.003,
+   "message": ""
+  },
+  {
+   "config": "w8_d16",
+   "data_width": 8,
+   "depth": 16,
+   "seed": 1,
+   "suite": "test_fifo",
+   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
+   "test": "tc_013_underflow_attempt",
+   "status": "PASS",
+   "seconds": 0.002,
+   "message": ""
+  },
+  {
+   "config": "w8_d16",
+   "data_width": 8,
+   "depth": 16,
+   "seed": 1,
+   "suite": "test_fifo",
+   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
+   "test": "tc_014_simultaneous_read_write",
+   "status": "PASS",
+   "seconds": 0.005,
+   "message": ""
+  },
+  {
+   "config": "w8_d16",
+   "data_width": 8,
+   "depth": 16,
+   "seed": 1,
+   "suite": "test_fifo",
+   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
+   "test": "tc_015_simultaneous_when_full",
+   "status": "PASS",
+   "seconds": 0.003,
+   "message": ""
+  },
+  {
+   "config": "w8_d16",
+   "data_width": 8,
+   "depth": 16,
+   "seed": 1,
+   "suite": "test_fifo",
+   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
+   "test": "tc_016_simultaneous_when_empty",
+   "status": "PASS",
+   "seconds": 0.001,
+   "message": ""
+  },
+  {
+   "config": "w8_d16",
+   "data_width": 8,
+   "depth": 16,
+   "seed": 1,
+   "suite": "test_fifo",
+   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
+   "test": "tc_017_read_pointer_wrap",
+   "status": "PASS",
+   "seconds": 0.003,
+   "message": ""
+  },
+  {
+   "config": "w8_d16",
+   "data_width": 8,
+   "depth": 16,
+   "seed": 1,
+   "suite": "test_fifo",
+   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
+   "test": "tc_018_write_pointer_wrap",
+   "status": "PASS",
+   "seconds": 0.004,
+   "message": ""
+  },
+  {
+   "config": "w8_d16",
+   "data_width": 8,
+   "depth": 16,
+   "seed": 1,
+   "suite": "test_fifo",
+   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
+   "test": "tc_019_multiple_wraps",
+   "status": "PASS",
+   "seconds": 0.078,
+   "message": ""
+  },
+  {
+   "config": "w8_d16",
+   "data_width": 8,
+   "depth": 16,
+   "seed": 1,
+   "suite": "test_fifo",
+   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
+   "test": "tc_020_reset_during_traffic",
    "status": "PASS",
    "seconds": 0.018,
    "message": ""
@@ -151,165 +307,9 @@
    "seed": 1,
    "suite": "test_fifo",
    "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
-   "test": "tc_008_fill_to_capacity",
-   "status": "PASS",
-   "seconds": 0.003,
-   "message": ""
-  },
-  {
-   "config": "w8_d16",
-   "data_width": 8,
-   "depth": 16,
-   "seed": 1,
-   "suite": "test_fifo",
-   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
-   "test": "tc_009_drain_to_empty",
-   "status": "PASS",
-   "seconds": 0.005,
-   "message": ""
-  },
-  {
-   "config": "w8_d16",
-   "data_width": 8,
-   "depth": 16,
-   "seed": 1,
-   "suite": "test_fifo",
-   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
-   "test": "tc_010_full_flag_exact",
-   "status": "PASS",
-   "seconds": 0.003,
-   "message": ""
-  },
-  {
-   "config": "w8_d16",
-   "data_width": 8,
-   "depth": 16,
-   "seed": 1,
-   "suite": "test_fifo",
-   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
-   "test": "tc_011_empty_flag_exact",
-   "status": "PASS",
-   "seconds": 0.005,
-   "message": ""
-  },
-  {
-   "config": "w8_d16",
-   "data_width": 8,
-   "depth": 16,
-   "seed": 1,
-   "suite": "test_fifo",
-   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
-   "test": "tc_012_overflow_attempt",
-   "status": "PASS",
-   "seconds": 0.006,
-   "message": ""
-  },
-  {
-   "config": "w8_d16",
-   "data_width": 8,
-   "depth": 16,
-   "seed": 1,
-   "suite": "test_fifo",
-   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
-   "test": "tc_013_underflow_attempt",
-   "status": "PASS",
-   "seconds": 0.003,
-   "message": ""
-  },
-  {
-   "config": "w8_d16",
-   "data_width": 8,
-   "depth": 16,
-   "seed": 1,
-   "suite": "test_fifo",
-   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
-   "test": "tc_014_simultaneous_read_write",
-   "status": "PASS",
-   "seconds": 0.008,
-   "message": ""
-  },
-  {
-   "config": "w8_d16",
-   "data_width": 8,
-   "depth": 16,
-   "seed": 1,
-   "suite": "test_fifo",
-   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
-   "test": "tc_015_simultaneous_when_full",
-   "status": "PASS",
-   "seconds": 0.005,
-   "message": ""
-  },
-  {
-   "config": "w8_d16",
-   "data_width": 8,
-   "depth": 16,
-   "seed": 1,
-   "suite": "test_fifo",
-   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
-   "test": "tc_016_simultaneous_when_empty",
-   "status": "PASS",
-   "seconds": 0.001,
-   "message": ""
-  },
-  {
-   "config": "w8_d16",
-   "data_width": 8,
-   "depth": 16,
-   "seed": 1,
-   "suite": "test_fifo",
-   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
-   "test": "tc_017_read_pointer_wrap",
-   "status": "PASS",
-   "seconds": 0.006,
-   "message": ""
-  },
-  {
-   "config": "w8_d16",
-   "data_width": 8,
-   "depth": 16,
-   "seed": 1,
-   "suite": "test_fifo",
-   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
-   "test": "tc_018_write_pointer_wrap",
-   "status": "PASS",
-   "seconds": 0.007,
-   "message": ""
-  },
-  {
-   "config": "w8_d16",
-   "data_width": 8,
-   "depth": 16,
-   "seed": 1,
-   "suite": "test_fifo",
-   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
-   "test": "tc_019_multiple_wraps",
-   "status": "PASS",
-   "seconds": 0.136,
-   "message": ""
-  },
-  {
-   "config": "w8_d16",
-   "data_width": 8,
-   "depth": 16,
-   "seed": 1,
-   "suite": "test_fifo",
-   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
-   "test": "tc_020_reset_during_traffic",
-   "status": "PASS",
-   "seconds": 0.031,
-   "message": ""
-  },
-  {
-   "config": "w8_d16",
-   "data_width": 8,
-   "depth": 16,
-   "seed": 1,
-   "suite": "test_fifo",
-   "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
    "test": "tc_021_reset_while_full",
    "status": "PASS",
-   "seconds": 0.008,
+   "seconds": 0.004,
    "message": ""
   },
   {
@@ -321,7 +321,7 @@
    "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
    "test": "tc_022_reset_while_partial",
    "status": "PASS",
-   "seconds": 0.005,
+   "seconds": 0.003,
    "message": ""
   },
   {
@@ -333,7 +333,7 @@
    "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
    "test": "tc_023_back_to_back",
    "status": "PASS",
-   "seconds": 0.013,
+   "seconds": 0.008,
    "message": ""
   },
   {
@@ -345,7 +345,7 @@
    "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
    "test": "tc_024_minimum_data",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -369,7 +369,7 @@
    "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
    "test": "tc_026_alternating_patterns",
    "status": "PASS",
-   "seconds": 0.009,
+   "seconds": 0.005,
    "message": ""
   },
   {
@@ -381,7 +381,7 @@
    "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
    "test": "tc_027_repeated_values",
    "status": "PASS",
-   "seconds": 0.005,
+   "seconds": 0.003,
    "message": ""
   },
   {
@@ -393,7 +393,7 @@
    "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
    "test": "tc_028_idle_cycles",
    "status": "PASS",
-   "seconds": 0.004,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -405,7 +405,7 @@
    "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
    "test": "tc_029_long_stress",
    "status": "PASS",
-   "seconds": 0.548,
+   "seconds": 0.303,
    "message": ""
   },
   {
@@ -417,7 +417,7 @@
    "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
    "test": "tc_030_every_data_bit",
    "status": "PASS",
-   "seconds": 0.005,
+   "seconds": 0.003,
    "message": ""
   },
   {
@@ -429,7 +429,7 @@
    "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
    "test": "tc_031_exact_depth",
    "status": "PASS",
-   "seconds": 0.003,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -465,7 +465,7 @@
    "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
    "test": "tc_034_read_latency_one_edge",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -477,7 +477,7 @@
    "log": "build/runs/test_fifo_w8_d16_s1/sim.log",
    "test": "tc_035_rejected_requests_have_no_side_effects",
    "status": "PASS",
-   "seconds": 0.019,
+   "seconds": 0.011,
    "message": ""
   },
   {
@@ -489,7 +489,7 @@
    "log": "build/runs/test_fifo_random_w8_d16_s1/sim.log",
    "test": "rnd_01_balanced",
    "status": "PASS",
-   "seconds": 0.397,
+   "seconds": 0.226,
    "message": ""
   },
   {
@@ -501,7 +501,7 @@
    "log": "build/runs/test_fifo_random_w8_d16_s1/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
-   "seconds": 0.404,
+   "seconds": 0.309,
    "message": ""
   },
   {
@@ -513,7 +513,7 @@
    "log": "build/runs/test_fifo_random_w8_d16_s1/sim.log",
    "test": "rnd_03_read_heavy",
    "status": "PASS",
-   "seconds": 0.296,
+   "seconds": 0.302,
    "message": ""
   },
   {
@@ -525,7 +525,7 @@
    "log": "build/runs/test_fifo_random_w8_d16_s1/sim.log",
    "test": "rnd_04_burst",
    "status": "PASS",
-   "seconds": 0.388,
+   "seconds": 0.236,
    "message": ""
   },
   {
@@ -537,7 +537,7 @@
    "log": "build/runs/test_fifo_random_w8_d16_s1/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.32,
+   "seconds": 0.225,
    "message": ""
   },
   {
@@ -549,7 +549,7 @@
    "log": "build/runs/test_fifo_random_w8_d16_s1/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.294,
+   "seconds": 0.223,
    "message": ""
   },
   {
@@ -561,7 +561,7 @@
    "log": "build/runs/test_fifo_random_w8_d16_s2/sim.log",
    "test": "rnd_01_balanced",
    "status": "PASS",
-   "seconds": 0.286,
+   "seconds": 0.234,
    "message": ""
   },
   {
@@ -573,7 +573,7 @@
    "log": "build/runs/test_fifo_random_w8_d16_s2/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
-   "seconds": 0.247,
+   "seconds": 0.333,
    "message": ""
   },
   {
@@ -584,6 +584,30 @@
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w8_d16_s2/sim.log",
    "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.282,
+   "message": ""
+  },
+  {
+   "config": "w8_d16",
+   "data_width": 8,
+   "depth": 16,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d16_s2/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.242,
+   "message": ""
+  },
+  {
+   "config": "w8_d16",
+   "data_width": 8,
+   "depth": 16,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d16_s2/sim.log",
+   "test": "rnd_05_boundary",
    "status": "PASS",
    "seconds": 0.232,
    "message": ""
@@ -595,33 +619,9 @@
    "seed": 2,
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w8_d16_s2/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.23,
-   "message": ""
-  },
-  {
-   "config": "w8_d16",
-   "data_width": 8,
-   "depth": 16,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d16_s2/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.315,
-   "message": ""
-  },
-  {
-   "config": "w8_d16",
-   "data_width": 8,
-   "depth": 16,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d16_s2/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.389,
+   "seconds": 0.377,
    "message": ""
   },
   {
@@ -632,18 +632,6 @@
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w8_d16_s3/sim.log",
    "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.233,
-   "message": ""
-  },
-  {
-   "config": "w8_d16",
-   "data_width": 8,
-   "depth": 16,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d16_s3/sim.log",
-   "test": "rnd_02_write_heavy",
    "status": "PASS",
    "seconds": 0.229,
    "message": ""
@@ -655,9 +643,21 @@
    "seed": 3,
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w8_d16_s3/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.23,
+   "message": ""
+  },
+  {
+   "config": "w8_d16",
+   "data_width": 8,
+   "depth": 16,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d16_s3/sim.log",
    "test": "rnd_03_read_heavy",
    "status": "PASS",
-   "seconds": 0.227,
+   "seconds": 0.225,
    "message": ""
   },
   {
@@ -669,7 +669,7 @@
    "log": "build/runs/test_fifo_random_w8_d16_s3/sim.log",
    "test": "rnd_04_burst",
    "status": "PASS",
-   "seconds": 0.226,
+   "seconds": 0.225,
    "message": ""
   },
   {
@@ -681,7 +681,7 @@
    "log": "build/runs/test_fifo_random_w8_d16_s3/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.279,
+   "seconds": 0.246,
    "message": ""
   },
   {
@@ -692,30 +692,6 @@
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w8_d16_s3/sim.log",
    "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.296,
-   "message": ""
-  },
-  {
-   "config": "w8_d16",
-   "data_width": 8,
-   "depth": 16,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d16_s4/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.239,
-   "message": ""
-  },
-  {
-   "config": "w8_d16",
-   "data_width": 8,
-   "depth": 16,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d16_s4/sim.log",
-   "test": "rnd_02_write_heavy",
    "status": "PASS",
    "seconds": 0.228,
    "message": ""
@@ -727,9 +703,33 @@
    "seed": 4,
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w8_d16_s4/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.248,
+   "message": ""
+  },
+  {
+   "config": "w8_d16",
+   "data_width": 8,
+   "depth": 16,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d16_s4/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.225,
+   "message": ""
+  },
+  {
+   "config": "w8_d16",
+   "data_width": 8,
+   "depth": 16,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d16_s4/sim.log",
    "test": "rnd_03_read_heavy",
    "status": "PASS",
-   "seconds": 0.227,
+   "seconds": 0.324,
    "message": ""
   },
   {
@@ -741,7 +741,7 @@
    "log": "build/runs/test_fifo_random_w8_d16_s4/sim.log",
    "test": "rnd_04_burst",
    "status": "PASS",
-   "seconds": 0.226,
+   "seconds": 0.358,
    "message": ""
   },
   {
@@ -753,7 +753,7 @@
    "log": "build/runs/test_fifo_random_w8_d16_s4/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.333,
+   "seconds": 0.313,
    "message": ""
   },
   {
@@ -765,7 +765,7 @@
    "log": "build/runs/test_fifo_random_w8_d16_s4/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.239,
+   "seconds": 0.222,
    "message": ""
   },
   {
@@ -777,7 +777,7 @@
    "log": "build/runs/test_fifo_random_w8_d16_s5/sim.log",
    "test": "rnd_01_balanced",
    "status": "PASS",
-   "seconds": 0.275,
+   "seconds": 0.245,
    "message": ""
   },
   {
@@ -789,7 +789,7 @@
    "log": "build/runs/test_fifo_random_w8_d16_s5/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
-   "seconds": 0.374,
+   "seconds": 0.388,
    "message": ""
   },
   {
@@ -801,7 +801,7 @@
    "log": "build/runs/test_fifo_random_w8_d16_s5/sim.log",
    "test": "rnd_03_read_heavy",
    "status": "PASS",
-   "seconds": 0.385,
+   "seconds": 0.271,
    "message": ""
   },
   {
@@ -813,7 +813,7 @@
    "log": "build/runs/test_fifo_random_w8_d16_s5/sim.log",
    "test": "rnd_04_burst",
    "status": "PASS",
-   "seconds": 0.355,
+   "seconds": 0.219,
    "message": ""
   },
   {
@@ -825,7 +825,7 @@
    "log": "build/runs/test_fifo_random_w8_d16_s5/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.375,
+   "seconds": 0.224,
    "message": ""
   },
   {
@@ -837,7 +837,7 @@
    "log": "build/runs/test_fifo_random_w8_d16_s5/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.384,
+   "seconds": 0.233,
    "message": ""
   },
   {
@@ -849,7 +849,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_001_initial_reset",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -861,7 +861,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_002_reset_held_multiple_cycles",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -897,7 +897,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_005_consecutive_writes",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -909,7 +909,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_006_consecutive_reads",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -921,7 +921,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_007_fifo_ordering",
    "status": "PASS",
-   "seconds": 0.005,
+   "seconds": 0.003,
    "message": ""
   },
   {
@@ -933,7 +933,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_008_fill_to_capacity",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -945,7 +945,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_009_drain_to_empty",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -957,7 +957,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_010_full_flag_exact",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -969,7 +969,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_011_empty_flag_exact",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -981,7 +981,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_012_overflow_attempt",
    "status": "PASS",
-   "seconds": 0.003,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -993,7 +993,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_013_underflow_attempt",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -1005,7 +1005,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_014_simultaneous_read_write",
    "status": "PASS",
-   "seconds": 0.003,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -1017,7 +1017,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_015_simultaneous_when_full",
    "status": "PASS",
-   "seconds": 0.003,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -1041,7 +1041,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_017_read_pointer_wrap",
    "status": "PASS",
-   "seconds": 0.003,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -1053,7 +1053,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_018_write_pointer_wrap",
    "status": "PASS",
-   "seconds": 0.003,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -1065,7 +1065,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_019_multiple_wraps",
    "status": "PASS",
-   "seconds": 0.009,
+   "seconds": 0.005,
    "message": ""
   },
   {
@@ -1077,7 +1077,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_020_reset_during_traffic",
    "status": "PASS",
-   "seconds": 0.014,
+   "seconds": 0.008,
    "message": ""
   },
   {
@@ -1089,7 +1089,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_021_reset_while_full",
    "status": "PASS",
-   "seconds": 0.003,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -1101,7 +1101,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_022_reset_while_partial",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -1113,7 +1113,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_023_back_to_back",
    "status": "PASS",
-   "seconds": 0.006,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -1125,7 +1125,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_024_minimum_data",
    "status": "PASS",
-   "seconds": 0.003,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -1137,7 +1137,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_025_maximum_data",
    "status": "PASS",
-   "seconds": 0.003,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -1149,7 +1149,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_026_alternating_patterns",
    "status": "PASS",
-   "seconds": 0.005,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -1161,7 +1161,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_027_repeated_values",
    "status": "PASS",
-   "seconds": 0.003,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -1173,7 +1173,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_028_idle_cycles",
    "status": "PASS",
-   "seconds": 0.005,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -1185,7 +1185,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_029_long_stress",
    "status": "PASS",
-   "seconds": 0.534,
+   "seconds": 0.297,
    "message": ""
   },
   {
@@ -1197,7 +1197,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_030_every_data_bit",
    "status": "PASS",
-   "seconds": 0.005,
+   "seconds": 0.003,
    "message": ""
   },
   {
@@ -1209,7 +1209,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_031_exact_depth",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -1245,7 +1245,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_034_read_latency_one_edge",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -1257,7 +1257,7 @@
    "log": "build/runs/test_fifo_w8_d4_s1/sim.log",
    "test": "tc_035_rejected_requests_have_no_side_effects",
    "status": "PASS",
-   "seconds": 0.006,
+   "seconds": 0.003,
    "message": ""
   },
   {
@@ -1269,7 +1269,7 @@
    "log": "build/runs/test_fifo_random_w8_d4_s1/sim.log",
    "test": "rnd_01_balanced",
    "status": "PASS",
-   "seconds": 0.224,
+   "seconds": 0.289,
    "message": ""
   },
   {
@@ -1281,7 +1281,7 @@
    "log": "build/runs/test_fifo_random_w8_d4_s1/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
-   "seconds": 0.216,
+   "seconds": 0.224,
    "message": ""
   },
   {
@@ -1293,7 +1293,7 @@
    "log": "build/runs/test_fifo_random_w8_d4_s1/sim.log",
    "test": "rnd_03_read_heavy",
    "status": "PASS",
-   "seconds": 0.216,
+   "seconds": 0.234,
    "message": ""
   },
   {
@@ -1303,6 +1303,150 @@
    "seed": 1,
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w8_d4_s1/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.222,
+   "message": ""
+  },
+  {
+   "config": "w8_d4",
+   "data_width": 8,
+   "depth": 4,
+   "seed": 1,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d4_s1/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.236,
+   "message": ""
+  },
+  {
+   "config": "w8_d4",
+   "data_width": 8,
+   "depth": 4,
+   "seed": 1,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d4_s1/sim.log",
+   "test": "rnd_06_random_resets",
+   "status": "PASS",
+   "seconds": 0.219,
+   "message": ""
+  },
+  {
+   "config": "w8_d4",
+   "data_width": 8,
+   "depth": 4,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d4_s2/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.225,
+   "message": ""
+  },
+  {
+   "config": "w8_d4",
+   "data_width": 8,
+   "depth": 4,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d4_s2/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.22,
+   "message": ""
+  },
+  {
+   "config": "w8_d4",
+   "data_width": 8,
+   "depth": 4,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d4_s2/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.232,
+   "message": ""
+  },
+  {
+   "config": "w8_d4",
+   "data_width": 8,
+   "depth": 4,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d4_s2/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.235,
+   "message": ""
+  },
+  {
+   "config": "w8_d4",
+   "data_width": 8,
+   "depth": 4,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d4_s2/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.22,
+   "message": ""
+  },
+  {
+   "config": "w8_d4",
+   "data_width": 8,
+   "depth": 4,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d4_s2/sim.log",
+   "test": "rnd_06_random_resets",
+   "status": "PASS",
+   "seconds": 0.217,
+   "message": ""
+  },
+  {
+   "config": "w8_d4",
+   "data_width": 8,
+   "depth": 4,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d4_s3/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.245,
+   "message": ""
+  },
+  {
+   "config": "w8_d4",
+   "data_width": 8,
+   "depth": 4,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d4_s3/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.228,
+   "message": ""
+  },
+  {
+   "config": "w8_d4",
+   "data_width": 8,
+   "depth": 4,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d4_s3/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.216,
+   "message": ""
+  },
+  {
+   "config": "w8_d4",
+   "data_width": 8,
+   "depth": 4,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d4_s3/sim.log",
    "test": "rnd_04_burst",
    "status": "PASS",
    "seconds": 0.217,
@@ -1312,9 +1456,9 @@
    "config": "w8_d4",
    "data_width": 8,
    "depth": 4,
-   "seed": 1,
+   "seed": 3,
    "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d4_s1/sim.log",
+   "log": "build/runs/test_fifo_random_w8_d4_s3/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
    "seconds": 0.218,
@@ -1324,34 +1468,10 @@
    "config": "w8_d4",
    "data_width": 8,
    "depth": 4,
-   "seed": 1,
+   "seed": 3,
    "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d4_s1/sim.log",
+   "log": "build/runs/test_fifo_random_w8_d4_s3/sim.log",
    "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.218,
-   "message": ""
-  },
-  {
-   "config": "w8_d4",
-   "data_width": 8,
-   "depth": 4,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d4_s2/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.224,
-   "message": ""
-  },
-  {
-   "config": "w8_d4",
-   "data_width": 8,
-   "depth": 4,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d4_s2/sim.log",
-   "test": "rnd_02_write_heavy",
    "status": "PASS",
    "seconds": 0.219,
    "message": ""
@@ -1360,201 +1480,9 @@
    "config": "w8_d4",
    "data_width": 8,
    "depth": 4,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d4_s2/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.219,
-   "message": ""
-  },
-  {
-   "config": "w8_d4",
-   "data_width": 8,
-   "depth": 4,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d4_s2/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.218,
-   "message": ""
-  },
-  {
-   "config": "w8_d4",
-   "data_width": 8,
-   "depth": 4,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d4_s2/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.221,
-   "message": ""
-  },
-  {
-   "config": "w8_d4",
-   "data_width": 8,
-   "depth": 4,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d4_s2/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.22,
-   "message": ""
-  },
-  {
-   "config": "w8_d4",
-   "data_width": 8,
-   "depth": 4,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d4_s3/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.394,
-   "message": ""
-  },
-  {
-   "config": "w8_d4",
-   "data_width": 8,
-   "depth": 4,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d4_s3/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.373,
-   "message": ""
-  },
-  {
-   "config": "w8_d4",
-   "data_width": 8,
-   "depth": 4,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d4_s3/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.376,
-   "message": ""
-  },
-  {
-   "config": "w8_d4",
-   "data_width": 8,
-   "depth": 4,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d4_s3/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.395,
-   "message": ""
-  },
-  {
-   "config": "w8_d4",
-   "data_width": 8,
-   "depth": 4,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d4_s3/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.343,
-   "message": ""
-  },
-  {
-   "config": "w8_d4",
-   "data_width": 8,
-   "depth": 4,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d4_s3/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.221,
-   "message": ""
-  },
-  {
-   "config": "w8_d4",
-   "data_width": 8,
-   "depth": 4,
    "seed": 4,
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w8_d4_s4/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.387,
-   "message": ""
-  },
-  {
-   "config": "w8_d4",
-   "data_width": 8,
-   "depth": 4,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d4_s4/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.375,
-   "message": ""
-  },
-  {
-   "config": "w8_d4",
-   "data_width": 8,
-   "depth": 4,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d4_s4/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.27,
-   "message": ""
-  },
-  {
-   "config": "w8_d4",
-   "data_width": 8,
-   "depth": 4,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d4_s4/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.325,
-   "message": ""
-  },
-  {
-   "config": "w8_d4",
-   "data_width": 8,
-   "depth": 4,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d4_s4/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.329,
-   "message": ""
-  },
-  {
-   "config": "w8_d4",
-   "data_width": 8,
-   "depth": 4,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d4_s4/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.324,
-   "message": ""
-  },
-  {
-   "config": "w8_d4",
-   "data_width": 8,
-   "depth": 4,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d4_s5/sim.log",
    "test": "rnd_01_balanced",
    "status": "PASS",
    "seconds": 0.227,
@@ -1564,12 +1492,84 @@
    "config": "w8_d4",
    "data_width": 8,
    "depth": 4,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d4_s4/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.219,
+   "message": ""
+  },
+  {
+   "config": "w8_d4",
+   "data_width": 8,
+   "depth": 4,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d4_s4/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.225,
+   "message": ""
+  },
+  {
+   "config": "w8_d4",
+   "data_width": 8,
+   "depth": 4,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d4_s4/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.222,
+   "message": ""
+  },
+  {
+   "config": "w8_d4",
+   "data_width": 8,
+   "depth": 4,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d4_s4/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.222,
+   "message": ""
+  },
+  {
+   "config": "w8_d4",
+   "data_width": 8,
+   "depth": 4,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d4_s4/sim.log",
+   "test": "rnd_06_random_resets",
+   "status": "PASS",
+   "seconds": 0.221,
+   "message": ""
+  },
+  {
+   "config": "w8_d4",
+   "data_width": 8,
+   "depth": 4,
+   "seed": 5,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d4_s5/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.226,
+   "message": ""
+  },
+  {
+   "config": "w8_d4",
+   "data_width": 8,
+   "depth": 4,
    "seed": 5,
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w8_d4_s5/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
-   "seconds": 0.22,
+   "seconds": 0.231,
    "message": ""
   },
   {
@@ -1581,7 +1581,7 @@
    "log": "build/runs/test_fifo_random_w8_d4_s5/sim.log",
    "test": "rnd_03_read_heavy",
    "status": "PASS",
-   "seconds": 0.216,
+   "seconds": 0.231,
    "message": ""
   },
   {
@@ -1593,7 +1593,7 @@
    "log": "build/runs/test_fifo_random_w8_d4_s5/sim.log",
    "test": "rnd_04_burst",
    "status": "PASS",
-   "seconds": 0.218,
+   "seconds": 0.224,
    "message": ""
   },
   {
@@ -1605,7 +1605,7 @@
    "log": "build/runs/test_fifo_random_w8_d4_s5/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.219,
+   "seconds": 0.229,
    "message": ""
   },
   {
@@ -1617,7 +1617,7 @@
    "log": "build/runs/test_fifo_random_w8_d4_s5/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.218,
+   "seconds": 0.22,
    "message": ""
   },
   {
@@ -1713,7 +1713,7 @@
    "log": "build/runs/test_fifo_w16_d8_s1/sim.log",
    "test": "tc_008_fill_to_capacity",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -1833,7 +1833,7 @@
    "log": "build/runs/test_fifo_w16_d8_s1/sim.log",
    "test": "tc_018_write_pointer_wrap",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.003,
    "message": ""
   },
   {
@@ -1857,7 +1857,7 @@
    "log": "build/runs/test_fifo_w16_d8_s1/sim.log",
    "test": "tc_020_reset_during_traffic",
    "status": "PASS",
-   "seconds": 0.02,
+   "seconds": 0.021,
    "message": ""
   },
   {
@@ -1941,7 +1941,7 @@
    "log": "build/runs/test_fifo_w16_d8_s1/sim.log",
    "test": "tc_027_repeated_values",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.003,
    "message": ""
   },
   {
@@ -1965,7 +1965,7 @@
    "log": "build/runs/test_fifo_w16_d8_s1/sim.log",
    "test": "tc_029_long_stress",
    "status": "PASS",
-   "seconds": 0.319,
+   "seconds": 0.325,
    "message": ""
   },
   {
@@ -2049,7 +2049,7 @@
    "log": "build/runs/test_fifo_random_w16_d8_s1/sim.log",
    "test": "rnd_01_balanced",
    "status": "PASS",
-   "seconds": 0.238,
+   "seconds": 0.243,
    "message": ""
   },
   {
@@ -2061,7 +2061,7 @@
    "log": "build/runs/test_fifo_random_w16_d8_s1/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
-   "seconds": 0.235,
+   "seconds": 0.237,
    "message": ""
   },
   {
@@ -2073,7 +2073,7 @@
    "log": "build/runs/test_fifo_random_w16_d8_s1/sim.log",
    "test": "rnd_03_read_heavy",
    "status": "PASS",
-   "seconds": 0.233,
+   "seconds": 0.238,
    "message": ""
   },
   {
@@ -2097,7 +2097,7 @@
    "log": "build/runs/test_fifo_random_w16_d8_s1/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.235,
+   "seconds": 0.237,
    "message": ""
   },
   {
@@ -2109,7 +2109,7 @@
    "log": "build/runs/test_fifo_random_w16_d8_s1/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.235,
+   "seconds": 0.245,
    "message": ""
   },
   {
@@ -2121,7 +2121,7 @@
    "log": "build/runs/test_fifo_random_w16_d8_s2/sim.log",
    "test": "rnd_01_balanced",
    "status": "PASS",
-   "seconds": 0.242,
+   "seconds": 0.244,
    "message": ""
   },
   {
@@ -2133,7 +2133,7 @@
    "log": "build/runs/test_fifo_random_w16_d8_s2/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
-   "seconds": 0.248,
+   "seconds": 0.236,
    "message": ""
   },
   {
@@ -2145,7 +2145,7 @@
    "log": "build/runs/test_fifo_random_w16_d8_s2/sim.log",
    "test": "rnd_03_read_heavy",
    "status": "PASS",
-   "seconds": 0.364,
+   "seconds": 0.239,
    "message": ""
   },
   {
@@ -2157,7 +2157,7 @@
    "log": "build/runs/test_fifo_random_w16_d8_s2/sim.log",
    "test": "rnd_04_burst",
    "status": "PASS",
-   "seconds": 0.375,
+   "seconds": 0.236,
    "message": ""
   },
   {
@@ -2169,7 +2169,7 @@
    "log": "build/runs/test_fifo_random_w16_d8_s2/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.377,
+   "seconds": 0.24,
    "message": ""
   },
   {
@@ -2181,7 +2181,7 @@
    "log": "build/runs/test_fifo_random_w16_d8_s2/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.375,
+   "seconds": 0.235,
    "message": ""
   },
   {
@@ -2203,6 +2203,150 @@
    "seed": 3,
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w16_d8_s3/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.234,
+   "message": ""
+  },
+  {
+   "config": "w16_d8",
+   "data_width": 16,
+   "depth": 8,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w16_d8_s3/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.234,
+   "message": ""
+  },
+  {
+   "config": "w16_d8",
+   "data_width": 16,
+   "depth": 8,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w16_d8_s3/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.233,
+   "message": ""
+  },
+  {
+   "config": "w16_d8",
+   "data_width": 16,
+   "depth": 8,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w16_d8_s3/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.238,
+   "message": ""
+  },
+  {
+   "config": "w16_d8",
+   "data_width": 16,
+   "depth": 8,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w16_d8_s3/sim.log",
+   "test": "rnd_06_random_resets",
+   "status": "PASS",
+   "seconds": 0.236,
+   "message": ""
+  },
+  {
+   "config": "w16_d8",
+   "data_width": 16,
+   "depth": 8,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w16_d8_s4/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.26,
+   "message": ""
+  },
+  {
+   "config": "w16_d8",
+   "data_width": 16,
+   "depth": 8,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w16_d8_s4/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.265,
+   "message": ""
+  },
+  {
+   "config": "w16_d8",
+   "data_width": 16,
+   "depth": 8,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w16_d8_s4/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.25,
+   "message": ""
+  },
+  {
+   "config": "w16_d8",
+   "data_width": 16,
+   "depth": 8,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w16_d8_s4/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.251,
+   "message": ""
+  },
+  {
+   "config": "w16_d8",
+   "data_width": 16,
+   "depth": 8,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w16_d8_s4/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.241,
+   "message": ""
+  },
+  {
+   "config": "w16_d8",
+   "data_width": 16,
+   "depth": 8,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w16_d8_s4/sim.log",
+   "test": "rnd_06_random_resets",
+   "status": "PASS",
+   "seconds": 0.238,
+   "message": ""
+  },
+  {
+   "config": "w16_d8",
+   "data_width": 16,
+   "depth": 8,
+   "seed": 5,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w16_d8_s5/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.246,
+   "message": ""
+  },
+  {
+   "config": "w16_d8",
+   "data_width": 16,
+   "depth": 8,
+   "seed": 5,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w16_d8_s5/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
    "seconds": 0.239,
@@ -2212,166 +2356,34 @@
    "config": "w16_d8",
    "data_width": 16,
    "depth": 8,
-   "seed": 3,
+   "seed": 5,
    "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w16_d8_s3/sim.log",
+   "log": "build/runs/test_fifo_random_w16_d8_s5/sim.log",
    "test": "rnd_03_read_heavy",
    "status": "PASS",
-   "seconds": 0.233,
+   "seconds": 0.236,
    "message": ""
   },
   {
    "config": "w16_d8",
    "data_width": 16,
    "depth": 8,
-   "seed": 3,
+   "seed": 5,
    "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w16_d8_s3/sim.log",
+   "log": "build/runs/test_fifo_random_w16_d8_s5/sim.log",
    "test": "rnd_04_burst",
    "status": "PASS",
-   "seconds": 0.235,
+   "seconds": 0.238,
    "message": ""
   },
   {
    "config": "w16_d8",
    "data_width": 16,
    "depth": 8,
-   "seed": 3,
+   "seed": 5,
    "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w16_d8_s3/sim.log",
+   "log": "build/runs/test_fifo_random_w16_d8_s5/sim.log",
    "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.241,
-   "message": ""
-  },
-  {
-   "config": "w16_d8",
-   "data_width": 16,
-   "depth": 8,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w16_d8_s3/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.237,
-   "message": ""
-  },
-  {
-   "config": "w16_d8",
-   "data_width": 16,
-   "depth": 8,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w16_d8_s4/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.242,
-   "message": ""
-  },
-  {
-   "config": "w16_d8",
-   "data_width": 16,
-   "depth": 8,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w16_d8_s4/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.235,
-   "message": ""
-  },
-  {
-   "config": "w16_d8",
-   "data_width": 16,
-   "depth": 8,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w16_d8_s4/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.362,
-   "message": ""
-  },
-  {
-   "config": "w16_d8",
-   "data_width": 16,
-   "depth": 8,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w16_d8_s4/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.324,
-   "message": ""
-  },
-  {
-   "config": "w16_d8",
-   "data_width": 16,
-   "depth": 8,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w16_d8_s4/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.243,
-   "message": ""
-  },
-  {
-   "config": "w16_d8",
-   "data_width": 16,
-   "depth": 8,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w16_d8_s4/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.242,
-   "message": ""
-  },
-  {
-   "config": "w16_d8",
-   "data_width": 16,
-   "depth": 8,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w16_d8_s5/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.241,
-   "message": ""
-  },
-  {
-   "config": "w16_d8",
-   "data_width": 16,
-   "depth": 8,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w16_d8_s5/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.237,
-   "message": ""
-  },
-  {
-   "config": "w16_d8",
-   "data_width": 16,
-   "depth": 8,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w16_d8_s5/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.244,
-   "message": ""
-  },
-  {
-   "config": "w16_d8",
-   "data_width": 16,
-   "depth": 8,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w16_d8_s5/sim.log",
-   "test": "rnd_04_burst",
    "status": "PASS",
    "seconds": 0.24,
    "message": ""
@@ -2383,21 +2395,9 @@
    "seed": 5,
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w16_d8_s5/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.244,
-   "message": ""
-  },
-  {
-   "config": "w16_d8",
-   "data_width": 16,
-   "depth": 8,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w16_d8_s5/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.239,
+   "seconds": 0.234,
    "message": ""
   },
   {
@@ -2409,7 +2409,7 @@
    "log": "build/runs/test_fifo_w32_d32_s1/sim.log",
    "test": "tc_001_initial_reset",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -2625,7 +2625,7 @@
    "log": "build/runs/test_fifo_w32_d32_s1/sim.log",
    "test": "tc_019_multiple_wraps",
    "status": "PASS",
-   "seconds": 0.359,
+   "seconds": 0.368,
    "message": ""
   },
   {
@@ -2637,7 +2637,7 @@
    "log": "build/runs/test_fifo_w32_d32_s1/sim.log",
    "test": "tc_020_reset_during_traffic",
    "status": "PASS",
-   "seconds": 0.035,
+   "seconds": 0.034,
    "message": ""
   },
   {
@@ -2745,7 +2745,7 @@
    "log": "build/runs/test_fifo_w32_d32_s1/sim.log",
    "test": "tc_029_long_stress",
    "status": "PASS",
-   "seconds": 0.354,
+   "seconds": 0.351,
    "message": ""
   },
   {
@@ -2757,7 +2757,7 @@
    "log": "build/runs/test_fifo_w32_d32_s1/sim.log",
    "test": "tc_030_every_data_bit",
    "status": "PASS",
-   "seconds": 0.013,
+   "seconds": 0.012,
    "message": ""
   },
   {
@@ -2829,7 +2829,7 @@
    "log": "build/runs/test_fifo_random_w32_d32_s1/sim.log",
    "test": "rnd_01_balanced",
    "status": "PASS",
-   "seconds": 0.439,
+   "seconds": 0.273,
    "message": ""
   },
   {
@@ -2841,7 +2841,7 @@
    "log": "build/runs/test_fifo_random_w32_d32_s1/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
-   "seconds": 0.382,
+   "seconds": 0.265,
    "message": ""
   },
   {
@@ -2853,7 +2853,7 @@
    "log": "build/runs/test_fifo_random_w32_d32_s1/sim.log",
    "test": "rnd_03_read_heavy",
    "status": "PASS",
-   "seconds": 0.269,
+   "seconds": 0.267,
    "message": ""
   },
   {
@@ -2865,7 +2865,7 @@
    "log": "build/runs/test_fifo_random_w32_d32_s1/sim.log",
    "test": "rnd_04_burst",
    "status": "PASS",
-   "seconds": 0.288,
+   "seconds": 0.271,
    "message": ""
   },
   {
@@ -2877,7 +2877,7 @@
    "log": "build/runs/test_fifo_random_w32_d32_s1/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.271,
+   "seconds": 0.27,
    "message": ""
   },
   {
@@ -2888,66 +2888,6 @@
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w32_d32_s1/sim.log",
    "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.271,
-   "message": ""
-  },
-  {
-   "config": "w32_d32",
-   "data_width": 32,
-   "depth": 32,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w32_d32_s2/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.268,
-   "message": ""
-  },
-  {
-   "config": "w32_d32",
-   "data_width": 32,
-   "depth": 32,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w32_d32_s2/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.264,
-   "message": ""
-  },
-  {
-   "config": "w32_d32",
-   "data_width": 32,
-   "depth": 32,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w32_d32_s2/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.266,
-   "message": ""
-  },
-  {
-   "config": "w32_d32",
-   "data_width": 32,
-   "depth": 32,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w32_d32_s2/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.265,
-   "message": ""
-  },
-  {
-   "config": "w32_d32",
-   "data_width": 32,
-   "depth": 32,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w32_d32_s2/sim.log",
-   "test": "rnd_05_boundary",
    "status": "PASS",
    "seconds": 0.267,
    "message": ""
@@ -2959,9 +2899,69 @@
    "seed": 2,
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w32_d32_s2/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.283,
+   "message": ""
+  },
+  {
+   "config": "w32_d32",
+   "data_width": 32,
+   "depth": 32,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w32_d32_s2/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.272,
+   "message": ""
+  },
+  {
+   "config": "w32_d32",
+   "data_width": 32,
+   "depth": 32,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w32_d32_s2/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.273,
+   "message": ""
+  },
+  {
+   "config": "w32_d32",
+   "data_width": 32,
+   "depth": 32,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w32_d32_s2/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.267,
+   "message": ""
+  },
+  {
+   "config": "w32_d32",
+   "data_width": 32,
+   "depth": 32,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w32_d32_s2/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.276,
+   "message": ""
+  },
+  {
+   "config": "w32_d32",
+   "data_width": 32,
+   "depth": 32,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w32_d32_s2/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.265,
+   "seconds": 0.275,
    "message": ""
   },
   {
@@ -2985,6 +2985,90 @@
    "log": "build/runs/test_fifo_random_w32_d32_s3/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
+   "seconds": 0.266,
+   "message": ""
+  },
+  {
+   "config": "w32_d32",
+   "data_width": 32,
+   "depth": 32,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w32_d32_s3/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.27,
+   "message": ""
+  },
+  {
+   "config": "w32_d32",
+   "data_width": 32,
+   "depth": 32,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w32_d32_s3/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.27,
+   "message": ""
+  },
+  {
+   "config": "w32_d32",
+   "data_width": 32,
+   "depth": 32,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w32_d32_s3/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.272,
+   "message": ""
+  },
+  {
+   "config": "w32_d32",
+   "data_width": 32,
+   "depth": 32,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w32_d32_s3/sim.log",
+   "test": "rnd_06_random_resets",
+   "status": "PASS",
+   "seconds": 0.266,
+   "message": ""
+  },
+  {
+   "config": "w32_d32",
+   "data_width": 32,
+   "depth": 32,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w32_d32_s4/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.276,
+   "message": ""
+  },
+  {
+   "config": "w32_d32",
+   "data_width": 32,
+   "depth": 32,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w32_d32_s4/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.266,
+   "message": ""
+  },
+  {
+   "config": "w32_d32",
+   "data_width": 32,
+   "depth": 32,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w32_d32_s4/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
    "seconds": 0.269,
    "message": ""
   },
@@ -2992,82 +3076,10 @@
    "config": "w32_d32",
    "data_width": 32,
    "depth": 32,
-   "seed": 3,
+   "seed": 4,
    "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w32_d32_s3/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.27,
-   "message": ""
-  },
-  {
-   "config": "w32_d32",
-   "data_width": 32,
-   "depth": 32,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w32_d32_s3/sim.log",
+   "log": "build/runs/test_fifo_random_w32_d32_s4/sim.log",
    "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.263,
-   "message": ""
-  },
-  {
-   "config": "w32_d32",
-   "data_width": 32,
-   "depth": 32,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w32_d32_s3/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.268,
-   "message": ""
-  },
-  {
-   "config": "w32_d32",
-   "data_width": 32,
-   "depth": 32,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w32_d32_s3/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.264,
-   "message": ""
-  },
-  {
-   "config": "w32_d32",
-   "data_width": 32,
-   "depth": 32,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w32_d32_s4/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.272,
-   "message": ""
-  },
-  {
-   "config": "w32_d32",
-   "data_width": 32,
-   "depth": 32,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w32_d32_s4/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.268,
-   "message": ""
-  },
-  {
-   "config": "w32_d32",
-   "data_width": 32,
-   "depth": 32,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w32_d32_s4/sim.log",
-   "test": "rnd_03_read_heavy",
    "status": "PASS",
    "seconds": 0.27,
    "message": ""
@@ -3079,21 +3091,9 @@
    "seed": 4,
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w32_d32_s4/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.267,
-   "message": ""
-  },
-  {
-   "config": "w32_d32",
-   "data_width": 32,
-   "depth": 32,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w32_d32_s4/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.272,
+   "seconds": 0.273,
    "message": ""
   },
   {
@@ -3105,7 +3105,7 @@
    "log": "build/runs/test_fifo_random_w32_d32_s4/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.265,
+   "seconds": 0.266,
    "message": ""
   },
   {
@@ -3117,7 +3117,7 @@
    "log": "build/runs/test_fifo_random_w32_d32_s5/sim.log",
    "test": "rnd_01_balanced",
    "status": "PASS",
-   "seconds": 0.275,
+   "seconds": 0.286,
    "message": ""
   },
   {
@@ -3129,7 +3129,7 @@
    "log": "build/runs/test_fifo_random_w32_d32_s5/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
-   "seconds": 0.282,
+   "seconds": 0.274,
    "message": ""
   },
   {
@@ -3140,44 +3140,44 @@
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w32_d32_s5/sim.log",
    "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.269,
+   "message": ""
+  },
+  {
+   "config": "w32_d32",
+   "data_width": 32,
+   "depth": 32,
+   "seed": 5,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w32_d32_s5/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.276,
+   "message": ""
+  },
+  {
+   "config": "w32_d32",
+   "data_width": 32,
+   "depth": 32,
+   "seed": 5,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w32_d32_s5/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.274,
+   "message": ""
+  },
+  {
+   "config": "w32_d32",
+   "data_width": 32,
+   "depth": 32,
+   "seed": 5,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w32_d32_s5/sim.log",
+   "test": "rnd_06_random_resets",
    "status": "PASS",
    "seconds": 0.271,
-   "message": ""
-  },
-  {
-   "config": "w32_d32",
-   "data_width": 32,
-   "depth": 32,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w32_d32_s5/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.268,
-   "message": ""
-  },
-  {
-   "config": "w32_d32",
-   "data_width": 32,
-   "depth": 32,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w32_d32_s5/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.27,
-   "message": ""
-  },
-  {
-   "config": "w32_d32",
-   "data_width": 32,
-   "depth": 32,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w32_d32_s5/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.267,
    "message": ""
   },
   {
@@ -3261,7 +3261,7 @@
    "log": "build/runs/test_fifo_w8_d5_s1/sim.log",
    "test": "tc_007_fifo_ordering",
    "status": "PASS",
-   "seconds": 0.003,
+   "seconds": 0.005,
    "message": ""
   },
   {
@@ -3405,7 +3405,7 @@
    "log": "build/runs/test_fifo_w8_d5_s1/sim.log",
    "test": "tc_019_multiple_wraps",
    "status": "PASS",
-   "seconds": 0.008,
+   "seconds": 0.007,
    "message": ""
   },
   {
@@ -3477,7 +3477,7 @@
    "log": "build/runs/test_fifo_w8_d5_s1/sim.log",
    "test": "tc_025_maximum_data",
    "status": "PASS",
-   "seconds": 0.001,
+   "seconds": 0.003,
    "message": ""
   },
   {
@@ -3525,7 +3525,7 @@
    "log": "build/runs/test_fifo_w8_d5_s1/sim.log",
    "test": "tc_029_long_stress",
    "status": "PASS",
-   "seconds": 0.302,
+   "seconds": 0.314,
    "message": ""
   },
   {
@@ -3561,7 +3561,7 @@
    "log": "build/runs/test_fifo_w8_d5_s1/sim.log",
    "test": "tc_032_non_power_of_two_wrap",
    "status": "PASS",
-   "seconds": 0.008,
+   "seconds": 0.007,
    "message": ""
   },
   {
@@ -3621,7 +3621,7 @@
    "log": "build/runs/test_fifo_random_w8_d5_s1/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
-   "seconds": 0.221,
+   "seconds": 0.239,
    "message": ""
   },
   {
@@ -3632,18 +3632,6 @@
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w8_d5_s1/sim.log",
    "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.221,
-   "message": ""
-  },
-  {
-   "config": "w8_d5",
-   "data_width": 8,
-   "depth": 5,
-   "seed": 1,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d5_s1/sim.log",
-   "test": "rnd_04_burst",
    "status": "PASS",
    "seconds": 0.219,
    "message": ""
@@ -3655,9 +3643,21 @@
    "seed": 1,
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w8_d5_s1/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.224,
+   "message": ""
+  },
+  {
+   "config": "w8_d5",
+   "data_width": 8,
+   "depth": 5,
+   "seed": 1,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d5_s1/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.229,
+   "seconds": 0.231,
    "message": ""
   },
   {
@@ -3669,7 +3669,7 @@
    "log": "build/runs/test_fifo_random_w8_d5_s1/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.224,
+   "seconds": 0.239,
    "message": ""
   },
   {
@@ -3681,7 +3681,7 @@
    "log": "build/runs/test_fifo_random_w8_d5_s2/sim.log",
    "test": "rnd_01_balanced",
    "status": "PASS",
-   "seconds": 0.224,
+   "seconds": 0.331,
    "message": ""
   },
   {
@@ -3693,7 +3693,7 @@
    "log": "build/runs/test_fifo_random_w8_d5_s2/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
-   "seconds": 0.214,
+   "seconds": 0.393,
    "message": ""
   },
   {
@@ -3705,7 +3705,7 @@
    "log": "build/runs/test_fifo_random_w8_d5_s2/sim.log",
    "test": "rnd_03_read_heavy",
    "status": "PASS",
-   "seconds": 0.22,
+   "seconds": 0.391,
    "message": ""
   },
   {
@@ -3717,7 +3717,7 @@
    "log": "build/runs/test_fifo_random_w8_d5_s2/sim.log",
    "test": "rnd_04_burst",
    "status": "PASS",
-   "seconds": 0.216,
+   "seconds": 0.385,
    "message": ""
   },
   {
@@ -3729,7 +3729,7 @@
    "log": "build/runs/test_fifo_random_w8_d5_s2/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.222,
+   "seconds": 0.278,
    "message": ""
   },
   {
@@ -3740,54 +3740,6 @@
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w8_d5_s2/sim.log",
    "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.217,
-   "message": ""
-  },
-  {
-   "config": "w8_d5",
-   "data_width": 8,
-   "depth": 5,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d5_s3/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.227,
-   "message": ""
-  },
-  {
-   "config": "w8_d5",
-   "data_width": 8,
-   "depth": 5,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d5_s3/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.221,
-   "message": ""
-  },
-  {
-   "config": "w8_d5",
-   "data_width": 8,
-   "depth": 5,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d5_s3/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.219,
-   "message": ""
-  },
-  {
-   "config": "w8_d5",
-   "data_width": 8,
-   "depth": 5,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d5_s3/sim.log",
-   "test": "rnd_04_burst",
    "status": "PASS",
    "seconds": 0.218,
    "message": ""
@@ -3799,9 +3751,57 @@
    "seed": 3,
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w8_d5_s3/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.365,
+   "message": ""
+  },
+  {
+   "config": "w8_d5",
+   "data_width": 8,
+   "depth": 5,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d5_s3/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.379,
+   "message": ""
+  },
+  {
+   "config": "w8_d5",
+   "data_width": 8,
+   "depth": 5,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d5_s3/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.381,
+   "message": ""
+  },
+  {
+   "config": "w8_d5",
+   "data_width": 8,
+   "depth": 5,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d5_s3/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.379,
+   "message": ""
+  },
+  {
+   "config": "w8_d5",
+   "data_width": 8,
+   "depth": 5,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d5_s3/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.219,
+   "seconds": 0.346,
    "message": ""
   },
   {
@@ -3813,7 +3813,7 @@
    "log": "build/runs/test_fifo_random_w8_d5_s3/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.214,
+   "seconds": 0.38,
    "message": ""
   },
   {
@@ -3825,7 +3825,7 @@
    "log": "build/runs/test_fifo_random_w8_d5_s4/sim.log",
    "test": "rnd_01_balanced",
    "status": "PASS",
-   "seconds": 0.227,
+   "seconds": 0.228,
    "message": ""
   },
   {
@@ -3837,7 +3837,7 @@
    "log": "build/runs/test_fifo_random_w8_d5_s4/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
-   "seconds": 0.222,
+   "seconds": 0.22,
    "message": ""
   },
   {
@@ -3849,7 +3849,7 @@
    "log": "build/runs/test_fifo_random_w8_d5_s4/sim.log",
    "test": "rnd_03_read_heavy",
    "status": "PASS",
-   "seconds": 0.224,
+   "seconds": 0.216,
    "message": ""
   },
   {
@@ -3861,7 +3861,7 @@
    "log": "build/runs/test_fifo_random_w8_d5_s4/sim.log",
    "test": "rnd_04_burst",
    "status": "PASS",
-   "seconds": 0.233,
+   "seconds": 0.219,
    "message": ""
   },
   {
@@ -3873,7 +3873,7 @@
    "log": "build/runs/test_fifo_random_w8_d5_s4/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.231,
+   "seconds": 0.219,
    "message": ""
   },
   {
@@ -3885,7 +3885,7 @@
    "log": "build/runs/test_fifo_random_w8_d5_s4/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.264,
+   "seconds": 0.215,
    "message": ""
   },
   {
@@ -3897,7 +3897,7 @@
    "log": "build/runs/test_fifo_random_w8_d5_s5/sim.log",
    "test": "rnd_01_balanced",
    "status": "PASS",
-   "seconds": 0.226,
+   "seconds": 0.23,
    "message": ""
   },
   {
@@ -3909,7 +3909,7 @@
    "log": "build/runs/test_fifo_random_w8_d5_s5/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
-   "seconds": 0.217,
+   "seconds": 0.305,
    "message": ""
   },
   {
@@ -3921,7 +3921,7 @@
    "log": "build/runs/test_fifo_random_w8_d5_s5/sim.log",
    "test": "rnd_03_read_heavy",
    "status": "PASS",
-   "seconds": 0.223,
+   "seconds": 0.387,
    "message": ""
   },
   {
@@ -3933,7 +3933,7 @@
    "log": "build/runs/test_fifo_random_w8_d5_s5/sim.log",
    "test": "rnd_04_burst",
    "status": "PASS",
-   "seconds": 0.222,
+   "seconds": 0.358,
    "message": ""
   },
   {
@@ -3945,7 +3945,7 @@
    "log": "build/runs/test_fifo_random_w8_d5_s5/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.225,
+   "seconds": 0.387,
    "message": ""
   },
   {
@@ -3957,7 +3957,7 @@
    "log": "build/runs/test_fifo_random_w8_d5_s5/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.321,
+   "seconds": 0.393,
    "message": ""
   },
   {
@@ -4041,7 +4041,7 @@
    "log": "build/runs/test_fifo_w8_d3_s1/sim.log",
    "test": "tc_007_fifo_ordering",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.003,
    "message": ""
   },
   {
@@ -4101,7 +4101,7 @@
    "log": "build/runs/test_fifo_w8_d3_s1/sim.log",
    "test": "tc_012_overflow_attempt",
    "status": "PASS",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -4305,7 +4305,7 @@
    "log": "build/runs/test_fifo_w8_d3_s1/sim.log",
    "test": "tc_029_long_stress",
    "status": "PASS",
-   "seconds": 0.297,
+   "seconds": 0.294,
    "message": ""
   },
   {
@@ -4389,7 +4389,7 @@
    "log": "build/runs/test_fifo_random_w8_d3_s1/sim.log",
    "test": "rnd_01_balanced",
    "status": "PASS",
-   "seconds": 0.22,
+   "seconds": 0.224,
    "message": ""
   },
   {
@@ -4401,7 +4401,7 @@
    "log": "build/runs/test_fifo_random_w8_d3_s1/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
-   "seconds": 0.216,
+   "seconds": 0.215,
    "message": ""
   },
   {
@@ -4413,7 +4413,7 @@
    "log": "build/runs/test_fifo_random_w8_d3_s1/sim.log",
    "test": "rnd_03_read_heavy",
    "status": "PASS",
-   "seconds": 0.216,
+   "seconds": 0.226,
    "message": ""
   },
   {
@@ -4424,42 +4424,6 @@
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w8_d3_s1/sim.log",
    "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.222,
-   "message": ""
-  },
-  {
-   "config": "w8_d3",
-   "data_width": 8,
-   "depth": 3,
-   "seed": 1,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s1/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.218,
-   "message": ""
-  },
-  {
-   "config": "w8_d3",
-   "data_width": 8,
-   "depth": 3,
-   "seed": 1,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s1/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.215,
-   "message": ""
-  },
-  {
-   "config": "w8_d3",
-   "data_width": 8,
-   "depth": 3,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s2/sim.log",
-   "test": "rnd_01_balanced",
    "status": "PASS",
    "seconds": 0.221,
    "message": ""
@@ -4468,22 +4432,22 @@
    "config": "w8_d3",
    "data_width": 8,
    "depth": 3,
-   "seed": 2,
+   "seed": 1,
    "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s2/sim.log",
-   "test": "rnd_02_write_heavy",
+   "log": "build/runs/test_fifo_random_w8_d3_s1/sim.log",
+   "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.216,
+   "seconds": 0.221,
    "message": ""
   },
   {
    "config": "w8_d3",
    "data_width": 8,
    "depth": 3,
-   "seed": 2,
+   "seed": 1,
    "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s2/sim.log",
-   "test": "rnd_03_read_heavy",
+   "log": "build/runs/test_fifo_random_w8_d3_s1/sim.log",
+   "test": "rnd_06_random_resets",
    "status": "PASS",
    "seconds": 0.217,
    "message": ""
@@ -4495,9 +4459,9 @@
    "seed": 2,
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w8_d3_s2/sim.log",
-   "test": "rnd_04_burst",
+   "test": "rnd_01_balanced",
    "status": "PASS",
-   "seconds": 0.216,
+   "seconds": 0.378,
    "message": ""
   },
   {
@@ -4507,9 +4471,9 @@
    "seed": 2,
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w8_d3_s2/sim.log",
-   "test": "rnd_05_boundary",
+   "test": "rnd_02_write_heavy",
    "status": "PASS",
-   "seconds": 0.22,
+   "seconds": 0.371,
    "message": ""
   },
   {
@@ -4519,211 +4483,7 @@
    "seed": 2,
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w8_d3_s2/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.215,
-   "message": ""
-  },
-  {
-   "config": "w8_d3",
-   "data_width": 8,
-   "depth": 3,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s3/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.335,
-   "message": ""
-  },
-  {
-   "config": "w8_d3",
-   "data_width": 8,
-   "depth": 3,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s3/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.22,
-   "message": ""
-  },
-  {
-   "config": "w8_d3",
-   "data_width": 8,
-   "depth": 3,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s3/sim.log",
    "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.217,
-   "message": ""
-  },
-  {
-   "config": "w8_d3",
-   "data_width": 8,
-   "depth": 3,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s3/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.219,
-   "message": ""
-  },
-  {
-   "config": "w8_d3",
-   "data_width": 8,
-   "depth": 3,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s3/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.354,
-   "message": ""
-  },
-  {
-   "config": "w8_d3",
-   "data_width": 8,
-   "depth": 3,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s3/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.374,
-   "message": ""
-  },
-  {
-   "config": "w8_d3",
-   "data_width": 8,
-   "depth": 3,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s4/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.274,
-   "message": ""
-  },
-  {
-   "config": "w8_d3",
-   "data_width": 8,
-   "depth": 3,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s4/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.218,
-   "message": ""
-  },
-  {
-   "config": "w8_d3",
-   "data_width": 8,
-   "depth": 3,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s4/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.217,
-   "message": ""
-  },
-  {
-   "config": "w8_d3",
-   "data_width": 8,
-   "depth": 3,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s4/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.28,
-   "message": ""
-  },
-  {
-   "config": "w8_d3",
-   "data_width": 8,
-   "depth": 3,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s4/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.381,
-   "message": ""
-  },
-  {
-   "config": "w8_d3",
-   "data_width": 8,
-   "depth": 3,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s4/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.356,
-   "message": ""
-  },
-  {
-   "config": "w8_d3",
-   "data_width": 8,
-   "depth": 3,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s5/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.296,
-   "message": ""
-  },
-  {
-   "config": "w8_d3",
-   "data_width": 8,
-   "depth": 3,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s5/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.325,
-   "message": ""
-  },
-  {
-   "config": "w8_d3",
-   "data_width": 8,
-   "depth": 3,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s5/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.328,
-   "message": ""
-  },
-  {
-   "config": "w8_d3",
-   "data_width": 8,
-   "depth": 3,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s5/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.325,
-   "message": ""
-  },
-  {
-   "config": "w8_d3",
-   "data_width": 8,
-   "depth": 3,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d3_s5/sim.log",
-   "test": "rnd_05_boundary",
    "status": "PASS",
    "seconds": 0.34,
    "message": ""
@@ -4732,12 +4492,252 @@
    "config": "w8_d3",
    "data_width": 8,
    "depth": 3,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d3_s2/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.374,
+   "message": ""
+  },
+  {
+   "config": "w8_d3",
+   "data_width": 8,
+   "depth": 3,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d3_s2/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.376,
+   "message": ""
+  },
+  {
+   "config": "w8_d3",
+   "data_width": 8,
+   "depth": 3,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d3_s2/sim.log",
+   "test": "rnd_06_random_resets",
+   "status": "PASS",
+   "seconds": 0.371,
+   "message": ""
+  },
+  {
+   "config": "w8_d3",
+   "data_width": 8,
+   "depth": 3,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d3_s3/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.225,
+   "message": ""
+  },
+  {
+   "config": "w8_d3",
+   "data_width": 8,
+   "depth": 3,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d3_s3/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.217,
+   "message": ""
+  },
+  {
+   "config": "w8_d3",
+   "data_width": 8,
+   "depth": 3,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d3_s3/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.222,
+   "message": ""
+  },
+  {
+   "config": "w8_d3",
+   "data_width": 8,
+   "depth": 3,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d3_s3/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.228,
+   "message": ""
+  },
+  {
+   "config": "w8_d3",
+   "data_width": 8,
+   "depth": 3,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d3_s3/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.228,
+   "message": ""
+  },
+  {
+   "config": "w8_d3",
+   "data_width": 8,
+   "depth": 3,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d3_s3/sim.log",
+   "test": "rnd_06_random_resets",
+   "status": "PASS",
+   "seconds": 0.223,
+   "message": ""
+  },
+  {
+   "config": "w8_d3",
+   "data_width": 8,
+   "depth": 3,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d3_s4/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.393,
+   "message": ""
+  },
+  {
+   "config": "w8_d3",
+   "data_width": 8,
+   "depth": 3,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d3_s4/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.39,
+   "message": ""
+  },
+  {
+   "config": "w8_d3",
+   "data_width": 8,
+   "depth": 3,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d3_s4/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.377,
+   "message": ""
+  },
+  {
+   "config": "w8_d3",
+   "data_width": 8,
+   "depth": 3,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d3_s4/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.36,
+   "message": ""
+  },
+  {
+   "config": "w8_d3",
+   "data_width": 8,
+   "depth": 3,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d3_s4/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.323,
+   "message": ""
+  },
+  {
+   "config": "w8_d3",
+   "data_width": 8,
+   "depth": 3,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d3_s4/sim.log",
+   "test": "rnd_06_random_resets",
+   "status": "PASS",
+   "seconds": 0.216,
+   "message": ""
+  },
+  {
+   "config": "w8_d3",
+   "data_width": 8,
+   "depth": 3,
+   "seed": 5,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d3_s5/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.23,
+   "message": ""
+  },
+  {
+   "config": "w8_d3",
+   "data_width": 8,
+   "depth": 3,
+   "seed": 5,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d3_s5/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.222,
+   "message": ""
+  },
+  {
+   "config": "w8_d3",
+   "data_width": 8,
+   "depth": 3,
+   "seed": 5,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d3_s5/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.234,
+   "message": ""
+  },
+  {
+   "config": "w8_d3",
+   "data_width": 8,
+   "depth": 3,
+   "seed": 5,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d3_s5/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.228,
+   "message": ""
+  },
+  {
+   "config": "w8_d3",
+   "data_width": 8,
+   "depth": 3,
+   "seed": 5,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d3_s5/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.226,
+   "message": ""
+  },
+  {
+   "config": "w8_d3",
+   "data_width": 8,
+   "depth": 3,
    "seed": 5,
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w8_d3_s5/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.267,
+   "seconds": 0.226,
    "message": ""
   },
   {
@@ -4749,7 +4749,7 @@
    "log": "build/runs/test_fifo_w12_d10_s1/sim.log",
    "test": "tc_001_initial_reset",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -4833,7 +4833,7 @@
    "log": "build/runs/test_fifo_w12_d10_s1/sim.log",
    "test": "tc_008_fill_to_capacity",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -4857,7 +4857,7 @@
    "log": "build/runs/test_fifo_w12_d10_s1/sim.log",
    "test": "tc_010_full_flag_exact",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -4941,7 +4941,7 @@
    "log": "build/runs/test_fifo_w12_d10_s1/sim.log",
    "test": "tc_017_read_pointer_wrap",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.003,
    "message": ""
   },
   {
@@ -5085,7 +5085,7 @@
    "log": "build/runs/test_fifo_w12_d10_s1/sim.log",
    "test": "tc_029_long_stress",
    "status": "PASS",
-   "seconds": 0.304,
+   "seconds": 0.307,
    "message": ""
   },
   {
@@ -5097,7 +5097,7 @@
    "log": "build/runs/test_fifo_w12_d10_s1/sim.log",
    "test": "tc_030_every_data_bit",
    "status": "PASS",
-   "seconds": 0.005,
+   "seconds": 0.006,
    "message": ""
   },
   {
@@ -5169,6 +5169,222 @@
    "log": "build/runs/test_fifo_random_w12_d10_s1/sim.log",
    "test": "rnd_01_balanced",
    "status": "PASS",
+   "seconds": 0.242,
+   "message": ""
+  },
+  {
+   "config": "w12_d10",
+   "data_width": 12,
+   "depth": 10,
+   "seed": 1,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w12_d10_s1/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.236,
+   "message": ""
+  },
+  {
+   "config": "w12_d10",
+   "data_width": 12,
+   "depth": 10,
+   "seed": 1,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w12_d10_s1/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.229,
+   "message": ""
+  },
+  {
+   "config": "w12_d10",
+   "data_width": 12,
+   "depth": 10,
+   "seed": 1,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w12_d10_s1/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.287,
+   "message": ""
+  },
+  {
+   "config": "w12_d10",
+   "data_width": 12,
+   "depth": 10,
+   "seed": 1,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w12_d10_s1/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.358,
+   "message": ""
+  },
+  {
+   "config": "w12_d10",
+   "data_width": 12,
+   "depth": 10,
+   "seed": 1,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w12_d10_s1/sim.log",
+   "test": "rnd_06_random_resets",
+   "status": "PASS",
+   "seconds": 0.29,
+   "message": ""
+  },
+  {
+   "config": "w12_d10",
+   "data_width": 12,
+   "depth": 10,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w12_d10_s2/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.381,
+   "message": ""
+  },
+  {
+   "config": "w12_d10",
+   "data_width": 12,
+   "depth": 10,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w12_d10_s2/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.23,
+   "message": ""
+  },
+  {
+   "config": "w12_d10",
+   "data_width": 12,
+   "depth": 10,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w12_d10_s2/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.228,
+   "message": ""
+  },
+  {
+   "config": "w12_d10",
+   "data_width": 12,
+   "depth": 10,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w12_d10_s2/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.229,
+   "message": ""
+  },
+  {
+   "config": "w12_d10",
+   "data_width": 12,
+   "depth": 10,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w12_d10_s2/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.232,
+   "message": ""
+  },
+  {
+   "config": "w12_d10",
+   "data_width": 12,
+   "depth": 10,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w12_d10_s2/sim.log",
+   "test": "rnd_06_random_resets",
+   "status": "PASS",
+   "seconds": 0.232,
+   "message": ""
+  },
+  {
+   "config": "w12_d10",
+   "data_width": 12,
+   "depth": 10,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w12_d10_s3/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.235,
+   "message": ""
+  },
+  {
+   "config": "w12_d10",
+   "data_width": 12,
+   "depth": 10,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w12_d10_s3/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.228,
+   "message": ""
+  },
+  {
+   "config": "w12_d10",
+   "data_width": 12,
+   "depth": 10,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w12_d10_s3/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.226,
+   "message": ""
+  },
+  {
+   "config": "w12_d10",
+   "data_width": 12,
+   "depth": 10,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w12_d10_s3/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.227,
+   "message": ""
+  },
+  {
+   "config": "w12_d10",
+   "data_width": 12,
+   "depth": 10,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w12_d10_s3/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.23,
+   "message": ""
+  },
+  {
+   "config": "w12_d10",
+   "data_width": 12,
+   "depth": 10,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w12_d10_s3/sim.log",
+   "test": "rnd_06_random_resets",
+   "status": "PASS",
+   "seconds": 0.228,
+   "message": ""
+  },
+  {
+   "config": "w12_d10",
+   "data_width": 12,
+   "depth": 10,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w12_d10_s4/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
    "seconds": 0.234,
    "message": ""
   },
@@ -5176,228 +5392,12 @@
    "config": "w12_d10",
    "data_width": 12,
    "depth": 10,
-   "seed": 1,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w12_d10_s1/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.227,
-   "message": ""
-  },
-  {
-   "config": "w12_d10",
-   "data_width": 12,
-   "depth": 10,
-   "seed": 1,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w12_d10_s1/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.231,
-   "message": ""
-  },
-  {
-   "config": "w12_d10",
-   "data_width": 12,
-   "depth": 10,
-   "seed": 1,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w12_d10_s1/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.23,
-   "message": ""
-  },
-  {
-   "config": "w12_d10",
-   "data_width": 12,
-   "depth": 10,
-   "seed": 1,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w12_d10_s1/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.233,
-   "message": ""
-  },
-  {
-   "config": "w12_d10",
-   "data_width": 12,
-   "depth": 10,
-   "seed": 1,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w12_d10_s1/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.231,
-   "message": ""
-  },
-  {
-   "config": "w12_d10",
-   "data_width": 12,
-   "depth": 10,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w12_d10_s2/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.388,
-   "message": ""
-  },
-  {
-   "config": "w12_d10",
-   "data_width": 12,
-   "depth": 10,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w12_d10_s2/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.396,
-   "message": ""
-  },
-  {
-   "config": "w12_d10",
-   "data_width": 12,
-   "depth": 10,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w12_d10_s2/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.396,
-   "message": ""
-  },
-  {
-   "config": "w12_d10",
-   "data_width": 12,
-   "depth": 10,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w12_d10_s2/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.395,
-   "message": ""
-  },
-  {
-   "config": "w12_d10",
-   "data_width": 12,
-   "depth": 10,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w12_d10_s2/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.399,
-   "message": ""
-  },
-  {
-   "config": "w12_d10",
-   "data_width": 12,
-   "depth": 10,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w12_d10_s2/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.293,
-   "message": ""
-  },
-  {
-   "config": "w12_d10",
-   "data_width": 12,
-   "depth": 10,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w12_d10_s3/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.405,
-   "message": ""
-  },
-  {
-   "config": "w12_d10",
-   "data_width": 12,
-   "depth": 10,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w12_d10_s3/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.4,
-   "message": ""
-  },
-  {
-   "config": "w12_d10",
-   "data_width": 12,
-   "depth": 10,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w12_d10_s3/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.398,
-   "message": ""
-  },
-  {
-   "config": "w12_d10",
-   "data_width": 12,
-   "depth": 10,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w12_d10_s3/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.395,
-   "message": ""
-  },
-  {
-   "config": "w12_d10",
-   "data_width": 12,
-   "depth": 10,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w12_d10_s3/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.377,
-   "message": ""
-  },
-  {
-   "config": "w12_d10",
-   "data_width": 12,
-   "depth": 10,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w12_d10_s3/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.227,
-   "message": ""
-  },
-  {
-   "config": "w12_d10",
-   "data_width": 12,
-   "depth": 10,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w12_d10_s4/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.243,
-   "message": ""
-  },
-  {
-   "config": "w12_d10",
-   "data_width": 12,
-   "depth": 10,
    "seed": 4,
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w12_d10_s4/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
-   "seconds": 0.23,
+   "seconds": 0.228,
    "message": ""
   },
   {
@@ -5409,7 +5409,7 @@
    "log": "build/runs/test_fifo_random_w12_d10_s4/sim.log",
    "test": "rnd_03_read_heavy",
    "status": "PASS",
-   "seconds": 0.232,
+   "seconds": 0.235,
    "message": ""
   },
   {
@@ -5421,7 +5421,7 @@
    "log": "build/runs/test_fifo_random_w12_d10_s4/sim.log",
    "test": "rnd_04_burst",
    "status": "PASS",
-   "seconds": 0.231,
+   "seconds": 0.235,
    "message": ""
   },
   {
@@ -5433,7 +5433,7 @@
    "log": "build/runs/test_fifo_random_w12_d10_s4/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.233,
+   "seconds": 0.228,
    "message": ""
   },
   {
@@ -5457,7 +5457,7 @@
    "log": "build/runs/test_fifo_random_w12_d10_s5/sim.log",
    "test": "rnd_01_balanced",
    "status": "PASS",
-   "seconds": 0.232,
+   "seconds": 0.239,
    "message": ""
   },
   {
@@ -5493,7 +5493,7 @@
    "log": "build/runs/test_fifo_random_w12_d10_s5/sim.log",
    "test": "rnd_04_burst",
    "status": "PASS",
-   "seconds": 0.232,
+   "seconds": 0.234,
    "message": ""
   },
   {
@@ -5505,7 +5505,7 @@
    "log": "build/runs/test_fifo_random_w12_d10_s5/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.232,
+   "seconds": 0.238,
    "message": ""
   },
   {
@@ -5517,7 +5517,7 @@
    "log": "build/runs/test_fifo_random_w12_d10_s5/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.229,
+   "seconds": 0.265,
    "message": ""
   },
   {
@@ -5529,7 +5529,7 @@
    "log": "build/runs/test_fifo_w1_d2_s1/sim.log",
    "test": "tc_001_initial_reset",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -5745,7 +5745,7 @@
    "log": "build/runs/test_fifo_w1_d2_s1/sim.log",
    "test": "tc_019_multiple_wraps",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -5793,7 +5793,7 @@
    "log": "build/runs/test_fifo_w1_d2_s1/sim.log",
    "test": "tc_023_back_to_back",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -5865,7 +5865,7 @@
    "log": "build/runs/test_fifo_w1_d2_s1/sim.log",
    "test": "tc_029_long_stress",
    "status": "PASS",
-   "seconds": 0.277,
+   "seconds": 0.274,
    "message": ""
   },
   {
@@ -5949,7 +5949,7 @@
    "log": "build/runs/test_fifo_random_w1_d2_s1/sim.log",
    "test": "rnd_01_balanced",
    "status": "PASS",
-   "seconds": 0.209,
+   "seconds": 0.207,
    "message": ""
   },
   {
@@ -5961,7 +5961,7 @@
    "log": "build/runs/test_fifo_random_w1_d2_s1/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
-   "seconds": 0.203,
+   "seconds": 0.205,
    "message": ""
   },
   {
@@ -5973,7 +5973,7 @@
    "log": "build/runs/test_fifo_random_w1_d2_s1/sim.log",
    "test": "rnd_03_read_heavy",
    "status": "PASS",
-   "seconds": 0.207,
+   "seconds": 0.202,
    "message": ""
   },
   {
@@ -5985,7 +5985,7 @@
    "log": "build/runs/test_fifo_random_w1_d2_s1/sim.log",
    "test": "rnd_04_burst",
    "status": "PASS",
-   "seconds": 0.204,
+   "seconds": 0.202,
    "message": ""
   },
   {
@@ -5997,7 +5997,7 @@
    "log": "build/runs/test_fifo_random_w1_d2_s1/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.21,
+   "seconds": 0.205,
    "message": ""
   },
   {
@@ -6009,7 +6009,7 @@
    "log": "build/runs/test_fifo_random_w1_d2_s1/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.207,
+   "seconds": 0.208,
    "message": ""
   },
   {
@@ -6021,7 +6021,7 @@
    "log": "build/runs/test_fifo_random_w1_d2_s2/sim.log",
    "test": "rnd_01_balanced",
    "status": "PASS",
-   "seconds": 0.303,
+   "seconds": 0.294,
    "message": ""
   },
   {
@@ -6033,7 +6033,7 @@
    "log": "build/runs/test_fifo_random_w1_d2_s2/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
-   "seconds": 0.3,
+   "seconds": 0.331,
    "message": ""
   },
   {
@@ -6045,7 +6045,7 @@
    "log": "build/runs/test_fifo_random_w1_d2_s2/sim.log",
    "test": "rnd_03_read_heavy",
    "status": "PASS",
-   "seconds": 0.302,
+   "seconds": 0.33,
    "message": ""
   },
   {
@@ -6057,7 +6057,7 @@
    "log": "build/runs/test_fifo_random_w1_d2_s2/sim.log",
    "test": "rnd_04_burst",
    "status": "PASS",
-   "seconds": 0.305,
+   "seconds": 0.332,
    "message": ""
   },
   {
@@ -6069,7 +6069,7 @@
    "log": "build/runs/test_fifo_random_w1_d2_s2/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.303,
+   "seconds": 0.329,
    "message": ""
   },
   {
@@ -6081,7 +6081,7 @@
    "log": "build/runs/test_fifo_random_w1_d2_s2/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.3,
+   "seconds": 0.328,
    "message": ""
   },
   {
@@ -6093,7 +6093,7 @@
    "log": "build/runs/test_fifo_random_w1_d2_s3/sim.log",
    "test": "rnd_01_balanced",
    "status": "PASS",
-   "seconds": 0.213,
+   "seconds": 0.218,
    "message": ""
   },
   {
@@ -6105,7 +6105,7 @@
    "log": "build/runs/test_fifo_random_w1_d2_s3/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
-   "seconds": 0.207,
+   "seconds": 0.2,
    "message": ""
   },
   {
@@ -6116,54 +6116,6 @@
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w1_d2_s3/sim.log",
    "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.209,
-   "message": ""
-  },
-  {
-   "config": "w1_d2",
-   "data_width": 1,
-   "depth": 2,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w1_d2_s3/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.21,
-   "message": ""
-  },
-  {
-   "config": "w1_d2",
-   "data_width": 1,
-   "depth": 2,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w1_d2_s3/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.213,
-   "message": ""
-  },
-  {
-   "config": "w1_d2",
-   "data_width": 1,
-   "depth": 2,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w1_d2_s3/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.21,
-   "message": ""
-  },
-  {
-   "config": "w1_d2",
-   "data_width": 1,
-   "depth": 2,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w1_d2_s4/sim.log",
-   "test": "rnd_01_balanced",
    "status": "PASS",
    "seconds": 0.215,
    "message": ""
@@ -6172,12 +6124,60 @@
    "config": "w1_d2",
    "data_width": 1,
    "depth": 2,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w1_d2_s3/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.315,
+   "message": ""
+  },
+  {
+   "config": "w1_d2",
+   "data_width": 1,
+   "depth": 2,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w1_d2_s3/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.347,
+   "message": ""
+  },
+  {
+   "config": "w1_d2",
+   "data_width": 1,
+   "depth": 2,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w1_d2_s3/sim.log",
+   "test": "rnd_06_random_resets",
+   "status": "PASS",
+   "seconds": 0.349,
+   "message": ""
+  },
+  {
+   "config": "w1_d2",
+   "data_width": 1,
+   "depth": 2,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w1_d2_s4/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.364,
+   "message": ""
+  },
+  {
+   "config": "w1_d2",
+   "data_width": 1,
+   "depth": 2,
    "seed": 4,
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w1_d2_s4/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
-   "seconds": 0.21,
+   "seconds": 0.345,
    "message": ""
   },
   {
@@ -6189,7 +6189,7 @@
    "log": "build/runs/test_fifo_random_w1_d2_s4/sim.log",
    "test": "rnd_03_read_heavy",
    "status": "PASS",
-   "seconds": 0.211,
+   "seconds": 0.338,
    "message": ""
   },
   {
@@ -6201,7 +6201,7 @@
    "log": "build/runs/test_fifo_random_w1_d2_s4/sim.log",
    "test": "rnd_04_burst",
    "status": "PASS",
-   "seconds": 0.213,
+   "seconds": 0.364,
    "message": ""
   },
   {
@@ -6213,7 +6213,7 @@
    "log": "build/runs/test_fifo_random_w1_d2_s4/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.213,
+   "seconds": 0.331,
    "message": ""
   },
   {
@@ -6225,7 +6225,7 @@
    "log": "build/runs/test_fifo_random_w1_d2_s4/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.205,
+   "seconds": 0.255,
    "message": ""
   },
   {
@@ -6236,6 +6236,18 @@
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w1_d2_s5/sim.log",
    "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.213,
+   "message": ""
+  },
+  {
+   "config": "w1_d2",
+   "data_width": 1,
+   "depth": 2,
+   "seed": 5,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w1_d2_s5/sim.log",
+   "test": "rnd_02_write_heavy",
    "status": "PASS",
    "seconds": 0.208,
    "message": ""
@@ -6247,21 +6259,9 @@
    "seed": 5,
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w1_d2_s5/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.209,
-   "message": ""
-  },
-  {
-   "config": "w1_d2",
-   "data_width": 1,
-   "depth": 2,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w1_d2_s5/sim.log",
    "test": "rnd_03_read_heavy",
    "status": "PASS",
-   "seconds": 0.205,
+   "seconds": 0.208,
    "message": ""
   },
   {
@@ -6273,7 +6273,7 @@
    "log": "build/runs/test_fifo_random_w1_d2_s5/sim.log",
    "test": "rnd_04_burst",
    "status": "PASS",
-   "seconds": 0.201,
+   "seconds": 0.209,
    "message": ""
   },
   {
@@ -6285,7 +6285,7 @@
    "log": "build/runs/test_fifo_random_w1_d2_s5/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.203,
+   "seconds": 0.213,
    "message": ""
   },
   {
@@ -6297,7 +6297,7 @@
    "log": "build/runs/test_fifo_random_w1_d2_s5/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.204,
+   "seconds": 0.207,
    "message": ""
   },
   {
@@ -6309,7 +6309,7 @@
    "log": "build/runs/test_fifo_w8_d1_s1/sim.log",
    "test": "tc_001_initial_reset",
    "status": "PASS",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -6321,7 +6321,7 @@
    "log": "build/runs/test_fifo_w8_d1_s1/sim.log",
    "test": "tc_002_reset_held_multiple_cycles",
    "status": "PASS",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -6381,7 +6381,7 @@
    "log": "build/runs/test_fifo_w8_d1_s1/sim.log",
    "test": "tc_007_fifo_ordering",
    "status": "PASS",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -6441,7 +6441,7 @@
    "log": "build/runs/test_fifo_w8_d1_s1/sim.log",
    "test": "tc_012_overflow_attempt",
    "status": "PASS",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -6453,7 +6453,7 @@
    "log": "build/runs/test_fifo_w8_d1_s1/sim.log",
    "test": "tc_013_underflow_attempt",
    "status": "PASS",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -6501,7 +6501,7 @@
    "log": "build/runs/test_fifo_w8_d1_s1/sim.log",
    "test": "tc_017_read_pointer_wrap",
    "status": "PASS",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -6525,7 +6525,7 @@
    "log": "build/runs/test_fifo_w8_d1_s1/sim.log",
    "test": "tc_019_multiple_wraps",
    "status": "PASS",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -6537,7 +6537,7 @@
    "log": "build/runs/test_fifo_w8_d1_s1/sim.log",
    "test": "tc_020_reset_during_traffic",
    "status": "PASS",
-   "seconds": 0.003,
+   "seconds": 0.005,
    "message": ""
   },
   {
@@ -6573,7 +6573,7 @@
    "log": "build/runs/test_fifo_w8_d1_s1/sim.log",
    "test": "tc_023_back_to_back",
    "status": "PASS",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -6633,7 +6633,7 @@
    "log": "build/runs/test_fifo_w8_d1_s1/sim.log",
    "test": "tc_028_idle_cycles",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.003,
    "message": ""
   },
   {
@@ -6645,7 +6645,7 @@
    "log": "build/runs/test_fifo_w8_d1_s1/sim.log",
    "test": "tc_029_long_stress",
    "status": "PASS",
-   "seconds": 0.298,
+   "seconds": 0.5,
    "message": ""
   },
   {
@@ -6657,7 +6657,7 @@
    "log": "build/runs/test_fifo_w8_d1_s1/sim.log",
    "test": "tc_030_every_data_bit",
    "status": "PASS",
-   "seconds": 0.003,
+   "seconds": 0.005,
    "message": ""
   },
   {
@@ -6693,7 +6693,7 @@
    "log": "build/runs/test_fifo_w8_d1_s1/sim.log",
    "test": "tc_033_minimum_depth",
    "status": "PASS",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -6705,7 +6705,7 @@
    "log": "build/runs/test_fifo_w8_d1_s1/sim.log",
    "test": "tc_034_read_latency_one_edge",
    "status": "PASS",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -6717,7 +6717,7 @@
    "log": "build/runs/test_fifo_w8_d1_s1/sim.log",
    "test": "tc_035_rejected_requests_have_no_side_effects",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.003,
    "message": ""
   },
   {
@@ -6729,7 +6729,7 @@
    "log": "build/runs/test_fifo_random_w8_d1_s1/sim.log",
    "test": "rnd_01_balanced",
    "status": "PASS",
-   "seconds": 0.331,
+   "seconds": 0.311,
    "message": ""
   },
   {
@@ -6741,7 +6741,7 @@
    "log": "build/runs/test_fifo_random_w8_d1_s1/sim.log",
    "test": "rnd_02_write_heavy",
    "status": "PASS",
-   "seconds": 0.325,
+   "seconds": 0.218,
    "message": ""
   },
   {
@@ -6753,7 +6753,7 @@
    "log": "build/runs/test_fifo_random_w8_d1_s1/sim.log",
    "test": "rnd_03_read_heavy",
    "status": "PASS",
-   "seconds": 0.327,
+   "seconds": 0.231,
    "message": ""
   },
   {
@@ -6765,7 +6765,7 @@
    "log": "build/runs/test_fifo_random_w8_d1_s1/sim.log",
    "test": "rnd_04_burst",
    "status": "PASS",
-   "seconds": 0.24,
+   "seconds": 0.221,
    "message": ""
   },
   {
@@ -6777,7 +6777,7 @@
    "log": "build/runs/test_fifo_random_w8_d1_s1/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.219,
+   "seconds": 0.23,
    "message": ""
   },
   {
@@ -6789,7 +6789,7 @@
    "log": "build/runs/test_fifo_random_w8_d1_s1/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.218,
+   "seconds": 0.223,
    "message": ""
   },
   {
@@ -6800,6 +6800,258 @@
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w8_d1_s2/sim.log",
    "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.235,
+   "message": ""
+  },
+  {
+   "config": "w8_d1",
+   "data_width": 8,
+   "depth": 1,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d1_s2/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.23,
+   "message": ""
+  },
+  {
+   "config": "w8_d1",
+   "data_width": 8,
+   "depth": 1,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d1_s2/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.229,
+   "message": ""
+  },
+  {
+   "config": "w8_d1",
+   "data_width": 8,
+   "depth": 1,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d1_s2/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.231,
+   "message": ""
+  },
+  {
+   "config": "w8_d1",
+   "data_width": 8,
+   "depth": 1,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d1_s2/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.235,
+   "message": ""
+  },
+  {
+   "config": "w8_d1",
+   "data_width": 8,
+   "depth": 1,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d1_s2/sim.log",
+   "test": "rnd_06_random_resets",
+   "status": "PASS",
+   "seconds": 0.226,
+   "message": ""
+  },
+  {
+   "config": "w8_d1",
+   "data_width": 8,
+   "depth": 1,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d1_s3/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.261,
+   "message": ""
+  },
+  {
+   "config": "w8_d1",
+   "data_width": 8,
+   "depth": 1,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d1_s3/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.357,
+   "message": ""
+  },
+  {
+   "config": "w8_d1",
+   "data_width": 8,
+   "depth": 1,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d1_s3/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.38,
+   "message": ""
+  },
+  {
+   "config": "w8_d1",
+   "data_width": 8,
+   "depth": 1,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d1_s3/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.381,
+   "message": ""
+  },
+  {
+   "config": "w8_d1",
+   "data_width": 8,
+   "depth": 1,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d1_s3/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.379,
+   "message": ""
+  },
+  {
+   "config": "w8_d1",
+   "data_width": 8,
+   "depth": 1,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d1_s3/sim.log",
+   "test": "rnd_06_random_resets",
+   "status": "PASS",
+   "seconds": 0.375,
+   "message": ""
+  },
+  {
+   "config": "w8_d1",
+   "data_width": 8,
+   "depth": 1,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d1_s4/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.388,
+   "message": ""
+  },
+  {
+   "config": "w8_d1",
+   "data_width": 8,
+   "depth": 1,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d1_s4/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.38,
+   "message": ""
+  },
+  {
+   "config": "w8_d1",
+   "data_width": 8,
+   "depth": 1,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d1_s4/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.38,
+   "message": ""
+  },
+  {
+   "config": "w8_d1",
+   "data_width": 8,
+   "depth": 1,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d1_s4/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.385,
+   "message": ""
+  },
+  {
+   "config": "w8_d1",
+   "data_width": 8,
+   "depth": 1,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d1_s4/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.355,
+   "message": ""
+  },
+  {
+   "config": "w8_d1",
+   "data_width": 8,
+   "depth": 1,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d1_s4/sim.log",
+   "test": "rnd_06_random_resets",
+   "status": "PASS",
+   "seconds": 0.361,
+   "message": ""
+  },
+  {
+   "config": "w8_d1",
+   "data_width": 8,
+   "depth": 1,
+   "seed": 5,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d1_s5/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.229,
+   "message": ""
+  },
+  {
+   "config": "w8_d1",
+   "data_width": 8,
+   "depth": 1,
+   "seed": 5,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d1_s5/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.225,
+   "message": ""
+  },
+  {
+   "config": "w8_d1",
+   "data_width": 8,
+   "depth": 1,
+   "seed": 5,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d1_s5/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.228,
+   "message": ""
+  },
+  {
+   "config": "w8_d1",
+   "data_width": 8,
+   "depth": 1,
+   "seed": 5,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w8_d1_s5/sim.log",
+   "test": "rnd_04_burst",
    "status": "PASS",
    "seconds": 0.224,
    "message": ""
@@ -6808,189 +7060,9 @@
    "config": "w8_d1",
    "data_width": 8,
    "depth": 1,
-   "seed": 2,
+   "seed": 5,
    "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s2/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.219,
-   "message": ""
-  },
-  {
-   "config": "w8_d1",
-   "data_width": 8,
-   "depth": 1,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s2/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.218,
-   "message": ""
-  },
-  {
-   "config": "w8_d1",
-   "data_width": 8,
-   "depth": 1,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s2/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.221,
-   "message": ""
-  },
-  {
-   "config": "w8_d1",
-   "data_width": 8,
-   "depth": 1,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s2/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.218,
-   "message": ""
-  },
-  {
-   "config": "w8_d1",
-   "data_width": 8,
-   "depth": 1,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s2/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.223,
-   "message": ""
-  },
-  {
-   "config": "w8_d1",
-   "data_width": 8,
-   "depth": 1,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s3/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.325,
-   "message": ""
-  },
-  {
-   "config": "w8_d1",
-   "data_width": 8,
-   "depth": 1,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s3/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.232,
-   "message": ""
-  },
-  {
-   "config": "w8_d1",
-   "data_width": 8,
-   "depth": 1,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s3/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.217,
-   "message": ""
-  },
-  {
-   "config": "w8_d1",
-   "data_width": 8,
-   "depth": 1,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s3/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.218,
-   "message": ""
-  },
-  {
-   "config": "w8_d1",
-   "data_width": 8,
-   "depth": 1,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s3/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.218,
-   "message": ""
-  },
-  {
-   "config": "w8_d1",
-   "data_width": 8,
-   "depth": 1,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s3/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.218,
-   "message": ""
-  },
-  {
-   "config": "w8_d1",
-   "data_width": 8,
-   "depth": 1,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s4/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.221,
-   "message": ""
-  },
-  {
-   "config": "w8_d1",
-   "data_width": 8,
-   "depth": 1,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s4/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.215,
-   "message": ""
-  },
-  {
-   "config": "w8_d1",
-   "data_width": 8,
-   "depth": 1,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s4/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.218,
-   "message": ""
-  },
-  {
-   "config": "w8_d1",
-   "data_width": 8,
-   "depth": 1,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s4/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.222,
-   "message": ""
-  },
-  {
-   "config": "w8_d1",
-   "data_width": 8,
-   "depth": 1,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s4/sim.log",
+   "log": "build/runs/test_fifo_random_w8_d1_s5/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
    "seconds": 0.223,
@@ -7000,84 +7072,12 @@
    "config": "w8_d1",
    "data_width": 8,
    "depth": 1,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s4/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.218,
-   "message": ""
-  },
-  {
-   "config": "w8_d1",
-   "data_width": 8,
-   "depth": 1,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s5/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.22,
-   "message": ""
-  },
-  {
-   "config": "w8_d1",
-   "data_width": 8,
-   "depth": 1,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s5/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.233,
-   "message": ""
-  },
-  {
-   "config": "w8_d1",
-   "data_width": 8,
-   "depth": 1,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s5/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.366,
-   "message": ""
-  },
-  {
-   "config": "w8_d1",
-   "data_width": 8,
-   "depth": 1,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s5/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.353,
-   "message": ""
-  },
-  {
-   "config": "w8_d1",
-   "data_width": 8,
-   "depth": 1,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w8_d1_s5/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.372,
-   "message": ""
-  },
-  {
-   "config": "w8_d1",
-   "data_width": 8,
-   "depth": 1,
    "seed": 5,
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w8_d1_s5/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.369,
+   "seconds": 0.228,
    "message": ""
   },
   {
@@ -7089,7 +7089,7 @@
    "log": "build/runs/test_fifo_w64_d7_s1/sim.log",
    "test": "tc_001_initial_reset",
    "status": "PASS",
-   "seconds": 0.001,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -7305,7 +7305,7 @@
    "log": "build/runs/test_fifo_w64_d7_s1/sim.log",
    "test": "tc_019_multiple_wraps",
    "status": "PASS",
-   "seconds": 0.021,
+   "seconds": 0.022,
    "message": ""
   },
   {
@@ -7317,7 +7317,7 @@
    "log": "build/runs/test_fifo_w64_d7_s1/sim.log",
    "test": "tc_020_reset_during_traffic",
    "status": "PASS",
-   "seconds": 0.023,
+   "seconds": 0.024,
    "message": ""
   },
   {
@@ -7425,7 +7425,7 @@
    "log": "build/runs/test_fifo_w64_d7_s1/sim.log",
    "test": "tc_029_long_stress",
    "status": "PASS",
-   "seconds": 0.582,
+   "seconds": 0.439,
    "message": ""
   },
   {
@@ -7437,7 +7437,7 @@
    "log": "build/runs/test_fifo_w64_d7_s1/sim.log",
    "test": "tc_030_every_data_bit",
    "status": "PASS",
-   "seconds": 0.049,
+   "seconds": 0.029,
    "message": ""
   },
   {
@@ -7449,7 +7449,7 @@
    "log": "build/runs/test_fifo_w64_d7_s1/sim.log",
    "test": "tc_031_exact_depth",
    "status": "PASS",
-   "seconds": 0.003,
+   "seconds": 0.002,
    "message": ""
   },
   {
@@ -7461,7 +7461,7 @@
    "log": "build/runs/test_fifo_w64_d7_s1/sim.log",
    "test": "tc_032_non_power_of_two_wrap",
    "status": "PASS",
-   "seconds": 0.03,
+   "seconds": 0.018,
    "message": ""
   },
   {
@@ -7485,7 +7485,7 @@
    "log": "build/runs/test_fifo_w64_d7_s1/sim.log",
    "test": "tc_034_read_latency_one_edge",
    "status": "PASS",
-   "seconds": 0.002,
+   "seconds": 0.001,
    "message": ""
   },
   {
@@ -7497,7 +7497,7 @@
    "log": "build/runs/test_fifo_w64_d7_s1/sim.log",
    "test": "tc_035_rejected_requests_have_no_side_effects",
    "status": "PASS",
-   "seconds": 0.013,
+   "seconds": 0.008,
    "message": ""
   },
   {
@@ -7508,6 +7508,318 @@
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w64_d7_s1/sim.log",
    "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.327,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 1,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s1/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.323,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 1,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s1/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.321,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 1,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s1/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.322,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 1,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s1/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.324,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 1,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s1/sim.log",
+   "test": "rnd_06_random_resets",
+   "status": "PASS",
+   "seconds": 0.32,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s2/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.558,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s2/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.556,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s2/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.556,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s2/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.562,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s2/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.572,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 2,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s2/sim.log",
+   "test": "rnd_06_random_resets",
+   "status": "PASS",
+   "seconds": 0.573,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s3/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.327,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s3/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.322,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s3/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.337,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s3/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.329,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s3/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.331,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 3,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s3/sim.log",
+   "test": "rnd_06_random_resets",
+   "status": "PASS",
+   "seconds": 0.328,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s4/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.563,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s4/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.555,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s4/sim.log",
+   "test": "rnd_03_read_heavy",
+   "status": "PASS",
+   "seconds": 0.563,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s4/sim.log",
+   "test": "rnd_04_burst",
+   "status": "PASS",
+   "seconds": 0.568,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s4/sim.log",
+   "test": "rnd_05_boundary",
+   "status": "PASS",
+   "seconds": 0.57,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 4,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s4/sim.log",
+   "test": "rnd_06_random_resets",
+   "status": "PASS",
+   "seconds": 0.362,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 5,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s5/sim.log",
+   "test": "rnd_01_balanced",
+   "status": "PASS",
+   "seconds": 0.342,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 5,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s5/sim.log",
+   "test": "rnd_02_write_heavy",
+   "status": "PASS",
+   "seconds": 0.333,
+   "message": ""
+  },
+  {
+   "config": "w64_d7",
+   "data_width": 64,
+   "depth": 7,
+   "seed": 5,
+   "suite": "test_fifo_random",
+   "log": "build/runs/test_fifo_random_w64_d7_s5/sim.log",
+   "test": "rnd_03_read_heavy",
    "status": "PASS",
    "seconds": 0.334,
    "message": ""
@@ -7516,324 +7828,12 @@
    "config": "w64_d7",
    "data_width": 64,
    "depth": 7,
-   "seed": 1,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s1/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.316,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 1,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s1/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.321,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 1,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s1/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.319,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 1,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s1/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.322,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 1,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s1/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.317,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s2/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.33,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s2/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.324,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s2/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.329,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s2/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.323,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s2/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.322,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 2,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s2/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.316,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s3/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.56,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s3/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.537,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s3/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.319,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s3/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.316,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s3/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.323,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 3,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s3/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.316,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s4/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.356,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s4/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.319,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s4/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.323,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s4/sim.log",
-   "test": "rnd_04_burst",
-   "status": "PASS",
-   "seconds": 0.321,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s4/sim.log",
-   "test": "rnd_05_boundary",
-   "status": "PASS",
-   "seconds": 0.329,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 4,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s4/sim.log",
-   "test": "rnd_06_random_resets",
-   "status": "PASS",
-   "seconds": 0.329,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s5/sim.log",
-   "test": "rnd_01_balanced",
-   "status": "PASS",
-   "seconds": 0.324,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s5/sim.log",
-   "test": "rnd_02_write_heavy",
-   "status": "PASS",
-   "seconds": 0.317,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
-   "seed": 5,
-   "suite": "test_fifo_random",
-   "log": "build/runs/test_fifo_random_w64_d7_s5/sim.log",
-   "test": "rnd_03_read_heavy",
-   "status": "PASS",
-   "seconds": 0.325,
-   "message": ""
-  },
-  {
-   "config": "w64_d7",
-   "data_width": 64,
-   "depth": 7,
    "seed": 5,
    "suite": "test_fifo_random",
    "log": "build/runs/test_fifo_random_w64_d7_s5/sim.log",
    "test": "rnd_04_burst",
    "status": "PASS",
-   "seconds": 0.343,
+   "seconds": 0.336,
    "message": ""
   },
   {
@@ -7845,7 +7845,7 @@
    "log": "build/runs/test_fifo_random_w64_d7_s5/sim.log",
    "test": "rnd_05_boundary",
    "status": "PASS",
-   "seconds": 0.361,
+   "seconds": 0.336,
    "message": ""
   },
   {
@@ -7857,7 +7857,7 @@
    "log": "build/runs/test_fifo_random_w64_d7_s5/sim.log",
    "test": "rnd_06_random_resets",
    "status": "PASS",
-   "seconds": 0.325,
+   "seconds": 0.332,
    "message": ""
   },
   {
@@ -7870,7 +7870,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d16/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.101
+   "seconds": 0.071
   },
   {
    "suite": "tb_fifo_icarus",
@@ -7882,7 +7882,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d16/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.105
+   "seconds": 0.068
   },
   {
    "suite": "tb_fifo_icarus",
@@ -7894,7 +7894,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d16/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.069
+   "seconds": 0.067
   },
   {
    "suite": "tb_fifo_icarus",
@@ -7918,7 +7918,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d16/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.071
+   "seconds": 0.069
   },
   {
    "suite": "tb_fifo_icarus",
@@ -7930,7 +7930,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d4/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.071
+   "seconds": 0.07
   },
   {
    "suite": "tb_fifo_icarus",
@@ -7954,7 +7954,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d4/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.068
+   "seconds": 0.066
   },
   {
    "suite": "tb_fifo_icarus",
@@ -7966,7 +7966,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d4/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.069
+   "seconds": 0.067
   },
   {
    "suite": "tb_fifo_icarus",
@@ -7978,7 +7978,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d4/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.066
+   "seconds": 0.067
   },
   {
    "suite": "tb_fifo_icarus",
@@ -7990,7 +7990,7 @@
    "log": "build/sv/tb_fifo_icarus_w16_d8/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.102
+   "seconds": 0.07
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8002,7 +8002,7 @@
    "log": "build/sv/tb_fifo_icarus_w16_d8/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.107
+   "seconds": 0.067
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8014,7 +8014,7 @@
    "log": "build/sv/tb_fifo_icarus_w16_d8/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.068
+   "seconds": 0.067
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8038,7 +8038,7 @@
    "log": "build/sv/tb_fifo_icarus_w16_d8/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.087
+   "seconds": 0.067
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8050,7 +8050,7 @@
    "log": "build/sv/tb_fifo_icarus_w32_d32/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.072
+   "seconds": 0.073
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8062,7 +8062,7 @@
    "log": "build/sv/tb_fifo_icarus_w32_d32/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.104
+   "seconds": 0.067
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8074,7 +8074,7 @@
    "log": "build/sv/tb_fifo_icarus_w32_d32/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.069
+   "seconds": 0.068
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8086,7 +8086,7 @@
    "log": "build/sv/tb_fifo_icarus_w32_d32/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.08
+   "seconds": 0.068
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8098,7 +8098,7 @@
    "log": "build/sv/tb_fifo_icarus_w32_d32/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.07
+   "seconds": 0.069
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8110,7 +8110,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d5/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.092
+   "seconds": 0.104
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8122,7 +8122,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d5/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.07
+   "seconds": 0.067
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8134,7 +8134,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d5/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.066
+   "seconds": 0.067
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8146,7 +8146,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d5/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.066
+   "seconds": 0.069
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8158,7 +8158,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d5/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.066
+   "seconds": 0.069
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8170,7 +8170,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d3/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.069
+   "seconds": 0.068
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8182,7 +8182,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d3/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.07
+   "seconds": 0.069
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8194,7 +8194,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d3/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.067
+   "seconds": 0.068
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8206,7 +8206,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d3/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.066
+   "seconds": 0.067
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8230,7 +8230,7 @@
    "log": "build/sv/tb_fifo_icarus_w12_d10/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.072
+   "seconds": 0.105
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8242,7 +8242,7 @@
    "log": "build/sv/tb_fifo_icarus_w12_d10/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.066
+   "seconds": 0.067
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8254,7 +8254,7 @@
    "log": "build/sv/tb_fifo_icarus_w12_d10/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.069
+   "seconds": 0.067
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8266,7 +8266,7 @@
    "log": "build/sv/tb_fifo_icarus_w12_d10/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.08
+   "seconds": 0.067
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8278,7 +8278,7 @@
    "log": "build/sv/tb_fifo_icarus_w12_d10/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.106
+   "seconds": 0.075
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8302,7 +8302,7 @@
    "log": "build/sv/tb_fifo_icarus_w1_d2/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.071
+   "seconds": 0.066
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8314,7 +8314,7 @@
    "log": "build/sv/tb_fifo_icarus_w1_d2/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.092
+   "seconds": 0.07
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8326,7 +8326,7 @@
    "log": "build/sv/tb_fifo_icarus_w1_d2/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.103
+   "seconds": 0.066
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8338,7 +8338,7 @@
    "log": "build/sv/tb_fifo_icarus_w1_d2/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.089
+   "seconds": 0.066
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8350,7 +8350,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d1/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.069
+   "seconds": 0.07
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8362,7 +8362,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d1/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.072
+   "seconds": 0.07
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8374,7 +8374,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d1/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.073
+   "seconds": 0.067
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8386,7 +8386,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d1/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.081
+   "seconds": 0.067
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8398,7 +8398,7 @@
    "log": "build/sv/tb_fifo_icarus_w8_d1/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.069
+   "seconds": 0.066
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8410,7 +8410,7 @@
    "log": "build/sv/tb_fifo_icarus_w64_d7/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.067
+   "seconds": 0.073
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8422,7 +8422,7 @@
    "log": "build/sv/tb_fifo_icarus_w64_d7/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.077
+   "seconds": 0.069
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8434,7 +8434,7 @@
    "log": "build/sv/tb_fifo_icarus_w64_d7/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.073
+   "seconds": 0.07
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8446,7 +8446,7 @@
    "log": "build/sv/tb_fifo_icarus_w64_d7/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.076
+   "seconds": 0.067
   },
   {
    "suite": "tb_fifo_icarus",
@@ -8458,7 +8458,7 @@
    "log": "build/sv/tb_fifo_icarus_w64_d7/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.068
+   "seconds": 0.066
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8470,7 +8470,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d16/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.007
+   "seconds": 0.028
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8482,7 +8482,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d16/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.007
+   "seconds": 0.032
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8494,7 +8494,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d16/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.007
+   "seconds": 0.028
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8506,7 +8506,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d16/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.007
+   "seconds": 0.031
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8518,7 +8518,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d16/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.007
+   "seconds": 0.028
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8530,7 +8530,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d4/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.006
+   "seconds": 0.028
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8542,7 +8542,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d4/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.006
+   "seconds": 0.027
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8554,7 +8554,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d4/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.006
+   "seconds": 0.027
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8566,7 +8566,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d4/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.006
+   "seconds": 0.028
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8578,7 +8578,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d4/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.027
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8590,7 +8590,7 @@
    "log": "build/sv/tb_fifo_verilator_w16_d8/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.04
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8602,7 +8602,7 @@
    "log": "build/sv/tb_fifo_verilator_w16_d8/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.028
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8614,7 +8614,7 @@
    "log": "build/sv/tb_fifo_verilator_w16_d8/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.028
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8626,7 +8626,7 @@
    "log": "build/sv/tb_fifo_verilator_w16_d8/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.027
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8638,7 +8638,7 @@
    "log": "build/sv/tb_fifo_verilator_w16_d8/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.027
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8650,7 +8650,7 @@
    "log": "build/sv/tb_fifo_verilator_w32_d32/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.008
+   "seconds": 0.027
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8662,7 +8662,7 @@
    "log": "build/sv/tb_fifo_verilator_w32_d32/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.008
+   "seconds": 0.028
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8674,7 +8674,7 @@
    "log": "build/sv/tb_fifo_verilator_w32_d32/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.008
+   "seconds": 0.029
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8686,7 +8686,7 @@
    "log": "build/sv/tb_fifo_verilator_w32_d32/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.008
+   "seconds": 0.03
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8698,7 +8698,7 @@
    "log": "build/sv/tb_fifo_verilator_w32_d32/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.027
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8710,7 +8710,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d5/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.006
+   "seconds": 0.029
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8722,7 +8722,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d5/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.029
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8734,7 +8734,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d5/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.028
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8746,7 +8746,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d5/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.006
+   "seconds": 0.029
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8758,7 +8758,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d5/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.03
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8770,7 +8770,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d3/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.045
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8782,7 +8782,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d3/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.042
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8794,7 +8794,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d3/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.044
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8806,7 +8806,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d3/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.044
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8818,7 +8818,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d3/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.042
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8830,7 +8830,7 @@
    "log": "build/sv/tb_fifo_verilator_w12_d10/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.008
+   "seconds": 0.031
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8842,7 +8842,7 @@
    "log": "build/sv/tb_fifo_verilator_w12_d10/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.007
+   "seconds": 0.031
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8854,7 +8854,7 @@
    "log": "build/sv/tb_fifo_verilator_w12_d10/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.007
+   "seconds": 0.031
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8866,7 +8866,7 @@
    "log": "build/sv/tb_fifo_verilator_w12_d10/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.007
+   "seconds": 0.031
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8878,7 +8878,7 @@
    "log": "build/sv/tb_fifo_verilator_w12_d10/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.007
+   "seconds": 0.056
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8890,7 +8890,7 @@
    "log": "build/sv/tb_fifo_verilator_w1_d2/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.006
+   "seconds": 0.03
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8902,7 +8902,7 @@
    "log": "build/sv/tb_fifo_verilator_w1_d2/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.03
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8914,7 +8914,7 @@
    "log": "build/sv/tb_fifo_verilator_w1_d2/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.029
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8926,7 +8926,7 @@
    "log": "build/sv/tb_fifo_verilator_w1_d2/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.04
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8938,7 +8938,7 @@
    "log": "build/sv/tb_fifo_verilator_w1_d2/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.006
+   "seconds": 0.043
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8950,7 +8950,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d1/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.026
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8962,7 +8962,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d1/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.027
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8974,7 +8974,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d1/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.026
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8986,7 +8986,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d1/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.026
   },
   {
    "suite": "tb_fifo_verilator",
@@ -8998,7 +8998,7 @@
    "log": "build/sv/tb_fifo_verilator_w8_d1/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.005
+   "seconds": 0.027
   },
   {
    "suite": "tb_fifo_verilator",
@@ -9010,7 +9010,7 @@
    "log": "build/sv/tb_fifo_verilator_w64_d7/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.006
+   "seconds": 0.042
   },
   {
    "suite": "tb_fifo_verilator",
@@ -9022,7 +9022,7 @@
    "log": "build/sv/tb_fifo_verilator_w64_d7/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.006
+   "seconds": 0.042
   },
   {
    "suite": "tb_fifo_verilator",
@@ -9034,7 +9034,7 @@
    "log": "build/sv/tb_fifo_verilator_w64_d7/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.006
+   "seconds": 0.044
   },
   {
    "suite": "tb_fifo_verilator",
@@ -9046,7 +9046,7 @@
    "log": "build/sv/tb_fifo_verilator_w64_d7/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.006
+   "seconds": 0.044
   },
   {
    "suite": "tb_fifo_verilator",
@@ -9058,7 +9058,7 @@
    "log": "build/sv/tb_fifo_verilator_w64_d7/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 0.006
+   "seconds": 0.045
   },
   {
    "suite": "tb_fifo_crv",
@@ -9070,7 +9070,7 @@
    "log": "build/sv/tb_fifo_crv_w8_d16/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.236,
+   "seconds": 1.337,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9087,7 +9087,7 @@
    "log": "build/sv/tb_fifo_crv_w8_d16/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.409,
+   "seconds": 1.581,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9104,7 +9104,7 @@
    "log": "build/sv/tb_fifo_crv_w8_d16/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.091,
+   "seconds": 1.41,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9121,7 +9121,7 @@
    "log": "build/sv/tb_fifo_crv_w8_d16/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.147,
+   "seconds": 1.476,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9138,7 +9138,7 @@
    "log": "build/sv/tb_fifo_crv_w8_d16/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.154,
+   "seconds": 1.934,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9155,7 +9155,7 @@
    "log": "build/sv/tb_fifo_crv_w8_d4/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.222,
+   "seconds": 1.364,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9172,7 +9172,7 @@
    "log": "build/sv/tb_fifo_crv_w8_d4/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.395,
+   "seconds": 1.733,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9189,7 +9189,7 @@
    "log": "build/sv/tb_fifo_crv_w8_d4/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.1,
+   "seconds": 1.339,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9206,7 +9206,7 @@
    "log": "build/sv/tb_fifo_crv_w8_d4/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.119,
+   "seconds": 1.338,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9223,7 +9223,7 @@
    "log": "build/sv/tb_fifo_crv_w8_d4/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.608,
+   "seconds": 1.335,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9240,7 +9240,7 @@
    "log": "build/sv/tb_fifo_crv_w16_d8/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.177,
+   "seconds": 1.783,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9257,7 +9257,7 @@
    "log": "build/sv/tb_fifo_crv_w16_d8/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.185,
+   "seconds": 1.364,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9274,7 +9274,7 @@
    "log": "build/sv/tb_fifo_crv_w16_d8/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.321,
+   "seconds": 1.438,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9291,7 +9291,7 @@
    "log": "build/sv/tb_fifo_crv_w16_d8/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.613,
+   "seconds": 1.383,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9308,7 +9308,7 @@
    "log": "build/sv/tb_fifo_crv_w16_d8/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.15,
+   "seconds": 1.349,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9325,7 +9325,7 @@
    "log": "build/sv/tb_fifo_crv_w32_d32/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.554,
+   "seconds": 1.482,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9342,7 +9342,7 @@
    "log": "build/sv/tb_fifo_crv_w32_d32/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.625,
+   "seconds": 1.445,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9359,7 +9359,7 @@
    "log": "build/sv/tb_fifo_crv_w32_d32/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.322,
+   "seconds": 1.48,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9376,7 +9376,7 @@
    "log": "build/sv/tb_fifo_crv_w32_d32/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.144,
+   "seconds": 1.89,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9393,7 +9393,7 @@
    "log": "build/sv/tb_fifo_crv_w32_d32/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.651,
+   "seconds": 1.703,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9410,7 +9410,7 @@
    "log": "build/sv/tb_fifo_crv_w8_d5/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.879,
+   "seconds": 1.257,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9427,7 +9427,7 @@
    "log": "build/sv/tb_fifo_crv_w8_d5/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.965,
+   "seconds": 2.028,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9444,7 +9444,7 @@
    "log": "build/sv/tb_fifo_crv_w8_d5/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.624,
+   "seconds": 1.459,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9461,7 +9461,7 @@
    "log": "build/sv/tb_fifo_crv_w8_d5/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.374,
+   "seconds": 1.64,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9478,7 +9478,7 @@
    "log": "build/sv/tb_fifo_crv_w8_d5/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.175,
+   "seconds": 2.407,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9495,7 +9495,7 @@
    "log": "build/sv/tb_fifo_crv_w8_d3/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.78,
+   "seconds": 1.492,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9512,7 +9512,7 @@
    "log": "build/sv/tb_fifo_crv_w8_d3/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 2.022,
+   "seconds": 1.361,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9529,7 +9529,7 @@
    "log": "build/sv/tb_fifo_crv_w8_d3/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.686,
+   "seconds": 2.018,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9546,7 +9546,7 @@
    "log": "build/sv/tb_fifo_crv_w8_d3/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.438,
+   "seconds": 1.589,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9563,7 +9563,7 @@
    "log": "build/sv/tb_fifo_crv_w8_d3/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.884,
+   "seconds": 2.599,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9580,7 +9580,7 @@
    "log": "build/sv/tb_fifo_crv_w12_d10/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 3.852,
+   "seconds": 2.043,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9597,7 +9597,7 @@
    "log": "build/sv/tb_fifo_crv_w12_d10/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 2.584,
+   "seconds": 1.556,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9614,7 +9614,7 @@
    "log": "build/sv/tb_fifo_crv_w12_d10/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.966,
+   "seconds": 2.354,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9631,7 +9631,7 @@
    "log": "build/sv/tb_fifo_crv_w12_d10/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 2.256,
+   "seconds": 2.509,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9648,7 +9648,7 @@
    "log": "build/sv/tb_fifo_crv_w12_d10/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 3.34,
+   "seconds": 3.307,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9665,7 +9665,7 @@
    "log": "build/sv/tb_fifo_crv_w1_d2/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 3.164,
+   "seconds": 1.465,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9682,7 +9682,7 @@
    "log": "build/sv/tb_fifo_crv_w1_d2/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 2.867,
+   "seconds": 2.026,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9699,7 +9699,7 @@
    "log": "build/sv/tb_fifo_crv_w1_d2/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 2.195,
+   "seconds": 2.511,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9716,7 +9716,7 @@
    "log": "build/sv/tb_fifo_crv_w1_d2/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 3.384,
+   "seconds": 2.796,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9733,7 +9733,7 @@
    "log": "build/sv/tb_fifo_crv_w1_d2/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 4.905,
+   "seconds": 5.12,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9750,7 +9750,7 @@
    "log": "build/sv/tb_fifo_crv_w64_d7/sim_s1.log",
    "message": "",
    "status": "PASS",
-   "seconds": 5.274,
+   "seconds": 5.946,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9767,7 +9767,7 @@
    "log": "build/sv/tb_fifo_crv_w64_d7/sim_s2.log",
    "message": "",
    "status": "PASS",
-   "seconds": 5.456,
+   "seconds": 5.248,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9784,7 +9784,7 @@
    "log": "build/sv/tb_fifo_crv_w64_d7/sim_s3.log",
    "message": "",
    "status": "PASS",
-   "seconds": 4.336,
+   "seconds": 3.105,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9801,7 +9801,7 @@
    "log": "build/sv/tb_fifo_crv_w64_d7/sim_s4.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.867,
+   "seconds": 1.679,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,
@@ -9818,7 +9818,7 @@
    "log": "build/sv/tb_fifo_crv_w64_d7/sim_s5.log",
    "message": "",
    "status": "PASS",
-   "seconds": 1.214,
+   "seconds": 1.266,
    "covergroup": {
     "level": 100.0,
     "level_x_req": 100.0,

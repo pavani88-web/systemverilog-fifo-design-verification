@@ -17,12 +17,12 @@
 
 `define FIFO_AP(NAME, TRIG, EXPR) \
   AP_``NAME: assert property (@(posedge clk) disable iff (!rst_n) (TRIG) |=> (EXPR)) \
-    else sva_fail(`"AP_NAME`"); \
+    else sva_fail(`"AP_``NAME`"); \
   CP_``NAME: cover property (@(posedge clk) disable iff (!rst_n) (TRIG));
 
 `define FIFO_INV(NAME, EXPR) \
   AP_``NAME: assert property (@(posedge clk) (seen_reset) |-> (EXPR)) \
-    else sva_fail(`"AP_NAME`"); \
+    else sva_fail(`"AP_``NAME`"); \
   CP_``NAME: cover property (@(posedge clk) (seen_reset));
 
 module fifo_assertions #(

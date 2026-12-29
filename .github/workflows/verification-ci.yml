@@ -1,0 +1,67 @@
+name: verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  SUITE_DATE: "2026-12-28"
+  SUITE_FILE: oss-cad-suite-linux-x64-20261228.tgz
+  SUITE_SHA256: a53bd7a7a214228a779a950a3f898351da4f3382627d38e610020d1ec5f5b4e1
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Restore EDA tools
+        id: suite
+        uses: actions/cache@v4
+        with:
+          path: ~/oss-cad-suite
+          key: oss-cad-suite-${{ env.SUITE_SHA256 }}
+      - name: Download EDA tools
+        if: steps.suite.outputs.cache-hit != 'true'
+        run: |
+          curl -sSfL -o suite.tgz "https://github.com/YosysHQ/oss-cad-suite-build/releases/download/$SUITE_DATE/$SUITE_FILE"
+          echo "$SUITE_SHA256  suite.tgz" | sha256sum -c
+          tar xzf suite.tgz -C ~
+          rm suite.tgz
+      - name: Install Python packages
+        run: |
+          pip install -r requirements.txt
+          echo "$HOME/oss-cad-suite/bin" >> "$GITHUB_PATH"
+      - name: Lint
+        run: make lint PY=python
+      - name: Unit-test the checkers
+        run: make unit PY=python
+      - name: Regression (directed, random, SystemVerilog benches)
+        run: make smoke PY=python
+      - name: Mutation spot check
+        run: python scripts/run_mutations.py --only 'M08|M10|M22'
+      - name: Formal proofs
+        run: make formal PY=python
+      - name: Synthesis and place and route
+        run: make synth PY=python
+      - name: Upload logs and results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verification-results
+          path: |
+            build/smoke/
+            build/runs/**/*.log
+            build/sv/**/*.log
+            build/mutation.json
+            build/mutation_logs/
+            reports/

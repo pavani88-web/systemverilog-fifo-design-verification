@@ -90,7 +90,8 @@ def build(width, depth, out: Path, rtl: Path = RTL, coverage=False, waves=False)
     out.mkdir(parents=True, exist_ok=True)
     args = ["-Wall", "--assert", "--timing", "-Wno-fatal"]
     if coverage:
-        args += ["--coverage-line", "--coverage-toggle", "--coverage-expr", "--coverage-user"]
+        args += ["--coverage-line", "--coverage-toggle", "--coverage-expr", "--coverage-user",
+                 "--coverage-max-width", "4096"]   # default 256 would silently skip large memories
     if waves:
         args += ["--trace-fst", "--trace-structs"]
     args += ["-MAKEFLAGS", FAST_BUILD]

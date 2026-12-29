@@ -98,7 +98,11 @@
    "data.alternating_01": 2399,
    "data.alternating_10": 2325,
    "data.other": 29585
-  }
+  },
+  "missed_by_directed_alone": [
+   "reset_x_state.empty.idle"
+  ],
+  "missed_by_random_alone": []
  },
  "w8_d4": {
   "hit": 84,
@@ -199,7 +203,11 @@
    "data.alternating_01": 2298,
    "data.alternating_10": 2165,
    "data.other": 26970
-  }
+  },
+  "missed_by_directed_alone": [
+   "reset_x_state.empty.idle"
+  ],
+  "missed_by_random_alone": []
  },
  "w16_d8": {
   "hit": 84,
@@ -300,7 +308,11 @@
    "data.alternating_01": 2214,
    "data.alternating_10": 2180,
    "data.other": 28460
-  }
+  },
+  "missed_by_directed_alone": [
+   "reset_x_state.empty.idle"
+  ],
+  "missed_by_random_alone": []
  },
  "w32_d32": {
   "hit": 84,
@@ -401,7 +413,16 @@
    "data.alternating_01": 2325,
    "data.alternating_10": 2272,
    "data.other": 32681
-  }
+  },
+  "missed_by_directed_alone": [
+   "reset_x_state.empty.idle",
+   "state_x_txn.almost_full.both"
+  ],
+  "missed_by_random_alone": [
+   "reset_x_state.almost_full.read",
+   "reset_x_state.almost_full.both",
+   "reset_x_state.full.read"
+  ]
  },
  "w8_d5": {
   "hit": 84,
@@ -502,7 +523,11 @@
    "data.alternating_01": 2261,
    "data.alternating_10": 2258,
    "data.other": 27305
-  }
+  },
+  "missed_by_directed_alone": [
+   "reset_x_state.empty.idle"
+  ],
+  "missed_by_random_alone": []
  },
  "w8_d3": {
   "hit": 75,
@@ -604,7 +629,11 @@
    "data.alternating_01": 2195,
    "data.alternating_10": 2167,
    "data.other": 26298
-  }
+  },
+  "missed_by_directed_alone": [
+   "reset_x_state.empty.idle"
+  ],
+  "missed_by_random_alone": []
  },
  "w12_d10": {
   "hit": 84,
@@ -705,7 +734,13 @@
    "data.alternating_01": 2252,
    "data.alternating_10": 2218,
    "data.other": 29010
-  }
+  },
+  "missed_by_directed_alone": [
+   "reset_x_state.empty.idle"
+  ],
+  "missed_by_random_alone": [
+   "reset_x_state.almost_full.read"
+  ]
  },
  "w1_d2": {
   "hit": 63,
@@ -807,7 +842,11 @@
    "data.all_zeros": 16563,
    "data.all_ones": 16654,
    "data.same_as_previous": 16473
-  }
+  },
+  "missed_by_directed_alone": [
+   "reset_x_state.empty.idle"
+  ],
+  "missed_by_random_alone": []
  },
  "w8_d1": {
   "hit": 52,
@@ -909,7 +948,11 @@
    "data.alternating_01": 1395,
    "data.alternating_10": 1318,
    "data.other": 16343
-  }
+  },
+  "missed_by_directed_alone": [
+   "reset_x_state.empty.idle"
+  ],
+  "missed_by_random_alone": []
  },
  "w64_d7": {
   "hit": 84,
@@ -1010,6 +1053,10 @@
    "data.alternating_01": 2289,
    "data.alternating_10": 2215,
    "data.other": 29117
-  }
+  },
+  "missed_by_directed_alone": [
+   "reset_x_state.empty.idle"
+  ],
+  "missed_by_random_alone": []
  }
 }

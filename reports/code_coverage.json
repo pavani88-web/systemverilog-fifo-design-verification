@@ -2,8 +2,14 @@
  "w8_d16": {
   "code": {
    "line": {
-    "hit": 25,
-    "total": 25,
+    "hit": 7,
+    "total": 7,
+    "percent": 100.0,
+    "missed": []
+   },
+   "branch": {
+    "hit": 18,
+    "total": 18,
     "percent": 100.0,
     "missed": []
    },
@@ -53,8 +59,14 @@
  "w8_d4": {
   "code": {
    "line": {
-    "hit": 25,
-    "total": 25,
+    "hit": 7,
+    "total": 7,
+    "percent": 100.0,
+    "missed": []
+   },
+   "branch": {
+    "hit": 18,
+    "total": 18,
     "percent": 100.0,
     "missed": []
    },
@@ -104,8 +116,14 @@
  "w16_d8": {
   "code": {
    "line": {
-    "hit": 25,
-    "total": 25,
+    "hit": 7,
+    "total": 7,
+    "percent": 100.0,
+    "missed": []
+   },
+   "branch": {
+    "hit": 18,
+    "total": 18,
     "percent": 100.0,
     "missed": []
    },
@@ -155,8 +173,14 @@
  "w32_d32": {
   "code": {
    "line": {
-    "hit": 25,
-    "total": 25,
+    "hit": 7,
+    "total": 7,
+    "percent": 100.0,
+    "missed": []
+   },
+   "branch": {
+    "hit": 18,
+    "total": 18,
     "percent": 100.0,
     "missed": []
    },
@@ -206,8 +230,14 @@
  "w8_d5": {
   "code": {
    "line": {
-    "hit": 25,
-    "total": 25,
+    "hit": 7,
+    "total": 7,
+    "percent": 100.0,
+    "missed": []
+   },
+   "branch": {
+    "hit": 18,
+    "total": 18,
     "percent": 100.0,
     "missed": []
    },
@@ -257,8 +287,14 @@
  "w8_d3": {
   "code": {
    "line": {
-    "hit": 25,
-    "total": 25,
+    "hit": 7,
+    "total": 7,
+    "percent": 100.0,
+    "missed": []
+   },
+   "branch": {
+    "hit": 18,
+    "total": 18,
     "percent": 100.0,
     "missed": []
    },
@@ -308,8 +344,14 @@
  "w12_d10": {
   "code": {
    "line": {
-    "hit": 25,
-    "total": 25,
+    "hit": 7,
+    "total": 7,
+    "percent": 100.0,
+    "missed": []
+   },
+   "branch": {
+    "hit": 18,
+    "total": 18,
     "percent": 100.0,
     "missed": []
    },
@@ -359,8 +401,14 @@
  "w1_d2": {
   "code": {
    "line": {
-    "hit": 25,
-    "total": 25,
+    "hit": 7,
+    "total": 7,
+    "percent": 100.0,
+    "missed": []
+   },
+   "branch": {
+    "hit": 18,
+    "total": 18,
     "percent": 100.0,
     "missed": []
    },
@@ -410,8 +458,14 @@
  "w8_d1": {
   "code": {
    "line": {
-    "hit": 25,
-    "total": 25,
+    "hit": 7,
+    "total": 7,
+    "percent": 100.0,
+    "missed": []
+   },
+   "branch": {
+    "hit": 18,
+    "total": 18,
     "percent": 100.0,
     "missed": []
    },
@@ -469,8 +523,14 @@
  "w64_d7": {
   "code": {
    "line": {
-    "hit": 25,
-    "total": 25,
+    "hit": 7,
+    "total": 7,
+    "percent": 100.0,
+    "missed": []
+   },
+   "branch": {
+    "hit": 18,
+    "total": 18,
     "percent": 100.0,
     "missed": []
    },
