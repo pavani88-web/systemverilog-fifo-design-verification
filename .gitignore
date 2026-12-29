@@ -1,0 +1,13 @@
+build/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+obj_dir/
+sim_build/
+*.vvp
+*.log.tmp
+results.xml
+.env
+*.pem
+*.key
