@@ -1,0 +1,44 @@
+M09_no_overflow_protect: writes are accepted when full
+Root cause: !full qualifier missing from wr_accept.
+
+== w8_d16: 159 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=3417012
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
+22628.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=165 check=full expected=0 actual=1 seed=1
+22628.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=165 check=occupancy expected=15 actual=16 seed=1
+22628.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=165 check=conservation expected=15 actual=16 seed=1 accepted writes - accepted reads != occupancy
+[SVA-FAIL] AP_NAME time=22633028
+[SVA-FAIL] AP_NAME time=22633028
+22638.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=166 check=occupancy expected=14 actual=15 seed=1
+22638.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=166 check=conservation expected=14 actual=15 seed=1 accepted writes - accepted reads != occupancy
+22648.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=167 check=full expected=0 actual=1 seed=1
+22648.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=167 check=occupancy expected=15 actual=16 seed=1
+
+== w8_d5: 161 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=1437012
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
+6888.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=95 check=full expected=0 actual=1 seed=1
+6888.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=95 check=occupancy expected=4 actual=5 seed=1
+6888.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=95 check=conservation expected=4 actual=5 seed=1 accepted writes - accepted reads != occupancy
+[SVA-FAIL] AP_NAME time=6893028
+[SVA-FAIL] AP_NAME time=6893028
+6898.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=96 check=full expected=1 actual=0 seed=1
+6898.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=96 check=occupancy expected=5 actual=6 seed=1
+6898.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=96 check=overflow expected=0 actual=1 seed=1
+6898.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=96 check=conservation expected=4 actual=6 seed=1 accepted writes - accepted reads != occupancy
+
+== w8_d1: 143 logged failure lines, first 12:
+2176.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=full expected=0 actual=1 seed=1
+2176.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=empty expected=1 actual=0 seed=1
+2176.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=occupancy expected=0 actual=1 seed=1
+2176.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=conservation expected=0 actual=1 seed=1 accepted writes - accepted reads != occupancy
+[SVA-FAIL] AP_NAME time=2181026
+2186.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=rd_data expected=11 actual=110 seed=1
+2186.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=rd_valid expected=0 actual=1 seed=1
+2186.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=underflow expected=1 actual=0 seed=1
+2186.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=unauthorized_read expected=nothing stored actual=110 seed=1
+2582.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=full expected=1 actual=0 seed=1
+2582.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=empty expected=0 actual=1 seed=1
+2582.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=occupancy expected=1 actual=0 seed=1

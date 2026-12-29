@@ -1,0 +1,23 @@
+id,category,defect,expect,status,detected_in,root_cause
+M01_full_early,Full flag,full asserts one entry early,detected,DETECTED,w8_d16 w8_d5 w8_d1,Compare against DEPTH-1 instead of DEPTH; one slot is never usable.
+M02_full_stuck_low,Full flag,full never asserts,detected,DETECTED,w8_d16 w8_d5 w8_d1,"Flag tied off, so writes are never blocked and occupancy passes DEPTH."
+M03_empty_late,Empty flag,empty also asserts with one entry left,detected,DETECTED,w8_d16 w8_d5 w8_d1,<= 1 instead of == 0; the last entry can never be read.
+M04_empty_comb_path,Empty flag,empty drops combinationally with wr_en,detected,DETECTED,w8_d16 w8_d5 w8_d1,"A request input leaks into a status flag, so a read can be accepted before data is stored."
+M05_occ_both_increments,Occupancy,occupancy counts up when both sides are accepted,detected,DETECTED,w8_d16 w8_d5,The simultaneous case is folded into the write case.
+M06_occ_reset_to_one,Occupancy,occupancy resets to 1 (off by one),detected,DETECTED,w8_d16 w8_d5 w8_d1,Wrong reset constant; the FIFO reports an entry that was never written.
+M07_wptr_wraps_early,Pointer wrap,write pointer wraps one location early,detected,DETECTED,w8_d16 w8_d5,Wrap compare uses DEPTH-2 in effect; the last location is skipped.
+M08_rptr_natural_wrap,Pointer wrap,read pointer relies on binary rollover,detected,DETECTED,w8_d5 w8_d1,"Explicit wrap removed. Harmless when DEPTH is a power of two, wrong otherwise."
+M09_no_overflow_protect,Overflow protection,writes are accepted when full,detected,DETECTED,w8_d16 w8_d5 w8_d1,!full qualifier missing from wr_accept.
+M10_mem_write_when_full,Overflow protection,a rejected write still updates memory,detected,DETECTED,w8_d16 w8_d5 w8_d1,"Memory write enable uses wr_en, not wr_accept; the oldest entry is overwritten when full."
+M11_no_underflow_protect,Underflow protection,reads are accepted when empty,detected,DETECTED,w8_d16 w8_d5 w8_d1,!empty qualifier missing from rd_accept; occupancy wraps below zero.
+M12_write_through_full,Simultaneous access,write accepted when full if a read is also present,detected,DETECTED,w8_d16 w8_d5 w8_d1,A different (plausible) policy than the specified one.
+M13_write_blocks_read,Simultaneous access,a write suppresses a simultaneous read,detected,DETECTED,w8_d16 w8_d5 w8_d1,Write given priority instead of both being accepted.
+M14_rptr_not_reset,Reset,read pointer is not cleared by reset,detected,DETECTED,w8_d16 w8_d5,Reset branch missing; only visible when reset hits with the pointer away from 0.
+M15_async_reset,Reset,occupancy resets asynchronously,detected,DETECTED,w8_d16 w8_d5 w8_d1,negedge rst_n in the sensitivity list; state changes between clock edges.
+M16_latency_two,Read latency,rd_valid is one cycle late,detected,DETECTED,w8_d16 w8_d5 w8_d1,Extra pipeline stage on the qualifier but not on the data.
+M17_data_not_held,Read latency,rd_data follows memory when no read is accepted,detected,DETECTED,w8_d16 w8_d5 w8_d1,Enable missing on the read register.
+M18_corrupt_last_slot,Data / ordering,bit 0 inverted when written to the last location,detected,DETECTED,w8_d16 w8_d5 w8_d1,"Address-dependent corruption, like a coupling fault in one memory row."
+M19_order_swap,Data / ordering,adjacent entries are read in swapped order,detected,DETECTED,w8_d16 w8_d5,Read address bit 0 inverted while more than two entries are stored.
+M20_overflow_sticky,Error flags,overflow never clears without reset,detected,DETECTED,w8_d16 w8_d5 w8_d1,Pulse implemented as a sticky flag.
+M21_underflow_masked,Error flags,underflow is not reported when a write is also present,detected,DETECTED,w8_d16 w8_d5 w8_d1,Extra !wr_en term; only the simultaneous-at-empty case is wrong.
+M22_early_mem_write,Equivalent,"memory is written on every non-full cycle, even without wr_en",equivalent,SURVIVED,,"The extra write goes to the next free location, which is always overwritten before it can be read. It wastes power but cannot be seen at the interface."

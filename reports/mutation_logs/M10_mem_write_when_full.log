@@ -1,0 +1,44 @@
+M10_mem_write_when_full: a rejected write still updates memory
+Root cause: Memory write enable uses wr_en, not wr_accept; the oldest entry is overwritten when full.
+
+== w8_d16: 142 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=3421011
+3456.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=23 check=rd_data expected=1 actual=254 seed=1
+3456.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=23 check=stream_order expected=1 actual=254 seed=1 diagnosis=corrupted (value is not in flight)
+[SVA-FAIL] AP_NAME time=24523028
+[SVA-FAIL] AP_NAME time=24533028
+24548.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=321 check=rd_data expected=202 actual=94 seed=1
+24548.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=321 check=stream_order expected=202 actual=94 seed=1 diagnosis=corrupted (value is not in flight)
+24558.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=322 check=rd_data expected=202 actual=94 seed=1
+[SVA-FAIL] AP_NAME time=24753028
+24758.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=342 check=rd_data expected=197 actual=22 seed=1
+24758.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=342 check=stream_order expected=197 actual=22 seed=1 diagnosis=corrupted (value is not in flight)
+24768.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=343 check=rd_data expected=197 actual=22 seed=1
+
+== w8_d5: 148 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=1441011
+1476.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=12 check=rd_data expected=1 actual=254 seed=1
+1476.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=12 check=stream_order expected=1 actual=254 seed=1 diagnosis=corrupted (value is not in flight)
+[SVA-FAIL] AP_NAME time=7053028
+7058.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=98 check=rd_data expected=173 actual=51 seed=1
+7058.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=98 check=stream_order expected=173 actual=51 seed=1 diagnosis=corrupted (value is not in flight)
+7068.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=99 check=rd_data expected=173 actual=51 seed=1
+7078.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=100 check=rd_data expected=173 actual=51 seed=1
+7088.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=101 check=rd_data expected=173 actual=51 seed=1
+7098.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=102 check=rd_data expected=173 actual=51 seed=1
+7108.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=103 check=rd_data expected=173 actual=51 seed=1
+[SVA-FAIL] AP_NAME time=7163028
+
+== w8_d1: 161 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=721011
+[SVA-FAIL] AP_NAME time=2271026
+2296.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=10 check=rd_data expected=237 actual=179 seed=1
+2296.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=10 check=stream_order expected=237 actual=179 seed=1 diagnosis=corrupted (value is not in flight)
+2306.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=11 check=rd_data expected=237 actual=179 seed=1
+[SVA-FAIL] AP_NAME time=2361026
+2366.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=17 check=rd_data expected=78 actual=185 seed=1
+2366.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=17 check=stream_order expected=78 actual=185 seed=1 diagnosis=corrupted (value is not in flight)
+2376.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=18 check=rd_data expected=78 actual=185 seed=1
+2386.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=19 check=rd_data expected=78 actual=185 seed=1
+[SVA-FAIL] AP_NAME time=2541026
+2556.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=36 check=rd_data expected=45 actual=255 seed=1

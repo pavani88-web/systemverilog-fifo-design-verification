@@ -1,0 +1,44 @@
+M18_corrupt_last_slot: bit 0 inverted when written to the last location
+Root cause: Address-dependent corruption, like a coupling fault in one memory row.
+
+== w8_d16: 185 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=419004
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
+[SVA-FAIL] AP_NAME time=615005
+770.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=34 check=rd_data expected=44 actual=45 seed=1
+770.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=34 check=stream_order expected=44 actual=45 seed=1 diagnosis=corrupted (value is not in flight)
+780.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=35 check=rd_data expected=44 actual=45 seed=1
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
+[SVA-FAIL] AP_NAME time=971006
+[SVA-FAIL] AP_NAME time=1307007
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+
+== w8_d5: 187 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=309004
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
+[SVA-FAIL] AP_NAME time=395005
+440.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=12 check=rd_data expected=149 actual=148 seed=1
+440.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=12 check=stream_order expected=149 actual=148 seed=1 diagnosis=corrupted (value is not in flight)
+450.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=13 check=rd_data expected=149 actual=148 seed=1
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
+[SVA-FAIL] AP_NAME time=531006
+[SVA-FAIL] AP_NAME time=647007
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+
+== w8_d1: 206 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=167002
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
+[SVA-FAIL] AP_NAME time=213003
+[SVA-FAIL] AP_NAME time=249004
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
+[SVA-FAIL] AP_NAME time=295005
+300.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=rd_data expected=1 actual=0 seed=1
+300.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=stream_order expected=1 actual=0 seed=1 diagnosis=corrupted (value is not in flight)
+310.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=rd_data expected=1 actual=0 seed=1
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"

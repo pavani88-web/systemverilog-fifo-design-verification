@@ -1,0 +1,44 @@
+M04_empty_comb_path: empty drops combinationally with wr_en
+Root cause: A request input leaks into a status flag, so a read can be accepted before data is stored.
+
+== w8_d16: 281 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=31001
+52.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=2 check=empty expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=57002
+[SVA-FAIL] AP_RESET time=57002
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 2 SVA failures (see [SVA-FAIL] lines)
+98.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=2 check=empty expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=103003
+[SVA-FAIL] AP_RESET time=103003
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 2 SVA failures (see [SVA-FAIL] lines)
+154.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=2 check=empty expected=1 actual=0 seed=1
+
+== w8_d5: 289 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=31001
+52.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=2 check=empty expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=57002
+[SVA-FAIL] AP_RESET time=57002
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 2 SVA failures (see [SVA-FAIL] lines)
+98.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=2 check=empty expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=103003
+[SVA-FAIL] AP_RESET time=103003
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 2 SVA failures (see [SVA-FAIL] lines)
+154.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=2 check=empty expected=1 actual=0 seed=1
+
+== w8_d1: 167 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=31001
+52.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=2 check=empty expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=57002
+[SVA-FAIL] AP_RESET time=57002
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 2 SVA failures (see [SVA-FAIL] lines)
+98.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=2 check=empty expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=103003
+[SVA-FAIL] AP_RESET time=103003
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 2 SVA failures (see [SVA-FAIL] lines)
+154.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=2 check=empty expected=1 actual=0 seed=1

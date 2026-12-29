@@ -1,0 +1,44 @@
+M16_latency_two: rd_valid is one cycle late
+Root cause: Extra pipeline stage on the qualifier but not on the data.
+
+== w8_d16: 473 logged failure lines, first 12:
+244.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=rd_valid expected=0 actual=1 seed=1
+244.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=unauthorized_read expected=no read data actual=0 seed=1
+[SVA-FAIL] AP_NAME time=249004
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
+626.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=rd_valid expected=0 actual=1 seed=1
+626.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=unauthorized_read expected=no read data actual=0 seed=1
+[SVA-FAIL] AP_NAME time=631006
+786.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=19 check=rd_valid expected=1 actual=0 seed=1
+786.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=19 check=missing_read expected=rd_valid=1 actual=0 seed=1
+786.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=19 check=conservation expected=16 actual=15 seed=1 accepted writes - accepted reads != occupancy
+[SVA-FAIL] AP_NAME time=791006
+
+== w8_d5: 474 logged failure lines, first 12:
+244.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=rd_valid expected=0 actual=1 seed=1
+244.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=unauthorized_read expected=no read data actual=0 seed=1
+[SVA-FAIL] AP_NAME time=249004
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
+406.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=rd_valid expected=0 actual=1 seed=1
+406.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=unauthorized_read expected=no read data actual=0 seed=1
+[SVA-FAIL] AP_NAME time=411006
+456.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=8 check=rd_valid expected=1 actual=0 seed=1
+456.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=8 check=missing_read expected=rd_valid=1 actual=0 seed=1
+456.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=8 check=conservation expected=5 actual=4 seed=1 accepted writes - accepted reads != occupancy
+[SVA-FAIL] AP_NAME time=461006
+
+== w8_d1: 421 logged failure lines, first 12:
+244.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=rd_valid expected=0 actual=1 seed=1
+244.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=unauthorized_read expected=no read data actual=0 seed=1
+[SVA-FAIL] AP_NAME time=249004
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
+326.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=rd_valid expected=0 actual=1 seed=1
+326.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=unauthorized_read expected=no read data actual=0 seed=1
+[SVA-FAIL] AP_NAME time=331006
+336.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=rd_valid expected=1 actual=0 seed=1
+336.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=missing_read expected=rd_valid=1 actual=0 seed=1
+336.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=conservation expected=1 actual=0 seed=1 accepted writes - accepted reads != occupancy
+[SVA-FAIL] AP_NAME time=341006

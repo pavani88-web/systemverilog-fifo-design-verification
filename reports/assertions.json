@@ -1,0 +1,110 @@
+{
+ "AP_EMPTY_DEF": {
+  "triggered": 957045,
+  "failures": 0
+ },
+ "AP_FULL_DEF": {
+  "triggered": 957045,
+  "failures": 0
+ },
+ "AP_IDLE_STABLE": {
+  "triggered": 185072,
+  "failures": 0
+ },
+ "AP_MEM_WRITE": {
+  "triggered": 357732,
+  "failures": 0
+ },
+ "AP_NOT_BOTH": {
+  "triggered": 957045,
+  "failures": 0
+ },
+ "AP_OCC_DEC": {
+  "triggered": 204668,
+  "failures": 0
+ },
+ "AP_OCC_HOLD_RW": {
+  "triggered": 141880,
+  "failures": 0
+ },
+ "AP_OCC_INC": {
+  "triggered": 215852,
+  "failures": 0
+ },
+ "AP_OCC_RANGE": {
+  "triggered": 957045,
+  "failures": 0
+ },
+ "AP_OVF_CLR": {
+  "triggered": 802018,
+  "failures": 0
+ },
+ "AP_OVF_SET": {
+  "triggered": 150487,
+  "failures": 0
+ },
+ "AP_PTR_OCC": {
+  "triggered": 957045,
+  "failures": 0
+ },
+ "AP_RD_HOLD": {
+  "triggered": 605957,
+  "failures": 0
+ },
+ "AP_RD_LATENCY": {
+  "triggered": 346548,
+  "failures": 0
+ },
+ "AP_RD_NO_VALID": {
+  "triggered": 605957,
+  "failures": 0
+ },
+ "AP_RESET": {
+  "triggered": 4600,
+  "failures": 0
+ },
+ "AP_RPTR_ADV": {
+  "triggered": 264995,
+  "failures": 0
+ },
+ "AP_RPTR_HOLD": {
+  "triggered": 605957,
+  "failures": 0
+ },
+ "AP_RPTR_RANGE": {
+  "triggered": 957045,
+  "failures": 0
+ },
+ "AP_RPTR_WRAP": {
+  "triggered": 81553,
+  "failures": 0
+ },
+ "AP_UNF_CLR": {
+  "triggered": 800089,
+  "failures": 0
+ },
+ "AP_UNF_SET": {
+  "triggered": 152416,
+  "failures": 0
+ },
+ "AP_WPTR_ADV": {
+  "triggered": 274708,
+  "failures": 0
+ },
+ "AP_WPTR_HOLD": {
+  "triggered": 594773,
+  "failures": 0
+ },
+ "AP_WPTR_RANGE": {
+  "triggered": 957045,
+  "failures": 0
+ },
+ "AP_WPTR_WRAP": {
+  "triggered": 83024,
+  "failures": 0
+ },
+ "AP_WR_REJ_DATA": {
+  "triggered": 103255,
+  "failures": 0
+ }
+}

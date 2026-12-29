@@ -1,0 +1,32 @@
+M05_occ_both_increments: occupancy counts up when both sides are accepted
+Root cause: The simultaneous case is folded into the write case.
+
+== w8_d16: 173 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=3849014
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
+20908.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=occupancy expected=1 actual=2 seed=1
+20908.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=conservation expected=1 actual=2 seed=1 accepted writes - accepted reads != occupancy
+[SVA-FAIL] AP_NAME time=20913028
+[SVA-FAIL] AP_NAME time=20913028
+20918.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=empty expected=1 actual=0 seed=1
+20918.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=occupancy expected=0 actual=1 seed=1
+20918.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=conservation expected=0 actual=1 seed=1 accepted writes - accepted reads != occupancy
+[SVA-FAIL] AP_NAME time=20923028
+20928.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=6 check=rd_data expected=110 actual=38 seed=1
+
+== w8_d5: 173 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=1699014
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
+5978.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=occupancy expected=1 actual=2 seed=1
+5978.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=conservation expected=1 actual=2 seed=1 accepted writes - accepted reads != occupancy
+[SVA-FAIL] AP_NAME time=5983028
+[SVA-FAIL] AP_NAME time=5983028
+5988.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=empty expected=1 actual=0 seed=1
+5988.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=occupancy expected=0 actual=1 seed=1
+5988.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=conservation expected=0 actual=1 seed=1 accepted writes - accepted reads != occupancy
+[SVA-FAIL] AP_NAME time=5993028
+5998.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=6 check=rd_data expected=110 actual=38 seed=1
+
+== w8_d1: 0 logged failure lines, first 12:

@@ -1,0 +1,32 @@
+M07_wptr_wraps_early: write pointer wraps one location early
+Root cause: Wrap compare uses DEPTH-2 in effect; the last location is skipped.
+
+== w8_d16: 231 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=409004
+[SVA-FAIL] AP_NAME time=409004
+[SVA-FAIL] AP_NAME time=419004
+[SVA-FAIL] AP_NAME time=429004
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 4 SVA failures (see [SVA-FAIL] lines)
+[SVA-FAIL] AP_NAME time=435005
+[SVA-FAIL] AP_NAME time=605005
+[SVA-FAIL] AP_NAME time=605005
+[SVA-FAIL] AP_NAME time=615005
+620.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=19 check=rd_data expected=1 actual=44 seed=1
+620.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=19 check=stream_order expected=1 actual=44 seed=1 diagnosis=dropped_or_reordered (value belongs to a later entry)
+
+== w8_d5: 224 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=299004
+[SVA-FAIL] AP_NAME time=299004
+[SVA-FAIL] AP_NAME time=309004
+[SVA-FAIL] AP_NAME time=319004
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 4 SVA failures (see [SVA-FAIL] lines)
+[SVA-FAIL] AP_NAME time=325005
+[SVA-FAIL] AP_NAME time=385005
+[SVA-FAIL] AP_NAME time=385005
+[SVA-FAIL] AP_NAME time=395005
+400.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=8 check=rd_data expected=1 actual=149 seed=1
+400.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=8 check=stream_order expected=1 actual=149 seed=1 diagnosis=dropped_or_reordered (value belongs to a later entry)
+
+== w8_d1: 0 logged failure lines, first 12:

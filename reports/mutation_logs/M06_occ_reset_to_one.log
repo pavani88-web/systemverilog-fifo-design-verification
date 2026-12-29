@@ -1,0 +1,44 @@
+M06_occ_reset_to_one: occupancy resets to 1 (off by one)
+Root cause: Wrong reset constant; the FIFO reports an entry that was never written.
+
+== w8_d16: 579 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=11001
+[SVA-FAIL] AP_RESET time=11001
+[SVA-FAIL] AP_NAME time=17002
+[SVA-FAIL] AP_RESET time=17002
+22.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=1 check=empty expected=1 actual=0 seed=1
+22.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=1 check=occupancy expected=0 actual=1 seed=1
+22.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=1 check=conservation expected=0 actual=1 seed=1 accepted writes - accepted reads != occupancy
+[SVA-FAIL] AP_NAME time=27002
+[SVA-FAIL] AP_RESET time=27002
+32.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=2 check=empty expected=1 actual=0 seed=1
+32.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=2 check=occupancy expected=0 actual=1 seed=1
+32.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=2 check=conservation expected=0 actual=1 seed=1 accepted writes - accepted reads != occupancy
+
+== w8_d5: 586 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=11001
+[SVA-FAIL] AP_RESET time=11001
+[SVA-FAIL] AP_NAME time=17002
+[SVA-FAIL] AP_RESET time=17002
+22.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=1 check=empty expected=1 actual=0 seed=1
+22.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=1 check=occupancy expected=0 actual=1 seed=1
+22.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=1 check=conservation expected=0 actual=1 seed=1 accepted writes - accepted reads != occupancy
+[SVA-FAIL] AP_NAME time=27002
+[SVA-FAIL] AP_RESET time=27002
+32.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=2 check=empty expected=1 actual=0 seed=1
+32.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=2 check=occupancy expected=0 actual=1 seed=1
+32.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=2 check=conservation expected=0 actual=1 seed=1 accepted writes - accepted reads != occupancy
+
+== w8_d1: 480 logged failure lines, first 12:
+[SVA-FAIL] AP_RESET time=11001
+[SVA-FAIL] AP_RESET time=17002
+22.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=1 check=full expected=0 actual=1 seed=1
+22.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=1 check=empty expected=1 actual=0 seed=1
+22.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=1 check=occupancy expected=0 actual=1 seed=1
+22.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=1 check=conservation expected=0 actual=1 seed=1 accepted writes - accepted reads != occupancy
+[SVA-FAIL] AP_RESET time=27002
+32.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=2 check=full expected=0 actual=1 seed=1
+32.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=2 check=empty expected=1 actual=0 seed=1
+32.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=2 check=occupancy expected=0 actual=1 seed=1
+32.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=2 check=conservation expected=0 actual=1 seed=1 accepted writes - accepted reads != occupancy
+[SVA-FAIL] AP_RESET time=37002

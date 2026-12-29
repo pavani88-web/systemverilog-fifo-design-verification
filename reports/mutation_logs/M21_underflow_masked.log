@@ -1,0 +1,44 @@
+M21_underflow_masked: underflow is not reported when a write is also present
+Root cause: Extra !wr_en term; only the simultaneous-at-empty case is wrong.
+
+== w8_d16: 124 logged failure lines, first 12:
+21388.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=6 check=underflow expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=21393028
+21558.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=23 check=underflow expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=21563028
+21728.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=40 check=underflow expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=21733028
+21748.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=42 check=underflow expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=21753028
+21938.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=61 check=underflow expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=21943028
+21958.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=63 check=underflow expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=21963028
+
+== w8_d5: 136 logged failure lines, first 12:
+6128.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=6 check=underflow expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=6133028
+6298.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=23 check=underflow expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=6303028
+6468.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=40 check=underflow expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=6473028
+6488.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=42 check=underflow expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=6493028
+6678.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=61 check=underflow expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=6683028
+6698.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=63 check=underflow expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=6703028
+
+== w8_d1: 159 logged failure lines, first 12:
+2246.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=6 check=underflow expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=2251026
+2316.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=13 check=underflow expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=2321026
+2416.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=23 check=underflow expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=2421026
+2486.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=30 check=underflow expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=2491026
+2516.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=33 check=underflow expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=2521026
+2556.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=37 check=underflow expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=2561026

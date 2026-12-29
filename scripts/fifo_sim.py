@@ -25,6 +25,10 @@ CONFIGS = [(8, 16), (8, 4), (16, 8), (32, 32), (8, 5), (8, 3), (12, 10), (1, 2),
 SMOKE_CONFIGS = [(8, 16), (8, 5), (8, 1)]
 
 
+# These simulations are short, so compiling the C++ quickly beats running it fast.
+FAST_BUILD = "OPT_FAST=-O0 OPT_SLOW=-O0 OPT_GLOBAL=-O0"
+
+
 @dataclass(frozen=True)
 class Job:
     width: int
@@ -85,6 +89,7 @@ def build(width, depth, out: Path, rtl: Path = RTL, coverage=False, waves=False)
         args += ["--coverage-line", "--coverage-toggle", "--coverage-expr", "--coverage-user"]
     if waves:
         args += ["--trace-fst", "--trace-structs"]
+    args += ["-MAKEFLAGS", FAST_BUILD]
     log = out / "build.log"
     runner = get_runner("verilator")
     try:

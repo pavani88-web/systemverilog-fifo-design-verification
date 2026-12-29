@@ -1,0 +1,3053 @@
+{
+ "git": {
+  "commit": "8dcb778e9e296f4d9f6f64c901ad700d6472900c",
+  "sources_modified": true,
+  "rtl_sha256_16": "84a3bf456762e22c"
+ },
+ "configs": [
+  "w8_d16",
+  "w8_d5",
+  "w8_d1"
+ ],
+ "baseline_passes": true,
+ "valid_defects": 21,
+ "detected": 21,
+ "detection_rate_percent": 100.0,
+ "compile_errors": 0,
+ "caught_by_directed_tests": 21,
+ "caught_by_random_tests": 21,
+ "caught_by_scoreboard": 21,
+ "caught_by_assertions": 21,
+ "mutants": [
+  {
+   "id": "M01_full_early",
+   "category": "Full flag",
+   "defect": "full asserts one entry early",
+   "root_cause": "Compare against DEPTH-1 instead of DEPTH; one slot is never usable.",
+   "change": {
+    "old": "full      = (occupancy == FULL_OCC);",
+    "new": "full      = (occupancy >= FULL_OCC - 1'b1);"
+   },
+   "expect": "detected",
+   "status": "DETECTED",
+   "detected_in": [
+    "w8_d16",
+    "w8_d5",
+    "w8_d1"
+   ],
+   "configs": {
+    "w8_d16": {
+     "status": "DETECTED",
+     "tests_run": 39,
+     "tests_failed": 27,
+     "directed_failed": [
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_015_simultaneous_when_full",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_029_long_stress",
+      "tc_031_exact_depth",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert 15 == 16 + where 15 = Outputs(rd_data=0, rd_valid=0, full=1, empty=0, occupancy=15, overflow=1, underflow=0).occupancy",
+     "scoreboard_checks": [
+      "full",
+      "occupancy",
+      "overflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d5": {
+     "status": "DETECTED",
+     "tests_run": 40,
+     "tests_failed": 27,
+     "directed_failed": [
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_015_simultaneous_when_full",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_029_long_stress",
+      "tc_031_exact_depth",
+      "tc_032_non_power_of_two_wrap",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert 4 == 5 + where 4 = Outputs(rd_data=0, rd_valid=0, full=1, empty=0, occupancy=4, overflow=1, underflow=0).occupancy",
+     "scoreboard_checks": [
+      "empty",
+      "full",
+      "occupancy",
+      "overflow",
+      "rd_data",
+      "rd_valid",
+      "underflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d1": {
+     "status": "DETECTED",
+     "tests_run": 38,
+     "tests_failed": 38,
+     "directed_failed": [
+      "tc_001_initial_reset",
+      "tc_002_reset_held_multiple_cycles",
+      "tc_003_single_write",
+      "tc_004_single_read",
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_025_maximum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_033_minimum_depth",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "one reset edge must be enough assert False + where False = is_reset_state(Outputs(rd_data=0, rd_valid=0, full=1, empty=1, occupancy=0, overflow=0, underflow=0))",
+     "scoreboard_checks": [
+      "empty",
+      "full",
+      "occupancy",
+      "overflow",
+      "rd_data",
+      "rd_valid",
+      "underflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines",
+      "AP_RESET"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M02_full_stuck_low",
+   "category": "Full flag",
+   "defect": "full never asserts",
+   "root_cause": "Flag tied off, so writes are never blocked and occupancy passes DEPTH.",
+   "change": {
+    "old": "full      = (occupancy == FULL_OCC);",
+    "new": "full      = 1'b0;"
+   },
+   "expect": "detected",
+   "status": "DETECTED",
+   "detected_in": [
+    "w8_d16",
+    "w8_d5",
+    "w8_d1"
+   ],
+   "configs": {
+    "w8_d16": {
+     "status": "DETECTED",
+     "tests_run": 39,
+     "tests_failed": 29,
+     "directed_failed": [
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "2 SVA failures (see [SVA-FAIL] lines) assert not 2",
+     "scoreboard_checks": [
+      "full",
+      "occupancy",
+      "overflow",
+      "rd_data",
+      "stream_order"
+     ],
+     "assertions": [
+      "lines",
+      "AP_NAME"
+     ]
+    },
+    "w8_d5": {
+     "status": "DETECTED",
+     "tests_run": 40,
+     "tests_failed": 30,
+     "directed_failed": [
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_032_non_power_of_two_wrap",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "2 SVA failures (see [SVA-FAIL] lines) assert not 2",
+     "scoreboard_checks": [
+      "conservation",
+      "empty",
+      "full",
+      "occupancy",
+      "overflow",
+      "rd_data",
+      "stream_order"
+     ],
+     "assertions": [
+      "lines",
+      "AP_NAME"
+     ]
+    },
+    "w8_d1": {
+     "status": "DETECTED",
+     "tests_run": 38,
+     "tests_failed": 36,
+     "directed_failed": [
+      "tc_003_single_write",
+      "tc_004_single_read",
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_025_maximum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_033_minimum_depth",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (1, 0, 0) == (1, 0, 1)",
+     "scoreboard_checks": [
+      "conservation",
+      "empty",
+      "full",
+      "occupancy",
+      "overflow"
+     ],
+     "assertions": [
+      "lines",
+      "AP_NAME"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M03_empty_late",
+   "category": "Empty flag",
+   "defect": "empty also asserts with one entry left",
+   "root_cause": "<= 1 instead of == 0; the last entry can never be read.",
+   "change": {
+    "old": "empty     = (occupancy == '0);",
+    "new": "empty     = (occupancy <= 1);"
+   },
+   "expect": "detected",
+   "status": "DETECTED",
+   "detected_in": [
+    "w8_d16",
+    "w8_d5",
+    "w8_d1"
+   ],
+   "configs": {
+    "w8_d16": {
+     "status": "DETECTED",
+     "tests_run": 39,
+     "tests_failed": 37,
+     "directed_failed": [
+      "tc_003_single_write",
+      "tc_004_single_read",
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_025_maximum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (1, 1, 0) == (1, 0, 0)",
+     "scoreboard_checks": [
+      "empty",
+      "occupancy",
+      "rd_data",
+      "rd_valid",
+      "underflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d5": {
+     "status": "DETECTED",
+     "tests_run": 40,
+     "tests_failed": 38,
+     "directed_failed": [
+      "tc_003_single_write",
+      "tc_004_single_read",
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_025_maximum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_032_non_power_of_two_wrap",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (1, 1, 0) == (1, 0, 0)",
+     "scoreboard_checks": [
+      "empty",
+      "full",
+      "occupancy",
+      "rd_data",
+      "rd_valid",
+      "underflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d1": {
+     "status": "DETECTED",
+     "tests_run": 38,
+     "tests_failed": 36,
+     "directed_failed": [
+      "tc_003_single_write",
+      "tc_004_single_read",
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_025_maximum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_033_minimum_depth",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (1, 1, 1) == (1, 0, 1)",
+     "scoreboard_checks": [
+      "empty",
+      "full",
+      "occupancy",
+      "overflow",
+      "rd_data",
+      "rd_valid",
+      "underflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M04_empty_comb_path",
+   "category": "Empty flag",
+   "defect": "empty drops combinationally with wr_en",
+   "root_cause": "A request input leaks into a status flag, so a read can be accepted before data is stored.",
+   "change": {
+    "old": "empty     = (occupancy == '0);",
+    "new": "empty     = (occupancy == '0) && !wr_en;"
+   },
+   "expect": "detected",
+   "status": "DETECTED",
+   "detected_in": [
+    "w8_d16",
+    "w8_d5",
+    "w8_d1"
+   ],
+   "configs": {
+    "w8_d16": {
+     "status": "DETECTED",
+     "tests_run": 39,
+     "tests_failed": 38,
+     "directed_failed": [
+      "tc_002_reset_held_multiple_cycles",
+      "tc_003_single_write",
+      "tc_004_single_read",
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_025_maximum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert False + where False = is_reset_state(Outputs(rd_data=0, rd_valid=0, full=0, empty=0, occupancy=0, overflow=0, underflow=0))",
+     "scoreboard_checks": [
+      "empty",
+      "occupancy",
+      "rd_data",
+      "rd_valid",
+      "stream_order",
+      "underflow"
+     ],
+     "assertions": [
+      "lines",
+      "AP_NAME",
+      "AP_RESET"
+     ]
+    },
+    "w8_d5": {
+     "status": "DETECTED",
+     "tests_run": 40,
+     "tests_failed": 39,
+     "directed_failed": [
+      "tc_002_reset_held_multiple_cycles",
+      "tc_003_single_write",
+      "tc_004_single_read",
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_025_maximum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_032_non_power_of_two_wrap",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert False + where False = is_reset_state(Outputs(rd_data=0, rd_valid=0, full=0, empty=0, occupancy=0, overflow=0, underflow=0))",
+     "scoreboard_checks": [
+      "empty",
+      "full",
+      "occupancy",
+      "rd_data",
+      "rd_valid",
+      "stream_order",
+      "underflow"
+     ],
+     "assertions": [
+      "lines",
+      "AP_NAME",
+      "AP_RESET"
+     ]
+    },
+    "w8_d1": {
+     "status": "DETECTED",
+     "tests_run": 38,
+     "tests_failed": 37,
+     "directed_failed": [
+      "tc_002_reset_held_multiple_cycles",
+      "tc_003_single_write",
+      "tc_004_single_read",
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_025_maximum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_033_minimum_depth",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert False + where False = is_reset_state(Outputs(rd_data=0, rd_valid=0, full=0, empty=0, occupancy=0, overflow=0, underflow=0))",
+     "scoreboard_checks": [
+      "empty"
+     ],
+     "assertions": [
+      "lines",
+      "AP_NAME",
+      "AP_RESET"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M05_occ_both_increments",
+   "category": "Occupancy",
+   "defect": "occupancy counts up when both sides are accepted",
+   "root_cause": "The simultaneous case is folded into the write case.",
+   "change": {
+    "old": "2'b10:   occupancy",
+    "new": "2'b10, 2'b11: occupancy"
+   },
+   "expect": "detected",
+   "status": "DETECTED",
+   "detected_in": [
+    "w8_d16",
+    "w8_d5"
+   ],
+   "configs": {
+    "w8_d16": {
+     "status": "DETECTED",
+     "tests_run": 39,
+     "tests_failed": 12,
+     "directed_failed": [
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (9, 1, 1) == (8, 1, 1)",
+     "scoreboard_checks": [
+      "conservation",
+      "empty",
+      "full",
+      "occupancy",
+      "overflow",
+      "rd_data",
+      "rd_valid",
+      "stream_order",
+      "unauthorized_read",
+      "underflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d5": {
+     "status": "DETECTED",
+     "tests_run": 40,
+     "tests_failed": 12,
+     "directed_failed": [
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (3, 1, 1) == (2, 1, 1)",
+     "scoreboard_checks": [
+      "conservation",
+      "empty",
+      "full",
+      "occupancy",
+      "overflow",
+      "rd_data",
+      "rd_valid",
+      "stream_order",
+      "unauthorized_read",
+      "underflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d1": {
+     "status": "SURVIVED",
+     "tests_run": 38,
+     "tests_failed": 0,
+     "directed_failed": [],
+     "random_failed": [],
+     "first_message": "",
+     "scoreboard_checks": [],
+     "assertions": []
+    }
+   }
+  },
+  {
+   "id": "M06_occ_reset_to_one",
+   "category": "Occupancy",
+   "defect": "occupancy resets to 1 (off by one)",
+   "root_cause": "Wrong reset constant; the FIFO reports an entry that was never written.",
+   "change": {
+    "old": "occupancy <= '0;\n    end else begin",
+    "new": "occupancy <= OCC_W'(1);\n    end else begin"
+   },
+   "expect": "detected",
+   "status": "DETECTED",
+   "detected_in": [
+    "w8_d16",
+    "w8_d5",
+    "w8_d1"
+   ],
+   "configs": {
+    "w8_d16": {
+     "status": "DETECTED",
+     "tests_run": 39,
+     "tests_failed": 39,
+     "directed_failed": [
+      "tc_001_initial_reset",
+      "tc_002_reset_held_multiple_cycles",
+      "tc_003_single_write",
+      "tc_004_single_read",
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_025_maximum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "one reset edge must be enough assert False + where False = is_reset_state(Outputs(rd_data=0, rd_valid=0, full=0, empty=0, occupancy=1, overflow=0, underflow=0))",
+     "scoreboard_checks": [
+      "conservation",
+      "empty",
+      "occupancy",
+      "rd_data",
+      "rd_valid",
+      "stream_order",
+      "unauthorized_read",
+      "underflow"
+     ],
+     "assertions": [
+      "lines",
+      "AP_NAME",
+      "AP_RESET"
+     ]
+    },
+    "w8_d5": {
+     "status": "DETECTED",
+     "tests_run": 40,
+     "tests_failed": 40,
+     "directed_failed": [
+      "tc_001_initial_reset",
+      "tc_002_reset_held_multiple_cycles",
+      "tc_003_single_write",
+      "tc_004_single_read",
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_025_maximum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_032_non_power_of_two_wrap",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "one reset edge must be enough assert False + where False = is_reset_state(Outputs(rd_data=0, rd_valid=0, full=0, empty=0, occupancy=1, overflow=0, underflow=0))",
+     "scoreboard_checks": [
+      "conservation",
+      "empty",
+      "full",
+      "occupancy",
+      "rd_data",
+      "rd_valid",
+      "stream_order",
+      "unauthorized_read",
+      "underflow"
+     ],
+     "assertions": [
+      "lines",
+      "AP_NAME",
+      "AP_RESET"
+     ]
+    },
+    "w8_d1": {
+     "status": "DETECTED",
+     "tests_run": 38,
+     "tests_failed": 38,
+     "directed_failed": [
+      "tc_001_initial_reset",
+      "tc_002_reset_held_multiple_cycles",
+      "tc_003_single_write",
+      "tc_004_single_read",
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_025_maximum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_033_minimum_depth",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "one reset edge must be enough assert False + where False = is_reset_state(Outputs(rd_data=0, rd_valid=0, full=1, empty=0, occupancy=1, overflow=0, underflow=0))",
+     "scoreboard_checks": [
+      "conservation",
+      "empty",
+      "full",
+      "occupancy",
+      "overflow",
+      "rd_data",
+      "rd_valid",
+      "unauthorized_read",
+      "underflow"
+     ],
+     "assertions": [
+      "AP_RESET",
+      "lines"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M07_wptr_wraps_early",
+   "category": "Pointer wrap",
+   "defect": "write pointer wraps one location early",
+   "root_cause": "Wrap compare uses DEPTH-2 in effect; the last location is skipped.",
+   "change": {
+    "old": "(wr_ptr == LAST_PTR) ? '0 : wr_ptr + 1'b1",
+    "new": "(wr_ptr + 1'b1 >= LAST_PTR) ? '0 : wr_ptr + 1'b1"
+   },
+   "expect": "detected",
+   "status": "DETECTED",
+   "detected_in": [
+    "w8_d16",
+    "w8_d5"
+   ],
+   "configs": {
+    "w8_d16": {
+     "status": "DETECTED",
+     "tests_run": 39,
+     "tests_failed": 34,
+     "directed_failed": [
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "4 SVA failures (see [SVA-FAIL] lines) assert not 4",
+     "scoreboard_checks": [
+      "rd_data",
+      "stream_order"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d5": {
+     "status": "DETECTED",
+     "tests_run": 40,
+     "tests_failed": 35,
+     "directed_failed": [
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_032_non_power_of_two_wrap",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "4 SVA failures (see [SVA-FAIL] lines) assert not 4",
+     "scoreboard_checks": [
+      "rd_data",
+      "stream_order"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d1": {
+     "status": "SURVIVED",
+     "tests_run": 38,
+     "tests_failed": 0,
+     "directed_failed": [],
+     "random_failed": [],
+     "first_message": "",
+     "scoreboard_checks": [],
+     "assertions": []
+    }
+   }
+  },
+  {
+   "id": "M08_rptr_natural_wrap",
+   "category": "Pointer wrap",
+   "defect": "read pointer relies on binary rollover",
+   "root_cause": "Explicit wrap removed. Harmless when DEPTH is a power of two, wrong otherwise.",
+   "change": {
+    "old": "(rd_ptr == LAST_PTR) ? '0 : rd_ptr + 1'b1",
+    "new": "rd_ptr + 1'b1"
+   },
+   "expect": "detected",
+   "status": "DETECTED",
+   "detected_in": [
+    "w8_d5",
+    "w8_d1"
+   ],
+   "configs": {
+    "w8_d16": {
+     "status": "SURVIVED",
+     "tests_run": 39,
+     "tests_failed": 0,
+     "directed_failed": [],
+     "random_failed": [],
+     "first_message": "",
+     "scoreboard_checks": [],
+     "assertions": []
+    },
+    "w8_d5": {
+     "status": "DETECTED",
+     "tests_run": 40,
+     "tests_failed": 34,
+     "directed_failed": [
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_032_non_power_of_two_wrap",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "3 SVA failures (see [SVA-FAIL] lines) assert not 3",
+     "scoreboard_checks": [
+      "rd_data",
+      "stream_order"
+     ],
+     "assertions": [
+      "lines",
+      "AP_NAME"
+     ]
+    },
+    "w8_d1": {
+     "status": "DETECTED",
+     "tests_run": 38,
+     "tests_failed": 33,
+     "directed_failed": [
+      "tc_004_single_read",
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_025_maximum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_033_minimum_depth",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "3 SVA failures (see [SVA-FAIL] lines) assert not 3",
+     "scoreboard_checks": [
+      "rd_data",
+      "stream_order"
+     ],
+     "assertions": [
+      "lines",
+      "AP_NAME"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M09_no_overflow_protect",
+   "category": "Overflow protection",
+   "defect": "writes are accepted when full",
+   "root_cause": "!full qualifier missing from wr_accept.",
+   "change": {
+    "old": "wr_accept = wr_en && !full;",
+    "new": "wr_accept = wr_en;"
+   },
+   "expect": "detected",
+   "status": "DETECTED",
+   "detected_in": [
+    "w8_d16",
+    "w8_d5",
+    "w8_d1"
+   ],
+   "configs": {
+    "w8_d16": {
+     "status": "DETECTED",
+     "tests_run": 39,
+     "tests_failed": 13,
+     "directed_failed": [
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_015_simultaneous_when_full",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (1, 17, 0) == (1, 16, 1)",
+     "scoreboard_checks": [
+      "conservation",
+      "full",
+      "occupancy",
+      "overflow",
+      "rd_data",
+      "stream_order"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d5": {
+     "status": "DETECTED",
+     "tests_run": 40,
+     "tests_failed": 14,
+     "directed_failed": [
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_015_simultaneous_when_full",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_032_non_power_of_two_wrap",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (1, 6, 0) == (1, 5, 1)",
+     "scoreboard_checks": [
+      "conservation",
+      "empty",
+      "full",
+      "occupancy",
+      "overflow",
+      "rd_data",
+      "stream_order"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d1": {
+     "status": "DETECTED",
+     "tests_run": 38,
+     "tests_failed": 13,
+     "directed_failed": [
+      "tc_012_overflow_attempt",
+      "tc_015_simultaneous_when_full",
+      "tc_029_long_stress",
+      "tc_031_exact_depth",
+      "tc_033_minimum_depth",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (1, 0, 0) == (1, 1, 1)",
+     "scoreboard_checks": [
+      "conservation",
+      "empty",
+      "full",
+      "occupancy",
+      "overflow",
+      "rd_data",
+      "rd_valid",
+      "stream_order",
+      "unauthorized_read",
+      "underflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M10_mem_write_when_full",
+   "category": "Overflow protection",
+   "defect": "a rejected write still updates memory",
+   "root_cause": "Memory write enable uses wr_en, not wr_accept; the oldest entry is overwritten when full.",
+   "change": {
+    "old": "if (rst_n && wr_accept) mem",
+    "new": "if (rst_n && wr_en) mem"
+   },
+   "expect": "detected",
+   "status": "DETECTED",
+   "detected_in": [
+    "w8_d16",
+    "w8_d5",
+    "w8_d1"
+   ],
+   "configs": {
+    "w8_d16": {
+     "status": "DETECTED",
+     "tests_run": 39,
+     "tests_failed": 9,
+     "directed_failed": [
+      "tc_012_overflow_attempt",
+      "tc_029_long_stress",
+      "tc_031_exact_depth",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "rejected data must not be stored assert [254, 38, 75, 112, 149, 186, ...] == [1, 38, 75, 112, 149, 186, ...]",
+     "scoreboard_checks": [
+      "rd_data",
+      "stream_order"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d5": {
+     "status": "DETECTED",
+     "tests_run": 40,
+     "tests_failed": 9,
+     "directed_failed": [
+      "tc_012_overflow_attempt",
+      "tc_029_long_stress",
+      "tc_031_exact_depth",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "rejected data must not be stored assert [254, 38, 75, 112, 149] == [1, 38, 75, 112, 149]",
+     "scoreboard_checks": [
+      "rd_data",
+      "stream_order"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d1": {
+     "status": "DETECTED",
+     "tests_run": 38,
+     "tests_failed": 10,
+     "directed_failed": [
+      "tc_012_overflow_attempt",
+      "tc_029_long_stress",
+      "tc_031_exact_depth",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "rejected data must not be stored assert [254] == [1]",
+     "scoreboard_checks": [
+      "rd_data",
+      "stream_order"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M11_no_underflow_protect",
+   "category": "Underflow protection",
+   "defect": "reads are accepted when empty",
+   "root_cause": "!empty qualifier missing from rd_accept; occupancy wraps below zero.",
+   "change": {
+    "old": "rd_accept = rd_en && !empty;",
+    "new": "rd_accept = rd_en;"
+   },
+   "expect": "detected",
+   "status": "DETECTED",
+   "detected_in": [
+    "w8_d16",
+    "w8_d5",
+    "w8_d1"
+   ],
+   "configs": {
+    "w8_d16": {
+     "status": "DETECTED",
+     "tests_run": 39,
+     "tests_failed": 12,
+     "directed_failed": [
+      "tc_013_underflow_attempt",
+      "tc_014_simultaneous_read_write",
+      "tc_016_simultaneous_when_empty",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_029_long_stress",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (1, 31, 1, 38) == (1, 0, 0, 51)",
+     "scoreboard_checks": [
+      "conservation",
+      "empty",
+      "occupancy",
+      "rd_data",
+      "rd_valid",
+      "unauthorized_read",
+      "underflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d5": {
+     "status": "DETECTED",
+     "tests_run": 40,
+     "tests_failed": 14,
+     "directed_failed": [
+      "tc_013_underflow_attempt",
+      "tc_014_simultaneous_read_write",
+      "tc_016_simultaneous_when_empty",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (1, 7, 1, 38) == (1, 0, 0, 51)",
+     "scoreboard_checks": [
+      "conservation",
+      "empty",
+      "occupancy",
+      "rd_data",
+      "rd_valid",
+      "unauthorized_read",
+      "underflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d1": {
+     "status": "DETECTED",
+     "tests_run": 38,
+     "tests_failed": 10,
+     "directed_failed": [
+      "tc_013_underflow_attempt",
+      "tc_016_simultaneous_when_empty",
+      "tc_029_long_stress",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (1, 1, 1, 51) == (1, 0, 0, 51)",
+     "scoreboard_checks": [
+      "conservation",
+      "empty",
+      "full",
+      "occupancy",
+      "overflow",
+      "rd_data",
+      "rd_valid",
+      "unauthorized_read",
+      "underflow"
+     ],
+     "assertions": [
+      "AP_NAME"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M12_write_through_full",
+   "category": "Simultaneous access",
+   "defect": "write accepted when full if a read is also present",
+   "root_cause": "A different (plausible) policy than the specified one.",
+   "change": {
+    "old": "wr_accept = wr_en && !full;",
+    "new": "wr_accept = wr_en && (!full || rd_en);"
+   },
+   "expect": "detected",
+   "status": "DETECTED",
+   "detected_in": [
+    "w8_d16",
+    "w8_d5",
+    "w8_d1"
+   ],
+   "configs": {
+    "w8_d16": {
+     "status": "DETECTED",
+     "tests_run": 39,
+     "tests_failed": 7,
+     "directed_failed": [
+      "tc_015_simultaneous_when_full",
+      "tc_029_long_stress"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (16, 1, 1, 1) == (15, 1, 1, 1)",
+     "scoreboard_checks": [
+      "conservation",
+      "full",
+      "occupancy",
+      "overflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d5": {
+     "status": "DETECTED",
+     "tests_run": 40,
+     "tests_failed": 7,
+     "directed_failed": [
+      "tc_015_simultaneous_when_full",
+      "tc_029_long_stress"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (5, 1, 1, 1) == (4, 1, 1, 1)",
+     "scoreboard_checks": [
+      "conservation",
+      "full",
+      "occupancy",
+      "overflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d1": {
+     "status": "DETECTED",
+     "tests_run": 38,
+     "tests_failed": 10,
+     "directed_failed": [
+      "tc_015_simultaneous_when_full",
+      "tc_029_long_stress",
+      "tc_033_minimum_depth",
+      "tc_034_read_latency_one_edge"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (1, 1, 1, 1) == (0, 1, 1, 1)",
+     "scoreboard_checks": [
+      "conservation",
+      "empty",
+      "full",
+      "occupancy",
+      "overflow",
+      "rd_data",
+      "rd_valid",
+      "unauthorized_read",
+      "underflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M13_write_blocks_read",
+   "category": "Simultaneous access",
+   "defect": "a write suppresses a simultaneous read",
+   "root_cause": "Write given priority instead of both being accepted.",
+   "change": {
+    "old": "rd_accept = rd_en && !empty;",
+    "new": "rd_accept = rd_en && !empty && !wr_en;"
+   },
+   "expect": "detected",
+   "status": "DETECTED",
+   "detected_in": [
+    "w8_d16",
+    "w8_d5",
+    "w8_d1"
+   ],
+   "configs": {
+    "w8_d16": {
+     "status": "DETECTED",
+     "tests_run": 39,
+     "tests_failed": 10,
+     "directed_failed": [
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_029_long_stress",
+      "tc_034_read_latency_one_edge"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (9, 0, 0) == (8, 1, 1)",
+     "scoreboard_checks": [
+      "empty",
+      "full",
+      "missing_read",
+      "occupancy",
+      "overflow",
+      "rd_data",
+      "rd_valid",
+      "underflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d5": {
+     "status": "DETECTED",
+     "tests_run": 40,
+     "tests_failed": 10,
+     "directed_failed": [
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_029_long_stress",
+      "tc_034_read_latency_one_edge"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (3, 0, 0) == (2, 1, 1)",
+     "scoreboard_checks": [
+      "empty",
+      "full",
+      "missing_read",
+      "occupancy",
+      "rd_data",
+      "rd_valid",
+      "underflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d1": {
+     "status": "DETECTED",
+     "tests_run": 38,
+     "tests_failed": 10,
+     "directed_failed": [
+      "tc_015_simultaneous_when_full",
+      "tc_029_long_stress",
+      "tc_033_minimum_depth",
+      "tc_034_read_latency_one_edge"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (1, 0, 0, 1) == (0, 1, 1, 1)",
+     "scoreboard_checks": [
+      "empty",
+      "full",
+      "missing_read",
+      "occupancy",
+      "overflow",
+      "rd_data",
+      "rd_valid",
+      "underflow"
+     ],
+     "assertions": [
+      "AP_NAME"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M14_rptr_not_reset",
+   "category": "Reset",
+   "defect": "read pointer is not cleared by reset",
+   "root_cause": "Reset branch missing; only visible when reset hits with the pointer away from 0.",
+   "change": {
+    "old": "if (!rst_n)         rd_ptr <= '0;\n    else if (rd_accept)",
+    "new": "if (rst_n && rd_accept)"
+   },
+   "expect": "detected",
+   "status": "DETECTED",
+   "detected_in": [
+    "w8_d16",
+    "w8_d5"
+   ],
+   "configs": {
+    "w8_d16": {
+     "status": "DETECTED",
+     "tests_run": 39,
+     "tests_failed": 34,
+     "directed_failed": [
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_025_maximum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "21 SVA failures (see [SVA-FAIL] lines) assert not 21",
+     "scoreboard_checks": [
+      "rd_data",
+      "stream_order"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines",
+      "AP_RESET"
+     ]
+    },
+    "w8_d5": {
+     "status": "DETECTED",
+     "tests_run": 40,
+     "tests_failed": 34,
+     "directed_failed": [
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_025_maximum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_031_exact_depth",
+      "tc_032_non_power_of_two_wrap",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "10 SVA failures (see [SVA-FAIL] lines) assert not 10",
+     "scoreboard_checks": [
+      "rd_data",
+      "stream_order"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines",
+      "AP_RESET"
+     ]
+    },
+    "w8_d1": {
+     "status": "SURVIVED",
+     "tests_run": 38,
+     "tests_failed": 0,
+     "directed_failed": [],
+     "random_failed": [],
+     "first_message": "",
+     "scoreboard_checks": [],
+     "assertions": []
+    }
+   }
+  },
+  {
+   "id": "M15_async_reset",
+   "category": "Reset",
+   "defect": "occupancy resets asynchronously",
+   "root_cause": "negedge rst_n in the sensitivity list; state changes between clock edges.",
+   "change": {
+    "old": "always_ff @(posedge clk) begin\n    if (!rst_n) begin\n      occupancy",
+    "new": "always_ff @(posedge clk or negedge rst_n) begin\n    if (!rst_n) begin\n      occupancy"
+   },
+   "expect": "detected",
+   "status": "DETECTED",
+   "detected_in": [
+    "w8_d16",
+    "w8_d5",
+    "w8_d1"
+   ],
+   "configs": {
+    "w8_d16": {
+     "status": "DETECTED",
+     "tests_run": 39,
+     "tests_failed": 13,
+     "directed_failed": [
+      "tc_004_single_read",
+      "tc_011_empty_flag_exact",
+      "tc_015_simultaneous_when_full",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "1 SVA failures (see [SVA-FAIL] lines) assert not 1",
+     "scoreboard_checks": [
+      "conservation",
+      "empty",
+      "full",
+      "occupancy"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d5": {
+     "status": "DETECTED",
+     "tests_run": 40,
+     "tests_failed": 14,
+     "directed_failed": [
+      "tc_004_single_read",
+      "tc_011_empty_flag_exact",
+      "tc_015_simultaneous_when_full",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "1 SVA failures (see [SVA-FAIL] lines) assert not 1",
+     "scoreboard_checks": [
+      "conservation",
+      "empty",
+      "full",
+      "occupancy"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d1": {
+     "status": "DETECTED",
+     "tests_run": 38,
+     "tests_failed": 3,
+     "directed_failed": [
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full"
+     ],
+     "random_failed": [
+      "rnd_06_random_resets"
+     ],
+     "first_message": "scoreboard: 16 mismatches, first at cycle 15: full expected=1 actual=0 seed=1",
+     "scoreboard_checks": [
+      "conservation",
+      "empty",
+      "full",
+      "occupancy"
+     ],
+     "assertions": []
+    }
+   }
+  },
+  {
+   "id": "M16_latency_two",
+   "category": "Read latency",
+   "defect": "rd_valid is one cycle late",
+   "root_cause": "Extra pipeline stage on the qualifier but not on the data.",
+   "change": {
+    "old": "rd_valid  <= rd_accept;",
+    "new": "begin rd_valid_q <= rd_accept; rd_valid <= rd_valid_q; end"
+   },
+   "expect": "detected",
+   "status": "DETECTED",
+   "detected_in": [
+    "w8_d16",
+    "w8_d5",
+    "w8_d1"
+   ],
+   "configs": {
+    "w8_d16": {
+     "status": "DETECTED",
+     "tests_run": 39,
+     "tests_failed": 34,
+     "directed_failed": [
+      "tc_004_single_read",
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_025_maximum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (90, 0, 0, 1) == (90, 1, 0, 1)",
+     "scoreboard_checks": [
+      "conservation",
+      "missing_read",
+      "rd_valid",
+      "stream_order",
+      "unauthorized_read"
+     ],
+     "assertions": [
+      "lines",
+      "AP_NAME"
+     ]
+    },
+    "w8_d5": {
+     "status": "DETECTED",
+     "tests_run": 40,
+     "tests_failed": 35,
+     "directed_failed": [
+      "tc_004_single_read",
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_025_maximum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_032_non_power_of_two_wrap",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (90, 0, 0, 1) == (90, 1, 0, 1)",
+     "scoreboard_checks": [
+      "conservation",
+      "missing_read",
+      "rd_valid",
+      "stream_order",
+      "unauthorized_read"
+     ],
+     "assertions": [
+      "lines",
+      "AP_NAME"
+     ]
+    },
+    "w8_d1": {
+     "status": "DETECTED",
+     "tests_run": 38,
+     "tests_failed": 33,
+     "directed_failed": [
+      "tc_004_single_read",
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_025_maximum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_033_minimum_depth",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (90, 0, 0, 1) == (90, 1, 0, 1)",
+     "scoreboard_checks": [
+      "conservation",
+      "missing_read",
+      "rd_valid",
+      "unauthorized_read"
+     ],
+     "assertions": [
+      "lines",
+      "AP_NAME"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M17_data_not_held",
+   "category": "Read latency",
+   "defect": "rd_data follows memory when no read is accepted",
+   "root_cause": "Enable missing on the read register.",
+   "change": {
+    "old": "else if (rd_accept) rd_data <= mem[rd_ptr];",
+    "new": "else                rd_data <= mem[rd_ptr];"
+   },
+   "expect": "detected",
+   "status": "DETECTED",
+   "detected_in": [
+    "w8_d16",
+    "w8_d5",
+    "w8_d1"
+   ],
+   "configs": {
+    "w8_d16": {
+     "status": "DETECTED",
+     "tests_run": 39,
+     "tests_failed": 37,
+     "directed_failed": [
+      "tc_003_single_write",
+      "tc_004_single_read",
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_025_maximum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "2 SVA failures (see [SVA-FAIL] lines) assert not 2",
+     "scoreboard_checks": [
+      "rd_data"
+     ],
+     "assertions": [
+      "lines",
+      "AP_NAME"
+     ]
+    },
+    "w8_d5": {
+     "status": "DETECTED",
+     "tests_run": 40,
+     "tests_failed": 38,
+     "directed_failed": [
+      "tc_003_single_write",
+      "tc_004_single_read",
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_025_maximum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_032_non_power_of_two_wrap",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "2 SVA failures (see [SVA-FAIL] lines) assert not 2",
+     "scoreboard_checks": [
+      "rd_data"
+     ],
+     "assertions": [
+      "lines",
+      "AP_NAME"
+     ]
+    },
+    "w8_d1": {
+     "status": "DETECTED",
+     "tests_run": 38,
+     "tests_failed": 34,
+     "directed_failed": [
+      "tc_003_single_write",
+      "tc_004_single_read",
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "2 SVA failures (see [SVA-FAIL] lines) assert not 2",
+     "scoreboard_checks": [
+      "rd_data"
+     ],
+     "assertions": [
+      "lines",
+      "AP_NAME"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M18_corrupt_last_slot",
+   "category": "Data / ordering",
+   "defect": "bit 0 inverted when written to the last location",
+   "root_cause": "Address-dependent corruption, like a coupling fault in one memory row.",
+   "change": {
+    "old": "mem[wr_ptr] <= wr_data;",
+    "new": "mem[wr_ptr] <= (wr_ptr == LAST_PTR) ? wr_data ^ DATA_WIDTH'(1) : wr_data;"
+   },
+   "expect": "detected",
+   "status": "DETECTED",
+   "detected_in": [
+    "w8_d16",
+    "w8_d5",
+    "w8_d1"
+   ],
+   "configs": {
+    "w8_d16": {
+     "status": "DETECTED",
+     "tests_run": 39,
+     "tests_failed": 29,
+     "directed_failed": [
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "1 SVA failures (see [SVA-FAIL] lines) assert not 1",
+     "scoreboard_checks": [
+      "rd_data",
+      "stream_order"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d5": {
+     "status": "DETECTED",
+     "tests_run": 40,
+     "tests_failed": 30,
+     "directed_failed": [
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_032_non_power_of_two_wrap",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "1 SVA failures (see [SVA-FAIL] lines) assert not 1",
+     "scoreboard_checks": [
+      "rd_data",
+      "stream_order"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d1": {
+     "status": "DETECTED",
+     "tests_run": 38,
+     "tests_failed": 36,
+     "directed_failed": [
+      "tc_003_single_write",
+      "tc_004_single_read",
+      "tc_005_consecutive_writes",
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_008_fill_to_capacity",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_013_underflow_attempt",
+      "tc_015_simultaneous_when_full",
+      "tc_016_simultaneous_when_empty",
+      "tc_017_read_pointer_wrap",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_020_reset_during_traffic",
+      "tc_021_reset_while_full",
+      "tc_023_back_to_back",
+      "tc_024_minimum_data",
+      "tc_025_maximum_data",
+      "tc_026_alternating_patterns",
+      "tc_027_repeated_values",
+      "tc_028_idle_cycles",
+      "tc_029_long_stress",
+      "tc_030_every_data_bit",
+      "tc_031_exact_depth",
+      "tc_033_minimum_depth",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "1 SVA failures (see [SVA-FAIL] lines) assert not 1",
+     "scoreboard_checks": [
+      "rd_data",
+      "stream_order"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M19_order_swap",
+   "category": "Data / ordering",
+   "defect": "adjacent entries are read in swapped order",
+   "root_cause": "Read address bit 0 inverted while more than two entries are stored.",
+   "change": {
+    "old": "rd_data <= mem[rd_ptr];",
+    "new": "rd_data <= mem[(occupancy > 2 && (rd_ptr ^ 1'b1) <= LAST_PTR) ? rd_ptr ^ 1'b1 : rd_ptr];"
+   },
+   "expect": "detected",
+   "status": "DETECTED",
+   "detected_in": [
+    "w8_d16",
+    "w8_d5"
+   ],
+   "configs": {
+    "w8_d16": {
+     "status": "DETECTED",
+     "tests_run": 39,
+     "tests_failed": 22,
+     "directed_failed": [
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_014_simultaneous_read_write",
+      "tc_015_simultaneous_when_full",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_026_alternating_patterns",
+      "tc_029_long_stress",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "14 SVA failures (see [SVA-FAIL] lines) assert not 14",
+     "scoreboard_checks": [
+      "rd_data",
+      "stream_order"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d5": {
+     "status": "DETECTED",
+     "tests_run": 40,
+     "tests_failed": 22,
+     "directed_failed": [
+      "tc_006_consecutive_reads",
+      "tc_007_fifo_ordering",
+      "tc_009_drain_to_empty",
+      "tc_010_full_flag_exact",
+      "tc_011_empty_flag_exact",
+      "tc_012_overflow_attempt",
+      "tc_015_simultaneous_when_full",
+      "tc_018_write_pointer_wrap",
+      "tc_019_multiple_wraps",
+      "tc_021_reset_while_full",
+      "tc_022_reset_while_partial",
+      "tc_023_back_to_back",
+      "tc_026_alternating_patterns",
+      "tc_029_long_stress",
+      "tc_032_non_power_of_two_wrap",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "3 SVA failures (see [SVA-FAIL] lines) assert not 3",
+     "scoreboard_checks": [
+      "rd_data",
+      "stream_order"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d1": {
+     "status": "SURVIVED",
+     "tests_run": 38,
+     "tests_failed": 0,
+     "directed_failed": [],
+     "random_failed": [],
+     "first_message": "",
+     "scoreboard_checks": [],
+     "assertions": []
+    }
+   }
+  },
+  {
+   "id": "M20_overflow_sticky",
+   "category": "Error flags",
+   "defect": "overflow never clears without reset",
+   "root_cause": "Pulse implemented as a sticky flag.",
+   "change": {
+    "old": "overflow  <= wr_en && full;",
+    "new": "overflow  <= overflow || (wr_en && full);"
+   },
+   "expect": "detected",
+   "status": "DETECTED",
+   "detected_in": [
+    "w8_d16",
+    "w8_d5",
+    "w8_d1"
+   ],
+   "configs": {
+    "w8_d16": {
+     "status": "DETECTED",
+     "tests_run": 39,
+     "tests_failed": 10,
+     "directed_failed": [
+      "tc_012_overflow_attempt",
+      "tc_015_simultaneous_when_full",
+      "tc_029_long_stress",
+      "tc_031_exact_depth",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "overflow is a pulse, not sticky assert 1 == 0 + where 1 = Outputs(rd_data=0, rd_valid=0, full=1, empty=0, occupancy=16, overflow=1, underflow=0).overflow",
+     "scoreboard_checks": [
+      "overflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d5": {
+     "status": "DETECTED",
+     "tests_run": 40,
+     "tests_failed": 10,
+     "directed_failed": [
+      "tc_012_overflow_attempt",
+      "tc_015_simultaneous_when_full",
+      "tc_029_long_stress",
+      "tc_031_exact_depth",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "overflow is a pulse, not sticky assert 1 == 0 + where 1 = Outputs(rd_data=0, rd_valid=0, full=1, empty=0, occupancy=5, overflow=1, underflow=0).overflow",
+     "scoreboard_checks": [
+      "overflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d1": {
+     "status": "DETECTED",
+     "tests_run": 38,
+     "tests_failed": 13,
+     "directed_failed": [
+      "tc_012_overflow_attempt",
+      "tc_015_simultaneous_when_full",
+      "tc_029_long_stress",
+      "tc_031_exact_depth",
+      "tc_033_minimum_depth",
+      "tc_034_read_latency_one_edge",
+      "tc_035_rejected_requests_have_no_side_effects"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "overflow is a pulse, not sticky assert 1 == 0 + where 1 = Outputs(rd_data=0, rd_valid=0, full=1, empty=0, occupancy=1, overflow=1, underflow=0).overflow",
+     "scoreboard_checks": [
+      "overflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M21_underflow_masked",
+   "category": "Error flags",
+   "defect": "underflow is not reported when a write is also present",
+   "root_cause": "Extra !wr_en term; only the simultaneous-at-empty case is wrong.",
+   "change": {
+    "old": "underflow <= rd_en && empty;",
+    "new": "underflow <= rd_en && empty && !wr_en;"
+   },
+   "expect": "detected",
+   "status": "DETECTED",
+   "detected_in": [
+    "w8_d16",
+    "w8_d5",
+    "w8_d1"
+   ],
+   "configs": {
+    "w8_d16": {
+     "status": "DETECTED",
+     "tests_run": 39,
+     "tests_failed": 6,
+     "directed_failed": [
+      "tc_016_simultaneous_when_empty",
+      "tc_029_long_stress"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_03_read_heavy",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (1, 0, 0, 0) == (1, 0, 1, 0)",
+     "scoreboard_checks": [
+      "underflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d5": {
+     "status": "DETECTED",
+     "tests_run": 40,
+     "tests_failed": 7,
+     "directed_failed": [
+      "tc_016_simultaneous_when_empty",
+      "tc_029_long_stress"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (1, 0, 0, 0) == (1, 0, 1, 0)",
+     "scoreboard_checks": [
+      "underflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    },
+    "w8_d1": {
+     "status": "DETECTED",
+     "tests_run": 38,
+     "tests_failed": 8,
+     "directed_failed": [
+      "tc_016_simultaneous_when_empty",
+      "tc_029_long_stress"
+     ],
+     "random_failed": [
+      "rnd_01_balanced",
+      "rnd_02_write_heavy",
+      "rnd_03_read_heavy",
+      "rnd_04_burst",
+      "rnd_05_boundary",
+      "rnd_06_random_resets"
+     ],
+     "first_message": "assert (1, 0, 0, 0) == (1, 0, 1, 0)",
+     "scoreboard_checks": [
+      "underflow"
+     ],
+     "assertions": [
+      "AP_NAME",
+      "lines"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M22_early_mem_write",
+   "category": "Equivalent",
+   "defect": "memory is written on every non-full cycle, even without wr_en",
+   "root_cause": "The extra write goes to the next free location, which is always overwritten before it can be read. It wastes power but cannot be seen at the interface.",
+   "change": {
+    "old": "if (rst_n && wr_accept) mem",
+    "new": "if (rst_n && !full) mem"
+   },
+   "expect": "equivalent",
+   "status": "SURVIVED",
+   "detected_in": [],
+   "configs": {
+    "w8_d16": {
+     "status": "SURVIVED",
+     "tests_run": 39,
+     "tests_failed": 0,
+     "directed_failed": [],
+     "random_failed": [],
+     "first_message": "",
+     "scoreboard_checks": [],
+     "assertions": []
+    },
+    "w8_d5": {
+     "status": "SURVIVED",
+     "tests_run": 40,
+     "tests_failed": 0,
+     "directed_failed": [],
+     "random_failed": [],
+     "first_message": "",
+     "scoreboard_checks": [],
+     "assertions": []
+    },
+    "w8_d1": {
+     "status": "SURVIVED",
+     "tests_run": 38,
+     "tests_failed": 0,
+     "directed_failed": [],
+     "random_failed": [],
+     "first_message": "",
+     "scoreboard_checks": [],
+     "assertions": []
+    }
+   }
+  }
+ ]
+}

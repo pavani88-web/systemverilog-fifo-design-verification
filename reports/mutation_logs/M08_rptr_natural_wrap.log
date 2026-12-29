@@ -1,0 +1,32 @@
+M08_rptr_natural_wrap: read pointer relies on binary rollover
+Root cause: Explicit wrap removed. Harmless when DEPTH is a power of two, wrong otherwise.
+
+== w8_d16: 0 logged failure lines, first 12:
+
+== w8_d5: 223 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=445005
+[SVA-FAIL] AP_NAME time=445005
+[SVA-FAIL] AP_NAME time=455005
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 3 SVA failures (see [SVA-FAIL] lines)
+[SVA-FAIL] AP_NAME time=461006
+[SVA-FAIL] AP_NAME time=581006
+[SVA-FAIL] AP_NAME time=581006
+[SVA-FAIL] AP_NAME time=591006
+[SVA-FAIL] AP_NAME time=601006
+[SVA-FAIL] AP_NAME time=611006
+[SVA-FAIL] AP_NAME time=621006
+
+== w8_d1: 189 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=223003
+[SVA-FAIL] AP_NAME time=223003
+[SVA-FAIL] AP_NAME time=233003
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 3 SVA failures (see [SVA-FAIL] lines)
+[SVA-FAIL] AP_NAME time=239004
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 1 SVA failures (see [SVA-FAIL] lines)
+[SVA-FAIL] AP_NAME time=325005
+[SVA-FAIL] AP_NAME time=325005
+[SVA-FAIL] AP_NAME time=335005
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"

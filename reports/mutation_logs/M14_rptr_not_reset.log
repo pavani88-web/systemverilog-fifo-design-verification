@@ -1,0 +1,32 @@
+M14_rptr_not_reset: read pointer is not cleared by reset
+Root cause: Reset branch missing; only visible when reset hits with the pointer away from 0.
+
+== w8_d16: 351 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=249004
+[SVA-FAIL] AP_RESET time=249004
+[SVA-FAIL] AP_NAME time=259004
+[SVA-FAIL] AP_RESET time=259004
+[SVA-FAIL] AP_NAME time=269004
+[SVA-FAIL] AP_NAME time=279004
+[SVA-FAIL] AP_NAME time=289004
+[SVA-FAIL] AP_NAME time=299004
+[SVA-FAIL] AP_NAME time=309004
+[SVA-FAIL] AP_NAME time=319004
+[SVA-FAIL] AP_NAME time=329004
+[SVA-FAIL] AP_NAME time=339004
+
+== w8_d5: 253 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=249004
+[SVA-FAIL] AP_RESET time=249004
+[SVA-FAIL] AP_NAME time=259004
+[SVA-FAIL] AP_RESET time=259004
+[SVA-FAIL] AP_NAME time=269004
+[SVA-FAIL] AP_NAME time=279004
+[SVA-FAIL] AP_NAME time=289004
+[SVA-FAIL] AP_NAME time=299004
+[SVA-FAIL] AP_NAME time=309004
+[SVA-FAIL] AP_NAME time=319004
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 10 SVA failures (see [SVA-FAIL] lines)
+
+== w8_d1: 0 logged failure lines, first 12:

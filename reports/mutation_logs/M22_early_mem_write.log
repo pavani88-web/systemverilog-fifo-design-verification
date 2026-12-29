@@ -1,0 +1,8 @@
+M22_early_mem_write: memory is written on every non-full cycle, even without wr_en
+Root cause: The extra write goes to the next free location, which is always overwritten before it can be read. It wastes power but cannot be seen at the interface.
+
+== w8_d16: 0 logged failure lines, first 12:
+
+== w8_d5: 0 logged failure lines, first 12:
+
+== w8_d1: 0 logged failure lines, first 12:

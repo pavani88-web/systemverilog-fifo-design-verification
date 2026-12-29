@@ -1,0 +1,44 @@
+M12_write_through_full: write accepted when full if a read is also present
+Root cause: A different (plausible) policy than the specified one.
+
+== w8_d16: 142 logged failure lines, first 12:
+22838.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=165 check=full expected=0 actual=1 seed=1
+22838.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=165 check=occupancy expected=15 actual=16 seed=1
+22838.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=165 check=conservation expected=15 actual=16 seed=1 accepted writes - accepted reads != occupancy
+[SVA-FAIL] AP_NAME time=22843028
+[SVA-FAIL] AP_NAME time=22843028
+22848.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=166 check=occupancy expected=14 actual=15 seed=1
+22848.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=166 check=conservation expected=14 actual=15 seed=1 accepted writes - accepted reads != occupancy
+22858.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=167 check=full expected=0 actual=1 seed=1
+22858.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=167 check=occupancy expected=15 actual=16 seed=1
+22858.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=167 check=conservation expected=15 actual=16 seed=1 accepted writes - accepted reads != occupancy
+22868.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=168 check=full expected=0 actual=1 seed=1
+22868.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=168 check=occupancy expected=15 actual=16 seed=1
+
+== w8_d5: 142 logged failure lines, first 12:
+6988.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=95 check=full expected=0 actual=1 seed=1
+6988.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=95 check=occupancy expected=4 actual=5 seed=1
+6988.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=95 check=conservation expected=4 actual=5 seed=1 accepted writes - accepted reads != occupancy
+[SVA-FAIL] AP_NAME time=6993028
+[SVA-FAIL] AP_NAME time=6993028
+6998.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=96 check=overflow expected=0 actual=1 seed=1
+6998.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=96 check=conservation expected=4 actual=5 seed=1 accepted writes - accepted reads != occupancy
+7008.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=97 check=conservation expected=4 actual=5 seed=1 accepted writes - accepted reads != occupancy
+7018.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=98 check=conservation expected=3 actual=4 seed=1 accepted writes - accepted reads != occupancy
+7028.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=99 check=conservation expected=3 actual=4 seed=1 accepted writes - accepted reads != occupancy
+7038.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=100 check=conservation expected=3 actual=4 seed=1 accepted writes - accepted reads != occupancy
+7048.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=101 check=conservation expected=3 actual=4 seed=1 accepted writes - accepted reads != occupancy
+
+== w8_d1: 116 logged failure lines, first 12:
+2236.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=full expected=0 actual=1 seed=1
+2236.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=empty expected=1 actual=0 seed=1
+2236.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=occupancy expected=0 actual=1 seed=1
+2236.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=conservation expected=0 actual=1 seed=1 accepted writes - accepted reads != occupancy
+[SVA-FAIL] AP_NAME time=2241026
+2246.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=rd_data expected=11 actual=110 seed=1
+2246.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=rd_valid expected=0 actual=1 seed=1
+2246.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=underflow expected=1 actual=0 seed=1
+2246.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=5 check=unauthorized_read expected=nothing stored actual=110 seed=1
+2754.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=6 check=full expected=0 actual=1 seed=1
+2754.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=6 check=empty expected=1 actual=0 seed=1
+2754.03ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=6 check=occupancy expected=0 actual=1 seed=1

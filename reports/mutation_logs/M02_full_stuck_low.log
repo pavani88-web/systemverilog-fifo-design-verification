@@ -1,0 +1,44 @@
+M02_full_stuck_low: full never asserts
+Root cause: Flag tied off, so writes are never blocked and occupancy passes DEPTH.
+
+== w8_d16: 197 logged failure lines, first 12:
+414.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=18 check=full expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=419004
+424.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=19 check=full expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=429004
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 2 SVA failures (see [SVA-FAIL] lines)
+[SVA-FAIL] AP_NAME time=435005
+610.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=18 check=full expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=615005
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 2 SVA failures (see [SVA-FAIL] lines)
+966.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=18 check=full expected=1 actual=0 seed=1
+
+== w8_d5: 205 logged failure lines, first 12:
+304.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=7 check=full expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=309004
+314.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=8 check=full expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=319004
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 2 SVA failures (see [SVA-FAIL] lines)
+[SVA-FAIL] AP_NAME time=325005
+390.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=7 check=full expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=395005
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 2 SVA failures (see [SVA-FAIL] lines)
+526.01ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=7 check=full expected=1 actual=0 seed=1
+
+== w8_d1: 188 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=163003
+188.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=full expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=193003
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 2 SVA failures (see [SVA-FAIL] lines)
+244.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=full expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=249004
+254.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=full expected=1 actual=0 seed=1
+[SVA-FAIL] AP_NAME time=259004
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 2 SVA failures (see [SVA-FAIL] lines)
+[SVA-FAIL] AP_NAME time=265005

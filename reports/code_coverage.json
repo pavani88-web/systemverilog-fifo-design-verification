@@ -1,0 +1,520 @@
+{
+ "w8_d16": {
+  "code": {
+   "line": {
+    "hit": 25,
+    "total": 25,
+    "percent": 100.0,
+    "missed": []
+   },
+   "expr": {
+    "hit": 29,
+    "total": 29,
+    "percent": 100.0,
+    "missed": []
+   },
+   "toggle": {
+    "hit": 336,
+    "total": 336,
+    "percent": 100.0,
+    "missed": []
+   }
+  },
+  "assertion_triggers": {
+   "CP_MEM_WRITE": 39243,
+   "CP_WR_REJ_DATA": 8595,
+   "CP_RD_LATENCY": 37319,
+   "CP_RD_NO_VALID": 58704,
+   "CP_RD_HOLD": 58704,
+   "CP_OVF_SET": 11769,
+   "CP_OVF_CLR": 84254,
+   "CP_UNF_SET": 13066,
+   "CP_UNF_CLR": 82957,
+   "CP_IDLE_STABLE": 18428,
+   "CP_RESET": 459,
+   "CP_OCC_RANGE": 96476,
+   "CP_EMPTY_DEF": 96476,
+   "CP_FULL_DEF": 96476,
+   "CP_NOT_BOTH": 96476,
+   "CP_WPTR_RANGE": 96476,
+   "CP_RPTR_RANGE": 96476,
+   "CP_PTR_OCC": 96476,
+   "CP_OCC_INC": 22352,
+   "CP_OCC_DEC": 20428,
+   "CP_OCC_HOLD_RW": 16891,
+   "CP_WPTR_ADV": 36931,
+   "CP_WPTR_WRAP": 2312,
+   "CP_RPTR_ADV": 35120,
+   "CP_RPTR_WRAP": 2199,
+   "CP_WPTR_HOLD": 56780,
+   "CP_RPTR_HOLD": 58704
+  }
+ },
+ "w8_d4": {
+  "code": {
+   "line": {
+    "hit": 25,
+    "total": 25,
+    "percent": 100.0,
+    "missed": []
+   },
+   "expr": {
+    "hit": 29,
+    "total": 29,
+    "percent": 100.0,
+    "missed": []
+   },
+   "toggle": {
+    "hit": 132,
+    "total": 132,
+    "percent": 100.0,
+    "missed": []
+   }
+  },
+  "assertion_triggers": {
+   "CP_MEM_WRITE": 36053,
+   "CP_WR_REJ_DATA": 10056,
+   "CP_RD_LATENCY": 35332,
+   "CP_RD_NO_VALID": 58945,
+   "CP_RD_HOLD": 58945,
+   "CP_OVF_SET": 14316,
+   "CP_OVF_CLR": 79961,
+   "CP_UNF_SET": 14121,
+   "CP_UNF_CLR": 80156,
+   "CP_IDLE_STABLE": 18639,
+   "CP_RESET": 459,
+   "CP_OCC_RANGE": 94730,
+   "CP_EMPTY_DEF": 94730,
+   "CP_FULL_DEF": 94730,
+   "CP_NOT_BOTH": 94730,
+   "CP_WPTR_RANGE": 94730,
+   "CP_RPTR_RANGE": 94730,
+   "CP_PTR_OCC": 94730,
+   "CP_OCC_INC": 20548,
+   "CP_OCC_DEC": 19827,
+   "CP_OCC_HOLD_RW": 15505,
+   "CP_WPTR_ADV": 27171,
+   "CP_WPTR_WRAP": 8882,
+   "CP_RPTR_ADV": 26627,
+   "CP_RPTR_WRAP": 8705,
+   "CP_WPTR_HOLD": 58224,
+   "CP_RPTR_HOLD": 58945
+  }
+ },
+ "w16_d8": {
+  "code": {
+   "line": {
+    "hit": 25,
+    "total": 25,
+    "percent": 100.0,
+    "missed": []
+   },
+   "expr": {
+    "hit": 29,
+    "total": 29,
+    "percent": 100.0,
+    "missed": []
+   },
+   "toggle": {
+    "hit": 362,
+    "total": 362,
+    "percent": 100.0,
+    "missed": []
+   }
+  },
+  "assertion_triggers": {
+   "CP_MEM_WRITE": 37423,
+   "CP_WR_REJ_DATA": 9865,
+   "CP_RD_LATENCY": 36141,
+   "CP_RD_NO_VALID": 58718,
+   "CP_RD_HOLD": 58718,
+   "CP_OVF_SET": 13447,
+   "CP_OVF_CLR": 81412,
+   "CP_UNF_SET": 13179,
+   "CP_UNF_CLR": 81680,
+   "CP_IDLE_STABLE": 18388,
+   "CP_RESET": 475,
+   "CP_OCC_RANGE": 95328,
+   "CP_EMPTY_DEF": 95328,
+   "CP_FULL_DEF": 95328,
+   "CP_NOT_BOTH": 95328,
+   "CP_WPTR_RANGE": 95328,
+   "CP_RPTR_RANGE": 95328,
+   "CP_PTR_OCC": 95328,
+   "CP_OCC_INC": 21268,
+   "CP_OCC_DEC": 19986,
+   "CP_OCC_HOLD_RW": 16155,
+   "CP_WPTR_ADV": 32902,
+   "CP_WPTR_WRAP": 4521,
+   "CP_RPTR_ADV": 31758,
+   "CP_RPTR_WRAP": 4383,
+   "CP_WPTR_HOLD": 57436,
+   "CP_RPTR_HOLD": 58718
+  }
+ },
+ "w32_d32": {
+  "code": {
+   "line": {
+    "hit": 25,
+    "total": 25,
+    "percent": 100.0,
+    "missed": []
+   },
+   "expr": {
+    "hit": 29,
+    "total": 29,
+    "percent": 100.0,
+    "missed": []
+   },
+   "toggle": {
+    "hit": 182,
+    "total": 182,
+    "percent": 100.0,
+    "missed": []
+   }
+  },
+  "assertion_triggers": {
+   "CP_MEM_WRITE": 42006,
+   "CP_WR_REJ_DATA": 8673,
+   "CP_RD_LATENCY": 39244,
+   "CP_RD_NO_VALID": 60995,
+   "CP_RD_HOLD": 60995,
+   "CP_OVF_SET": 11526,
+   "CP_OVF_CLR": 88713,
+   "CP_UNF_SET": 12471,
+   "CP_UNF_CLR": 87768,
+   "CP_IDLE_STABLE": 18323,
+   "CP_RESET": 459,
+   "CP_OCC_RANGE": 100692,
+   "CP_EMPTY_DEF": 100692,
+   "CP_FULL_DEF": 100692,
+   "CP_NOT_BOTH": 100692,
+   "CP_WPTR_RANGE": 100692,
+   "CP_RPTR_RANGE": 100692,
+   "CP_PTR_OCC": 100692,
+   "CP_OCC_INC": 25165,
+   "CP_OCC_DEC": 22403,
+   "CP_OCC_HOLD_RW": 16841,
+   "CP_WPTR_ADV": 40824,
+   "CP_WPTR_WRAP": 1182,
+   "CP_RPTR_ADV": 38137,
+   "CP_RPTR_WRAP": 1107,
+   "CP_WPTR_HOLD": 58233,
+   "CP_RPTR_HOLD": 60995
+  }
+ },
+ "w8_d5": {
+  "code": {
+   "line": {
+    "hit": 25,
+    "total": 25,
+    "percent": 100.0,
+    "missed": []
+   },
+   "expr": {
+    "hit": 29,
+    "total": 29,
+    "percent": 100.0,
+    "missed": []
+   },
+   "toggle": {
+    "hit": 152,
+    "total": 152,
+    "percent": 100.0,
+    "missed": []
+   }
+  },
+  "assertion_triggers": {
+   "CP_MEM_WRITE": 36468,
+   "CP_WR_REJ_DATA": 9849,
+   "CP_RD_LATENCY": 35585,
+   "CP_RD_NO_VALID": 58891,
+   "CP_RD_HOLD": 58891,
+   "CP_OVF_SET": 13844,
+   "CP_OVF_CLR": 80632,
+   "CP_UNF_SET": 13835,
+   "CP_UNF_CLR": 80641,
+   "CP_IDLE_STABLE": 18573,
+   "CP_RESET": 465,
+   "CP_OCC_RANGE": 94935,
+   "CP_EMPTY_DEF": 94935,
+   "CP_FULL_DEF": 94935,
+   "CP_NOT_BOTH": 94935,
+   "CP_WPTR_RANGE": 94935,
+   "CP_RPTR_RANGE": 94935,
+   "CP_PTR_OCC": 94935,
+   "CP_OCC_INC": 20860,
+   "CP_OCC_DEC": 19977,
+   "CP_OCC_HOLD_RW": 15608,
+   "CP_WPTR_ADV": 29323,
+   "CP_WPTR_WRAP": 7145,
+   "CP_RPTR_ADV": 28605,
+   "CP_RPTR_WRAP": 6980,
+   "CP_WPTR_HOLD": 58008,
+   "CP_RPTR_HOLD": 58891
+  }
+ },
+ "w8_d3": {
+  "code": {
+   "line": {
+    "hit": 25,
+    "total": 25,
+    "percent": 100.0,
+    "missed": []
+   },
+   "expr": {
+    "hit": 29,
+    "total": 29,
+    "percent": 100.0,
+    "missed": []
+   },
+   "toggle": {
+    "hit": 114,
+    "total": 114,
+    "percent": 100.0,
+    "missed": []
+   }
+  },
+  "assertion_triggers": {
+   "CP_MEM_WRITE": 35177,
+   "CP_WR_REJ_DATA": 10489,
+   "CP_RD_LATENCY": 34637,
+   "CP_RD_NO_VALID": 59562,
+   "CP_RD_HOLD": 59562,
+   "CP_OVF_SET": 15093,
+   "CP_OVF_CLR": 79106,
+   "CP_UNF_SET": 14988,
+   "CP_UNF_CLR": 79211,
+   "CP_IDLE_STABLE": 18367,
+   "CP_RESET": 457,
+   "CP_OCC_RANGE": 94650,
+   "CP_EMPTY_DEF": 94650,
+   "CP_FULL_DEF": 94650,
+   "CP_NOT_BOTH": 94650,
+   "CP_WPTR_RANGE": 94650,
+   "CP_RPTR_RANGE": 94650,
+   "CP_PTR_OCC": 94650,
+   "CP_OCC_INC": 20492,
+   "CP_OCC_DEC": 19952,
+   "CP_OCC_HOLD_RW": 14685,
+   "CP_WPTR_ADV": 23570,
+   "CP_WPTR_WRAP": 11607,
+   "CP_RPTR_ADV": 23214,
+   "CP_RPTR_WRAP": 11423,
+   "CP_WPTR_HOLD": 59022,
+   "CP_RPTR_HOLD": 59562
+  }
+ },
+ "w12_d10": {
+  "code": {
+   "line": {
+    "hit": 25,
+    "total": 25,
+    "percent": 100.0,
+    "missed": []
+   },
+   "expr": {
+    "hit": 29,
+    "total": 29,
+    "percent": 100.0,
+    "missed": []
+   },
+   "toggle": {
+    "hit": 334,
+    "total": 334,
+    "percent": 100.0,
+    "missed": []
+   }
+  },
+  "assertion_triggers": {
+   "CP_MEM_WRITE": 38083,
+   "CP_WR_REJ_DATA": 9296,
+   "CP_RD_LATENCY": 36667,
+   "CP_RD_NO_VALID": 58667,
+   "CP_RD_HOLD": 58667,
+   "CP_OVF_SET": 12695,
+   "CP_OVF_CLR": 82639,
+   "CP_UNF_SET": 13466,
+   "CP_UNF_CLR": 81868,
+   "CP_IDLE_STABLE": 18218,
+   "CP_RESET": 461,
+   "CP_OCC_RANGE": 95789,
+   "CP_EMPTY_DEF": 95789,
+   "CP_FULL_DEF": 95789,
+   "CP_NOT_BOTH": 95789,
+   "CP_WPTR_RANGE": 95789,
+   "CP_RPTR_RANGE": 95789,
+   "CP_PTR_OCC": 95789,
+   "CP_OCC_INC": 21589,
+   "CP_OCC_DEC": 20173,
+   "CP_OCC_HOLD_RW": 16494,
+   "CP_WPTR_ADV": 34421,
+   "CP_WPTR_WRAP": 3662,
+   "CP_RPTR_ADV": 33132,
+   "CP_RPTR_WRAP": 3535,
+   "CP_WPTR_HOLD": 57251,
+   "CP_RPTR_HOLD": 58667
+  }
+ },
+ "w1_d2": {
+  "code": {
+   "line": {
+    "hit": 25,
+    "total": 25,
+    "percent": 100.0,
+    "missed": []
+   },
+   "expr": {
+    "hit": 29,
+    "total": 29,
+    "percent": 100.0,
+    "missed": []
+   },
+   "toggle": {
+    "hit": 38,
+    "total": 38,
+    "percent": 100.0,
+    "missed": []
+   }
+  },
+  "assertion_triggers": {
+   "CP_MEM_WRITE": 33217,
+   "CP_WR_REJ_DATA": 11260,
+   "CP_RD_LATENCY": 32847,
+   "CP_RD_NO_VALID": 61199,
+   "CP_RD_HOLD": 61199,
+   "CP_OVF_SET": 16763,
+   "CP_OVF_CLR": 77283,
+   "CP_UNF_SET": 16377,
+   "CP_UNF_CLR": 77669,
+   "CP_IDLE_STABLE": 18817,
+   "CP_RESET": 451,
+   "CP_OCC_RANGE": 94491,
+   "CP_EMPTY_DEF": 94491,
+   "CP_FULL_DEF": 94491,
+   "CP_NOT_BOTH": 94491,
+   "CP_WPTR_RANGE": 94491,
+   "CP_RPTR_RANGE": 94491,
+   "CP_PTR_OCC": 94491,
+   "CP_OCC_INC": 20356,
+   "CP_OCC_DEC": 19986,
+   "CP_OCC_HOLD_RW": 12861,
+   "CP_WPTR_ADV": 16707,
+   "CP_WPTR_WRAP": 16510,
+   "CP_RPTR_ADV": 16513,
+   "CP_RPTR_WRAP": 16334,
+   "CP_WPTR_HOLD": 60829,
+   "CP_RPTR_HOLD": 61199
+  }
+ },
+ "w8_d1": {
+  "code": {
+   "line": {
+    "hit": 25,
+    "total": 25,
+    "percent": 100.0,
+    "missed": []
+   },
+   "expr": {
+    "hit": 27,
+    "total": 29,
+    "percent": 93.1,
+    "missed": [
+     "line 92: ((wr_ptr == LAST_PTR)==0) => 0",
+     "line 97: ((rd_ptr == LAST_PTR)==0) => 0"
+    ]
+   },
+   "toggle": {
+    "hit": 72,
+    "total": 76,
+    "percent": 94.74,
+    "missed": [
+     "line 54: wr_ptr[0]:0->1",
+     "line 54: wr_ptr[0]:1->0",
+     "line 55: rd_ptr[0]:0->1",
+     "line 55: rd_ptr[0]:1->0"
+    ]
+   }
+  },
+  "assertion_triggers": {
+   "CP_MEM_WRITE": 21899,
+   "CP_WR_REJ_DATA": 15899,
+   "CP_RD_LATENCY": 21725,
+   "CP_RD_NO_VALID": 72275,
+   "CP_RD_HOLD": 72275,
+   "CP_OVF_SET": 28075,
+   "CP_OVF_CLR": 65925,
+   "CP_UNF_SET": 27565,
+   "CP_UNF_CLR": 66435,
+   "CP_IDLE_STABLE": 19155,
+   "CP_RESET": 444,
+   "CP_OCC_RANGE": 94438,
+   "CP_EMPTY_DEF": 94438,
+   "CP_FULL_DEF": 94438,
+   "CP_NOT_BOTH": 94438,
+   "CP_WPTR_RANGE": 94438,
+   "CP_RPTR_RANGE": 94438,
+   "CP_PTR_OCC": 94438,
+   "CP_OCC_INC": 21899,
+   "CP_OCC_DEC": 21725,
+   "CP_OCC_HOLD_RW": 0,
+   "CP_WPTR_ADV": 0,
+   "CP_WPTR_WRAP": 21899,
+   "CP_RPTR_ADV": 0,
+   "CP_RPTR_WRAP": 21725,
+   "CP_WPTR_HOLD": 72101,
+   "CP_RPTR_HOLD": 72275
+  }
+ },
+ "w64_d7": {
+  "code": {
+   "line": {
+    "hit": 25,
+    "total": 25,
+    "percent": 100.0,
+    "missed": []
+   },
+   "expr": {
+    "hit": 29,
+    "total": 29,
+    "percent": 100.0,
+    "missed": []
+   },
+   "toggle": {
+    "hit": 296,
+    "total": 296,
+    "percent": 100.0,
+    "missed": []
+   }
+  },
+  "assertion_triggers": {
+   "CP_MEM_WRITE": 38163,
+   "CP_WR_REJ_DATA": 9273,
+   "CP_RD_LATENCY": 37051,
+   "CP_RD_NO_VALID": 58001,
+   "CP_RD_HOLD": 58001,
+   "CP_OVF_SET": 12959,
+   "CP_OVF_CLR": 82093,
+   "CP_UNF_SET": 13348,
+   "CP_UNF_CLR": 81704,
+   "CP_IDLE_STABLE": 18164,
+   "CP_RESET": 470,
+   "CP_OCC_RANGE": 95516,
+   "CP_EMPTY_DEF": 95516,
+   "CP_FULL_DEF": 95516,
+   "CP_NOT_BOTH": 95516,
+   "CP_WPTR_RANGE": 95516,
+   "CP_RPTR_RANGE": 95516,
+   "CP_PTR_OCC": 95516,
+   "CP_OCC_INC": 21323,
+   "CP_OCC_DEC": 20211,
+   "CP_OCC_HOLD_RW": 16840,
+   "CP_WPTR_ADV": 32859,
+   "CP_WPTR_WRAP": 5304,
+   "CP_RPTR_ADV": 31889,
+   "CP_RPTR_WRAP": 5162,
+   "CP_WPTR_HOLD": 56889,
+   "CP_RPTR_HOLD": 58001
+  }
+ }
+}

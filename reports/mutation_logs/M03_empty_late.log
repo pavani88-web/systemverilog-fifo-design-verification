@@ -1,0 +1,44 @@
+M03_empty_late: empty also asserts with one entry left
+Root cause: <= 1 instead of == 0; the last entry can never be read.
+
+== w8_d16: 236 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=163003
+188.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=empty expected=0 actual=1 seed=1
+[SVA-FAIL] AP_NAME time=193003
+[SVA-FAIL] AP_NAME time=199004
+224.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=empty expected=0 actual=1 seed=1
+[SVA-FAIL] AP_NAME time=229004
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 2 SVA failures (see [SVA-FAIL] lines)
+420.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=empty expected=0 actual=1 seed=1
+[SVA-FAIL] AP_NAME time=425005
+720.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=33 check=empty expected=0 actual=1 seed=1
+[SVA-FAIL] AP_NAME time=725005
+
+== w8_d5: 251 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=163003
+188.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=empty expected=0 actual=1 seed=1
+[SVA-FAIL] AP_NAME time=193003
+[SVA-FAIL] AP_NAME time=199004
+224.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=empty expected=0 actual=1 seed=1
+[SVA-FAIL] AP_NAME time=229004
+assert not sva_fails, f"{sva_fails} SVA failures (see [SVA-FAIL] lines)"
+AssertionError: 2 SVA failures (see [SVA-FAIL] lines)
+310.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=empty expected=0 actual=1 seed=1
+[SVA-FAIL] AP_NAME time=315005
+390.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=11 check=empty expected=0 actual=1 seed=1
+[SVA-FAIL] AP_NAME time=395005
+
+== w8_d1: 244 logged failure lines, first 12:
+[SVA-FAIL] AP_NAME time=163003
+[SVA-FAIL] AP_NAME time=163003
+188.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=empty expected=0 actual=1 seed=1
+[SVA-FAIL] AP_NAME time=193003
+[SVA-FAIL] AP_NAME time=193003
+[SVA-FAIL] AP_NAME time=199004
+[SVA-FAIL] AP_NAME time=199004
+224.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=3 check=empty expected=0 actual=1 seed=1
+[SVA-FAIL] AP_NAME time=229004
+[SVA-FAIL] AP_NAME time=229004
+234.00ns ERROR    cocotb.sync_fifo                   [SCOREBOARD-FAIL] cycle=4 check=empty expected=0 actual=1 seed=1
+[SVA-FAIL] AP_NAME time=239004
