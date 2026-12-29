@@ -45,6 +45,10 @@ class Job:
         return f"{self.module}_{self.config}_s{self.seed}"
 
 
+if shutil.which("ccache"):
+    os.environ.setdefault("OBJCACHE", "ccache")   # Verilator's makefiles honour this
+
+
 def run(cmd, **kw):
     return subprocess.run([str(c) for c in cmd], capture_output=True, text=True, **kw)
 

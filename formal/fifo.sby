@@ -1,0 +1,33 @@
+# SymbiYosys configuration. Run through scripts/run_formal.py, or directly:
+#   sby -f formal/fifo.sby prove_d4
+[tasks]
+prove_d1 prove d1
+prove_d4 prove d4
+prove_d5 prove d5
+prove_d16 prove d16
+bmc_d4   bmc   d4
+bmc_d5   bmc   d5
+cover_d4 cover d4
+cover_d5 cover d5
+
+[options]
+prove: mode prove
+prove: depth 4
+bmc:   mode bmc
+bmc:   depth 25
+cover: mode cover
+cover: depth 25
+
+[engines]
+smtbmc boolector
+
+[script]
+d1:  read_slang --top fifo_formal -G DATA_WIDTH=4 -G DEPTH=1  sync_fifo.sv fifo_formal.sv
+d4:  read_slang --top fifo_formal -G DATA_WIDTH=4 -G DEPTH=4  sync_fifo.sv fifo_formal.sv
+d5:  read_slang --top fifo_formal -G DATA_WIDTH=4 -G DEPTH=5  sync_fifo.sv fifo_formal.sv
+d16: read_slang --top fifo_formal -G DATA_WIDTH=8 -G DEPTH=16 sync_fifo.sv fifo_formal.sv
+prep -top fifo_formal
+
+[files]
+rtl/sync_fifo.sv
+formal/fifo_formal.sv

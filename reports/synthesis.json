@@ -1,0 +1,466 @@
+{
+ "git": {
+  "commit": "23fdb552d4535c9e0e2c930bea16482015066cba",
+  "sources_modified": true,
+  "rtl_sha256_16": "84a3bf456762e22c"
+ },
+ "tools": {
+  "yosys": "Yosys 0.72+141 (git sha1 af1f8ac0d, Release, Clang /usr/bin/clang++ 21.1.8)",
+  "nextpnr-ice40": "\"nextpnr-ice40\" -- Next Generation Place and Route (Version nextpnr-0.11.1-247-g1d2a4934)",
+  "nextpnr-ecp5": "\"nextpnr-ecp5\" -- Next Generation Place and Route (Version nextpnr-0.11.1-247-g1d2a4934)"
+ },
+ "devices": {
+  "ice40": "iCE40HX8K-CT256",
+  "ecp5": "LFE5U-25F-CABGA381"
+ },
+ "place_and_route_seeds": [
+  1,
+  2,
+  3
+ ],
+ "generic": [
+  {
+   "data_width": 8,
+   "depth": 1,
+   "cells": 27,
+   "flip_flops": 20,
+   "expected_flip_flops": 20,
+   "muxes": 0,
+   "other_logic": 7,
+   "latches": 0,
+   "memory_bits": 8,
+   "rtl_cells": {
+    "$eq": 2,
+    "$logic_and": 5,
+    "$logic_not": 2,
+    "$mem_v2": 1,
+    "$not": 1,
+    "$reduce_bool": 1,
+    "$sdff": 3,
+    "$sdffe": 1,
+    "$sub": 1
+   },
+   "warnings": 0
+  },
+  {
+   "data_width": 8,
+   "depth": 4,
+   "cells": 106,
+   "flip_flops": 50,
+   "expected_flip_flops": 50,
+   "muxes": 25,
+   "other_logic": 31,
+   "latches": 0,
+   "memory_bits": 32,
+   "rtl_cells": {
+    "$add": 2,
+    "$eq": 5,
+    "$logic_and": 5,
+    "$logic_not": 4,
+    "$mem_v2": 1,
+    "$mux": 2,
+    "$not": 1,
+    "$reduce_bool": 1,
+    "$sdff": 3,
+    "$sdffe": 3,
+    "$sub": 1
+   },
+   "warnings": 0
+  },
+  {
+   "data_width": 8,
+   "depth": 5,
+   "cells": 165,
+   "flip_flops": 60,
+   "expected_flip_flops": 60,
+   "muxes": 14,
+   "other_logic": 91,
+   "latches": 0,
+   "memory_bits": 40,
+   "rtl_cells": {
+    "$add": 2,
+    "$eq": 5,
+    "$logic_and": 5,
+    "$logic_not": 4,
+    "$mem_v2": 1,
+    "$mux": 2,
+    "$not": 1,
+    "$reduce_bool": 1,
+    "$sdff": 3,
+    "$sdffe": 3,
+    "$sub": 1
+   },
+   "warnings": 0
+  },
+  {
+   "data_width": 8,
+   "depth": 8,
+   "cells": 253,
+   "flip_flops": 85,
+   "expected_flip_flops": 85,
+   "muxes": 19,
+   "other_logic": 149,
+   "latches": 0,
+   "memory_bits": 64,
+   "rtl_cells": {
+    "$add": 2,
+    "$eq": 5,
+    "$logic_and": 5,
+    "$logic_not": 4,
+    "$mem_v2": 1,
+    "$mux": 2,
+    "$not": 1,
+    "$reduce_bool": 1,
+    "$sdff": 3,
+    "$sdffe": 3,
+    "$sub": 1
+   },
+   "warnings": 0
+  },
+  {
+   "data_width": 8,
+   "depth": 15,
+   "cells": 423,
+   "flip_flops": 143,
+   "expected_flip_flops": 143,
+   "muxes": 63,
+   "other_logic": 217,
+   "latches": 0,
+   "memory_bits": 120,
+   "rtl_cells": {
+    "$add": 2,
+    "$eq": 5,
+    "$logic_and": 5,
+    "$logic_not": 4,
+    "$mem_v2": 1,
+    "$mux": 2,
+    "$not": 1,
+    "$reduce_bool": 1,
+    "$sdff": 3,
+    "$sdffe": 3,
+    "$sub": 1
+   },
+   "warnings": 0
+  },
+  {
+   "data_width": 8,
+   "depth": 16,
+   "cells": 402,
+   "flip_flops": 152,
+   "expected_flip_flops": 152,
+   "muxes": 92,
+   "other_logic": 158,
+   "latches": 0,
+   "memory_bits": 128,
+   "rtl_cells": {
+    "$add": 2,
+    "$eq": 5,
+    "$logic_and": 5,
+    "$logic_not": 4,
+    "$mem_v2": 1,
+    "$mux": 2,
+    "$not": 1,
+    "$reduce_bool": 1,
+    "$sdff": 3,
+    "$sdffe": 3,
+    "$sub": 1
+   },
+   "warnings": 0
+  },
+  {
+   "data_width": 8,
+   "depth": 32,
+   "cells": 893,
+   "flip_flops": 283,
+   "expected_flip_flops": 283,
+   "muxes": 95,
+   "other_logic": 515,
+   "latches": 0,
+   "memory_bits": 256,
+   "rtl_cells": {
+    "$add": 2,
+    "$eq": 5,
+    "$logic_and": 5,
+    "$logic_not": 4,
+    "$mem_v2": 1,
+    "$mux": 2,
+    "$not": 1,
+    "$reduce_bool": 1,
+    "$sdff": 3,
+    "$sdffe": 3,
+    "$sub": 1
+   },
+   "warnings": 0
+  },
+  {
+   "data_width": 8,
+   "depth": 64,
+   "cells": 1676,
+   "flip_flops": 542,
+   "expected_flip_flops": 542,
+   "muxes": 216,
+   "other_logic": 918,
+   "latches": 0,
+   "memory_bits": 512,
+   "rtl_cells": {
+    "$add": 2,
+    "$eq": 5,
+    "$logic_and": 5,
+    "$logic_not": 4,
+    "$mem_v2": 1,
+    "$mux": 2,
+    "$not": 1,
+    "$reduce_bool": 1,
+    "$sdff": 3,
+    "$sdffe": 3,
+    "$sub": 1
+   },
+   "warnings": 0
+  },
+  {
+   "data_width": 16,
+   "depth": 16,
+   "cells": 715,
+   "flip_flops": 288,
+   "expected_flip_flops": 288,
+   "muxes": 180,
+   "other_logic": 247,
+   "latches": 0,
+   "memory_bits": 256,
+   "rtl_cells": {
+    "$add": 2,
+    "$eq": 5,
+    "$logic_and": 5,
+    "$logic_not": 4,
+    "$mem_v2": 1,
+    "$mux": 2,
+    "$not": 1,
+    "$reduce_bool": 1,
+    "$sdff": 3,
+    "$sdffe": 3,
+    "$sub": 1
+   },
+   "warnings": 0
+  },
+  {
+   "data_width": 32,
+   "depth": 16,
+   "cells": 1339,
+   "flip_flops": 560,
+   "expected_flip_flops": 560,
+   "muxes": 356,
+   "other_logic": 423,
+   "latches": 0,
+   "memory_bits": 512,
+   "rtl_cells": {
+    "$add": 2,
+    "$eq": 5,
+    "$logic_and": 5,
+    "$logic_not": 4,
+    "$mem_v2": 1,
+    "$mux": 2,
+    "$not": 1,
+    "$reduce_bool": 1,
+    "$sdff": 3,
+    "$sdffe": 3,
+    "$sub": 1
+   },
+   "warnings": 0
+  }
+ ],
+ "fpga": [
+  {
+   "family": "ice40",
+   "data_width": 8,
+   "depth": 5,
+   "status": "ROUTED",
+   "utilization": {
+    "ICESTORM_LC": 99,
+    "SB_GB": 1,
+    "SB_IO": 28
+   },
+   "fmax_mhz_per_seed": [
+    196.1,
+    190.3,
+    196.1
+   ],
+   "fmax_mhz_median": 196.1
+  },
+  {
+   "family": "ice40",
+   "data_width": 8,
+   "depth": 16,
+   "status": "ROUTED",
+   "utilization": {
+    "ICESTORM_LC": 71,
+    "ICESTORM_RAM": 1,
+    "SB_GB": 1,
+    "SB_IO": 30
+   },
+   "fmax_mhz_per_seed": [
+    183.7,
+    191.4,
+    189.3
+   ],
+   "fmax_mhz_median": 189.3
+  },
+  {
+   "family": "ice40",
+   "data_width": 8,
+   "depth": 64,
+   "status": "ROUTED",
+   "utilization": {
+    "ICESTORM_LC": 89,
+    "ICESTORM_RAM": 1,
+    "SB_GB": 1,
+    "SB_IO": 32
+   },
+   "fmax_mhz_per_seed": [
+    193.7,
+    177.3,
+    184.7
+   ],
+   "fmax_mhz_median": 184.7
+  },
+  {
+   "family": "ice40",
+   "data_width": 32,
+   "depth": 16,
+   "status": "ROUTED",
+   "utilization": {
+    "ICESTORM_LC": 144,
+    "ICESTORM_RAM": 2,
+    "SB_GB": 1,
+    "SB_IO": 78
+   },
+   "fmax_mhz_per_seed": [
+    141.9,
+    201.9,
+    172.8
+   ],
+   "fmax_mhz_median": 172.8
+  },
+  {
+   "family": "ice40",
+   "data_width": 8,
+   "depth": 512,
+   "status": "ROUTED",
+   "utilization": {
+    "ICESTORM_LC": 110,
+    "ICESTORM_RAM": 1,
+    "SB_GB": 1,
+    "SB_IO": 35
+   },
+   "fmax_mhz_per_seed": [
+    156.5,
+    152.5,
+    160.4
+   ],
+   "fmax_mhz_median": 156.5
+  },
+  {
+   "family": "ecp5",
+   "data_width": 8,
+   "depth": 5,
+   "status": "ROUTED",
+   "utilization": {
+    "DCCA": 1,
+    "GND": 1,
+    "TRELLIS_COMB": 34,
+    "TRELLIS_FF": 20,
+    "TRELLIS_IO": 28,
+    "TRELLIS_RAMW": 2
+   },
+   "fmax_mhz_per_seed": [
+    365.8,
+    377.5,
+    390.8
+   ],
+   "fmax_mhz_median": 377.5
+  },
+  {
+   "family": "ecp5",
+   "data_width": 8,
+   "depth": 16,
+   "status": "ROUTED",
+   "utilization": {
+    "DCCA": 1,
+    "GND": 1,
+    "TRELLIS_COMB": 61,
+    "TRELLIS_FF": 24,
+    "TRELLIS_IO": 30,
+    "TRELLIS_RAMW": 2,
+    "VCC": 1
+   },
+   "fmax_mhz_per_seed": [
+    230.9,
+    225.9,
+    189.5
+   ],
+   "fmax_mhz_median": 225.9
+  },
+  {
+   "family": "ecp5",
+   "data_width": 8,
+   "depth": 64,
+   "status": "ROUTED",
+   "utilization": {
+    "DCCA": 1,
+    "GND": 1,
+    "TRELLIS_COMB": 142,
+    "TRELLIS_FF": 30,
+    "TRELLIS_IO": 32,
+    "TRELLIS_RAMW": 8,
+    "VCC": 1
+   },
+   "fmax_mhz_per_seed": [
+    215.7,
+    220.2,
+    208.5
+   ],
+   "fmax_mhz_median": 215.7
+  },
+  {
+   "family": "ecp5",
+   "data_width": 32,
+   "depth": 16,
+   "status": "ROUTED",
+   "utilization": {
+    "DCCA": 1,
+    "GND": 1,
+    "TRELLIS_COMB": 97,
+    "TRELLIS_FF": 48,
+    "TRELLIS_IO": 78,
+    "TRELLIS_RAMW": 8,
+    "VCC": 1
+   },
+   "fmax_mhz_per_seed": [
+    156.9,
+    223.4,
+    190.0
+   ],
+   "fmax_mhz_median": 190.0
+  },
+  {
+   "family": "ecp5",
+   "data_width": 8,
+   "depth": 512,
+   "status": "ROUTED",
+   "utilization": {
+    "DCCA": 1,
+    "DP16KD": 1,
+    "GND": 1,
+    "TRELLIS_COMB": 147,
+    "TRELLIS_FF": 58,
+    "TRELLIS_IO": 35,
+    "VCC": 1
+   },
+   "fmax_mhz_per_seed": [
+    186.6,
+    194.3,
+    172.7
+   ],
+   "fmax_mhz_median": 186.6
+  }
+ ]
+}

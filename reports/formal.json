@@ -1,0 +1,369 @@
+{
+ "git": {
+  "commit": "23fdb552d4535c9e0e2c930bea16482015066cba",
+  "sources_modified": true,
+  "rtl_sha256_16": "84a3bf456762e22c"
+ },
+ "sby": "SBY v0.72",
+ "engine": "smtbmc boolector",
+ "assumptions": [
+  "rst_n is low in the first cycle; all other inputs are unconstrained"
+ ],
+ "assertions": [
+  "a_occ_range",
+  "a_full_def",
+  "a_empty_def",
+  "a_not_both",
+  "a_wptr_range",
+  "a_rptr_range",
+  "a_ptr_occ",
+  "a_no_collide",
+  "a_reset",
+  "a_occ_next",
+  "a_rd_valid",
+  "a_overflow",
+  "a_underfl",
+  "a_rd_hold",
+  "a_order",
+  "h_ahead",
+  "h_slot"
+ ],
+ "tasks": [
+  {
+   "task": "prove_d1",
+   "label": "prove_d1",
+   "status": "PASS",
+   "seconds": 0.4,
+   "failed_property": [],
+   "covers_reached": [],
+   "tail": "",
+   "kind": "unbounded proof (k-induction)",
+   "steps": 4,
+   "fifo_depth": 1
+  },
+  {
+   "task": "prove_d4",
+   "label": "prove_d4",
+   "status": "PASS",
+   "seconds": 0.4,
+   "failed_property": [],
+   "covers_reached": [],
+   "tail": "",
+   "kind": "unbounded proof (k-induction)",
+   "steps": 4,
+   "fifo_depth": 4
+  },
+  {
+   "task": "prove_d5",
+   "label": "prove_d5",
+   "status": "PASS",
+   "seconds": 0.41,
+   "failed_property": [],
+   "covers_reached": [],
+   "tail": "",
+   "kind": "unbounded proof (k-induction)",
+   "steps": 4,
+   "fifo_depth": 5
+  },
+  {
+   "task": "prove_d16",
+   "label": "prove_d16",
+   "status": "PASS",
+   "seconds": 0.46,
+   "failed_property": [],
+   "covers_reached": [],
+   "tail": "",
+   "kind": "unbounded proof (k-induction)",
+   "steps": 4,
+   "fifo_depth": 16
+  },
+  {
+   "task": "bmc_d4",
+   "label": "bmc_d4",
+   "status": "PASS",
+   "seconds": 1.07,
+   "failed_property": [],
+   "covers_reached": [],
+   "tail": "",
+   "kind": "bounded model check",
+   "steps": 25,
+   "fifo_depth": 4
+  },
+  {
+   "task": "bmc_d5",
+   "label": "bmc_d5",
+   "status": "PASS",
+   "seconds": 1.43,
+   "failed_property": [],
+   "covers_reached": [],
+   "tail": "",
+   "kind": "bounded model check",
+   "steps": 25,
+   "fifo_depth": 5
+  },
+  {
+   "task": "cover_d4",
+   "label": "cover_d4",
+   "status": "PASS",
+   "seconds": 0.29,
+   "failed_property": [],
+   "covers_reached": [
+    "c_drained",
+    "c_full",
+    "c_full_both",
+    "c_reset_full",
+    "c_track_deep",
+    "c_track_done"
+   ],
+   "tail": "",
+   "kind": "reachability",
+   "steps": 25,
+   "fifo_depth": 4,
+   "covers_missed": []
+  },
+  {
+   "task": "cover_d5",
+   "label": "cover_d5",
+   "status": "PASS",
+   "seconds": 0.32,
+   "failed_property": [],
+   "covers_reached": [
+    "c_drained",
+    "c_full",
+    "c_full_both",
+    "c_reset_full",
+    "c_track_deep",
+    "c_track_done"
+   ],
+   "tail": "",
+   "kind": "reachability",
+   "steps": 25,
+   "fifo_depth": 5,
+   "covers_missed": []
+  }
+ ],
+ "mutants": [
+  {
+   "id": "M01_full_early",
+   "status": "FAIL",
+   "expected": "FAIL",
+   "seconds": 0.3,
+   "failed_property": [
+    "a_full_def"
+   ],
+   "tail": ""
+  },
+  {
+   "id": "M02_full_stuck_low",
+   "status": "FAIL",
+   "expected": "FAIL",
+   "seconds": 0.32,
+   "failed_property": [
+    "a_full_def"
+   ],
+   "tail": ""
+  },
+  {
+   "id": "M03_empty_late",
+   "status": "FAIL",
+   "expected": "FAIL",
+   "seconds": 0.26,
+   "failed_property": [
+    "a_empty_def"
+   ],
+   "tail": ""
+  },
+  {
+   "id": "M04_empty_comb_path",
+   "status": "FAIL",
+   "expected": "FAIL",
+   "seconds": 0.26,
+   "failed_property": [
+    "a_empty_def",
+    "a_reset"
+   ],
+   "tail": ""
+  },
+  {
+   "id": "M05_occ_both_increments",
+   "status": "FAIL",
+   "expected": "FAIL",
+   "seconds": 0.25,
+   "failed_property": [
+    "a_occ_next",
+    "a_ptr_occ"
+   ],
+   "tail": ""
+  },
+  {
+   "id": "M06_occ_reset_to_one",
+   "status": "FAIL",
+   "expected": "FAIL",
+   "seconds": 0.25,
+   "failed_property": [
+    "a_ptr_occ",
+    "a_reset"
+   ],
+   "tail": ""
+  },
+  {
+   "id": "M07_wptr_wraps_early",
+   "status": "FAIL",
+   "expected": "FAIL",
+   "seconds": 0.3,
+   "failed_property": [
+    "a_ptr_occ"
+   ],
+   "tail": ""
+  },
+  {
+   "id": "M08_rptr_natural_wrap",
+   "status": "FAIL",
+   "expected": "FAIL",
+   "seconds": 0.35,
+   "failed_property": [
+    "a_rptr_range"
+   ],
+   "tail": ""
+  },
+  {
+   "id": "M09_no_overflow_protect",
+   "status": "FAIL",
+   "expected": "FAIL",
+   "seconds": 0.34,
+   "failed_property": [
+    "a_occ_next",
+    "a_occ_range"
+   ],
+   "tail": ""
+  },
+  {
+   "id": "M10_mem_write_when_full",
+   "status": "FAIL",
+   "expected": "FAIL",
+   "seconds": 0.34,
+   "failed_property": [
+    "h_slot"
+   ],
+   "tail": ""
+  },
+  {
+   "id": "M11_no_underflow_protect",
+   "status": "FAIL",
+   "expected": "FAIL",
+   "seconds": 0.27,
+   "failed_property": [
+    "a_occ_next",
+    "a_rd_valid",
+    "h_ahead"
+   ],
+   "tail": ""
+  },
+  {
+   "id": "M12_write_through_full",
+   "status": "FAIL",
+   "expected": "FAIL",
+   "seconds": 0.36,
+   "failed_property": [
+    "a_occ_next"
+   ],
+   "tail": ""
+  },
+  {
+   "id": "M13_write_blocks_read",
+   "status": "FAIL",
+   "expected": "FAIL",
+   "seconds": 0.27,
+   "failed_property": [
+    "a_occ_next",
+    "a_order",
+    "a_rd_valid"
+   ],
+   "tail": ""
+  },
+  {
+   "id": "M14_rptr_not_reset",
+   "status": "FAIL",
+   "expected": "FAIL",
+   "seconds": 0.24,
+   "failed_property": [
+    "a_rptr_range"
+   ],
+   "tail": ""
+  },
+  {
+   "id": "M15_async_reset",
+   "status": "NOT APPLICABLE",
+   "note": "asynchronous reset cannot be expressed in the single-clock model"
+  },
+  {
+   "id": "M16_latency_two",
+   "status": "FAIL",
+   "expected": "FAIL",
+   "seconds": 0.26,
+   "failed_property": [
+    "a_rd_valid"
+   ],
+   "tail": ""
+  },
+  {
+   "id": "M17_data_not_held",
+   "status": "FAIL",
+   "expected": "FAIL",
+   "seconds": 0.25,
+   "failed_property": [
+    "a_rd_hold"
+   ],
+   "tail": ""
+  },
+  {
+   "id": "M18_corrupt_last_slot",
+   "status": "FAIL",
+   "expected": "FAIL",
+   "seconds": 0.33,
+   "failed_property": [
+    "h_slot"
+   ],
+   "tail": ""
+  },
+  {
+   "id": "M19_order_swap",
+   "status": "FAIL",
+   "expected": "FAIL",
+   "seconds": 0.3,
+   "failed_property": [
+    "a_order"
+   ],
+   "tail": ""
+  },
+  {
+   "id": "M20_overflow_sticky",
+   "status": "FAIL",
+   "expected": "FAIL",
+   "seconds": 0.37,
+   "failed_property": [
+    "a_overflow"
+   ],
+   "tail": ""
+  },
+  {
+   "id": "M21_underflow_masked",
+   "status": "FAIL",
+   "expected": "FAIL",
+   "seconds": 0.26,
+   "failed_property": [
+    "a_underfl"
+   ],
+   "tail": ""
+  },
+  {
+   "id": "M22_early_mem_write",
+   "status": "PASS",
+   "expected": "PASS",
+   "seconds": 1.28,
+   "failed_property": [],
+   "tail": ""
+  }
+ ],
+ "all_as_expected": true
+}

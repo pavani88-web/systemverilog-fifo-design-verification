@@ -1,0 +1,19 @@
+[timestart] 0
+[size] 1500 620
+[pos] 0 0
+*-14.000000 0
+@22
+tb_waves.clk
+tb_waves.rst_n
+tb_waves.wr_en
+tb_waves.wr_data[7:0]
+tb_waves.rd_en
+tb_waves.rd_data[7:0]
+tb_waves.rd_valid
+tb_waves.occupancy[2:0]
+tb_waves.dut.wr_ptr[1:0]
+tb_waves.dut.rd_ptr[1:0]
+tb_waves.full
+tb_waves.empty
+tb_waves.overflow
+tb_waves.underflow

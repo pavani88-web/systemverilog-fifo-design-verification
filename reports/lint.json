@@ -1,0 +1,213 @@
+{
+ "git": {
+  "commit": "23fdb552d4535c9e0e2c930bea16482015066cba",
+  "sources_modified": true,
+  "rtl_sha256_16": "84a3bf456762e22c"
+ },
+ "checks": [
+  {
+   "check": "verilator -Wall",
+   "config": "w8_d16",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "iverilog -Wall",
+   "config": "w8_d16",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "slang -Weverything",
+   "config": "w8_d16",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "verilator -Wall",
+   "config": "w8_d4",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "iverilog -Wall",
+   "config": "w8_d4",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "slang -Weverything",
+   "config": "w8_d4",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "verilator -Wall",
+   "config": "w16_d8",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "iverilog -Wall",
+   "config": "w16_d8",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "slang -Weverything",
+   "config": "w16_d8",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "verilator -Wall",
+   "config": "w32_d32",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "iverilog -Wall",
+   "config": "w32_d32",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "slang -Weverything",
+   "config": "w32_d32",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "verilator -Wall",
+   "config": "w8_d5",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "iverilog -Wall",
+   "config": "w8_d5",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "slang -Weverything",
+   "config": "w8_d5",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "verilator -Wall",
+   "config": "w8_d3",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "iverilog -Wall",
+   "config": "w8_d3",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "slang -Weverything",
+   "config": "w8_d3",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "verilator -Wall",
+   "config": "w12_d10",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "iverilog -Wall",
+   "config": "w12_d10",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "slang -Weverything",
+   "config": "w12_d10",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "verilator -Wall",
+   "config": "w1_d2",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "iverilog -Wall",
+   "config": "w1_d2",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "slang -Weverything",
+   "config": "w1_d2",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "verilator -Wall",
+   "config": "w8_d1",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "iverilog -Wall",
+   "config": "w8_d1",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "slang -Weverything",
+   "config": "w8_d1",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "verilator -Wall",
+   "config": "w64_d7",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "iverilog -Wall",
+   "config": "w64_d7",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "slang -Weverything",
+   "config": "w64_d7",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "verilator rejects",
+   "config": "w8_d0",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "slang rejects",
+   "config": "w8_d0",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "verilator rejects",
+   "config": "w0_d8",
+   "status": "PASS",
+   "message": ""
+  },
+  {
+   "check": "slang rejects",
+   "config": "w0_d8",
+   "status": "PASS",
+   "message": ""
+  }
+ ]
+}
