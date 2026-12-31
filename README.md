@@ -135,8 +135,6 @@ An asynchronous version with Gray-code pointers, then a UVM version of the envir
 
 Pavani Chamakura, M.S. Electrical Engineering, University of Dayton (May 2027). [GitHub](https://github.com/pavani88-web) · [LinkedIn](https://www.linkedin.com/in/pavanichamakura)
 
-Developed with AI assistance.
-
 ## Acknowledgments
 
 [Verilator](https://verilator.org), [Icarus Verilog](https://steveicarus.github.io/iverilog/), [cocotb](https://www.cocotb.org), [Yosys](https://yosyshq.net/yosys/), [SymbiYosys](https://github.com/YosysHQ/sby), [nextpnr](https://github.com/YosysHQ/nextpnr), [slang](https://sv-lang.com) and [GTKWave](https://gtkwave.sourceforge.net), packaged in [OSS CAD Suite](https://github.com/YosysHQ/oss-cad-suite-build). They are used as tools; no third-party source code is included here.
